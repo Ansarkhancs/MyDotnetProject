@@ -1,0 +1,114 @@
+﻿@model IEnumerable<NewPOS.Models.Customer>
+
+@{
+    ViewData["Title"] = "List";
+}
+
+<link rel="stylesheet" href="~/assets/vendors/simple-datatables/style.css">
+
+<div class="row">
+    <div class="col-lg-10">
+    </div>
+    <div class="col-lg-2 mb-4 ms-auto">
+        <a asp-action="Add" asp-controller="Customer" class="btn btn-primary">Add Customer</a>
+    </div>
+</div>
+
+<div class="row" id="basic-table">
+    <div class="col-12 col-md-12">
+        <div class="card">
+            <div class="card-header">
+                <h4 class="card-title">Customer List</h4>
+            </div>
+            <div class="card-content">
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-hover" id="table1">
+                            <thead>
+                                <tr>
+                                    <th></th>
+                                    <th>Name</th>
+                                    <th>Phone No</th>
+                                    <th>Email</th>
+                                    <th>Status</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @{
+                                    int i = 0;
+                                }
+                                @foreach (var product in Model)
+                                {
+
+                                    <tr>
+                                        <td>
+                                            @{
+                                                i++;
+                                            }
+                                            @i
+                                        </td>
+                                        <td>@product.Name</td>
+                                        <td>@product.Phone</td>
+                                        <td>@product.Email</td>
+
+                                        <td>
+                                         
+                                            @if (product.Status == true)
+                                            {
+                                                <span class="badge bg-success">Active</span>
+                                            }
+                                            else if (product.Status == false)
+                                            {
+                                                <span class="badge bg-danger">Inactive</span>
+                                            }
+                                        </td>
+
+                                        <td style="white-space: nowrap;">
+
+                                         
+                                            <a class="btn btn-primary btn-sm"
+                                               asp-controller="Customer" asp-action="Edit" asp-route-Id="@product.Id"
+                                               data-toggle="tooltip" data-placement="top" title="Edit Customer">
+                                                Edit
+                                            </a>
+                                            <form asp-controller="Customer" asp-action="Delete" method="post" style="display:inline;" onsubmit="return confirmDelete()">
+                                                <input type="hidden" name="id" value="@product.Id" />
+                                                <button type="submit" class="btn btn-danger btn-sm" data-toggle="tooltip" data-placement="top" title="Delete Customer">
+                                                    Delete
+                                                </button>
+                                            </form>
+
+                                            <script>
+                                                function confirmDelete() {
+                                                    return confirm("Are you sure you want to delete this customer?");
+                                                }
+                                            </script>
+
+                                        </td>
+
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<script src="~/assets/vendors/simple-datatables/simple-datatables.js"></script>
+<script>
+    // Simple Datatable
+    let table1 = document.querySelector('#table1');
+    let dataTable = new simpleDatatables.DataTable(table1);
+</script>
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            $('[data-toggle="tooltip"]').tooltip();
+        });
+    </script>
+}
