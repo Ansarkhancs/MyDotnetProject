@@ -45,7 +45,7 @@
                         <li class="sidebar-item  has-sub">
                             <a href="#" class='sidebar-link'>
                                 <i class="bi bi-person-fill"></i>
-                                <span>Users</span>
+                                <span>Customer</span>
                             </a>
                             <ul class="submenu ">
                                 <li class="submenu-item ">
@@ -55,6 +55,23 @@
                                     <a asp-controller="Customer" asp-action="List">Customer List</a>
                                 </li>
                                
+
+                            </ul>
+                        </li>
+
+                        <li class="sidebar-item  has-sub">
+                            <a href="#" class='sidebar-link'>
+                                <i class="bi bi-person-fill"></i>
+                                <span>Product</span>
+                            </a>
+                            <ul class="submenu ">
+                                <li class="submenu-item ">
+                                    <a asp-controller="Product" asp-action="Add">Add Product</a>
+                                </li>
+                                <li class="submenu-item ">
+                                    <a asp-controller="Product" asp-action="List">Product List</a>
+                                </li>
+
 
                             </ul>
                         </li>
