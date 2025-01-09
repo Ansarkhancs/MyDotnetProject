@@ -1,0 +1,12 @@
+﻿namespace NewPOS.Models
+{
+    public class PurchaseMain
+    {
+        public int Id { get; set; } 
+        public string Note { get; set; }    
+        public int SupplierId { get; set; }
+        public DateTime Date { get; set; }  
+        public bool Status { get; set; }    
+        public int CreatedBy { get; set; }
+    }
+}
