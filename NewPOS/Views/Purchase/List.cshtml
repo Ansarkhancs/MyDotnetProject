@@ -1,7 +1,108 @@
-﻿
+﻿@model IEnumerable<NewPOS.Models.PurchaseMain>
+
 @{
     ViewData["Title"] = "List";
 }
 
-<h1>List</h1>
+
+<link rel="stylesheet" href="~/assets/vendors/simple-datatables/style.css">
+
+<div class="row">
+    <div class="col-lg-10">
+    </div>
+    <div class="col-lg-2 mb-4 ms-auto">
+        <a asp-action="Add" asp-controller="Purchase" class="btn btn-primary">Add Purchase</a>
+    </div>
+</div>
+
+<div class="row" id="basic-table">
+    <div class="col-12 col-md-12">
+        <div class="card">
+            <div class="card-header">
+                <h4 class="card-title">Purchase List</h4>
+            </div>
+            <div class="card-content">
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-hover" id="table1">
+                            <thead>
+                                <tr>
+                                    <th></th>
+                                    <th>Invoice Number</th>
+                                    <th>Supplier</th>
+                                    <th>Date</th>
+                                    <th>Note</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @{
+                                    int i = 0;
+                                }
+                                @foreach (var product in Model)
+                                {
+
+                                    <tr>
+                                        <td>
+                                            @{
+                                                i++;
+                                            }
+                                            @i
+                                        </td>
+                                        <td>@product.InvoiceNumber</td>
+                                        <td>@product.SupplierName</td>
+                                        <td>@product.Date.ToString("d")</td>
+                                        <td>@product.Note</td>
+
+
+
+                                        <td style="white-space: nowrap;">
+
+
+                                            <a class="btn btn-primary btn-sm"
+                                               asp-controller="Product" asp-action="Edit" asp-route-Id="@product.Id"
+                                               data-toggle="tooltip" data-placement="top" title="Edit Product">
+                                                Edit
+                                            </a>
+                                            <form asp-controller="Product" asp-action="Delete" method="post" style="display:inline;" onsubmit="return confirmDelete()">
+                                                <input type="hidden" name="id" value="@product.Id" />
+                                                <button type="submit" class="btn btn-danger btn-sm" data-toggle="tooltip" data-placement="top" title="Delete Product">
+                                                    Delete
+                                                </button>
+                                            </form>
+
+                                            <script>
+                                                function confirmDelete() {
+                                                    return confirm("Are you sure you want to delete this Product?");
+                                                }
+                                            </script>
+
+                                        </td>
+
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<script src="~/assets/vendors/simple-datatables/simple-datatables.js"></script>
+<script>
+    // Simple Datatable
+    let table1 = document.querySelector('#table1');
+    let dataTable = new simpleDatatables.DataTable(table1);
+</script>
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            $('[data-toggle="tooltip"]').tooltip();
+        });
+    </script>
+}
+
 
