@@ -1,0 +1,51 @@
+﻿@model MRPharma.Models.VendorModel
+
+<h2>Update Vendor</h2>
+
+
+<form id="vendorForm" asp-action="Edit" asp-controller="Vendor">
+    <div class="row">
+        <div class="mb-3 col-md-6">
+            <label class="form-label" asp-for="Name">Name <span class="text-danger">*</span></label>
+            <input type="text" class="form-control" placeholder="Please Add your vendor" asp-for="Name" required>
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+    </div>
+    <div class="row">
+        <div class="mb-3 col-md-6">
+            <label class="form-label" asp-for="Location">Location <span class="text-danger">*</span></label>
+            <input type="text" class="form-control" placeholder="Please Add your location" asp-for="Location" required>
+            <span asp-validation-for="Location" class="text-danger"></span>
+        </div>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-check m-0">
+            <input type="checkbox" class="form-check-input" asp-for="Status">
+            <span class="form-check-label">Status</span>
+        </label>
+    </div>
+    <button id="submitButton" type="submit" class="btn btn-primary" disabled>Submit</button>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script>
+        function checkForm() {
+            var isValid = true;
+            $('#vendorForm input[required]').each(function () {
+                if ($.trim($(this).val()) == '') {
+                    isValid = false;
+                    return false;
+                }
+            });
+
+            $('#submitButton').prop('disabled', !isValid);
+        }
+        $('#vendorForm input[required]').on('input', checkForm);
+
+        checkForm();
+    </script>
+}

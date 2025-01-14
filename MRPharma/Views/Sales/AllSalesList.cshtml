@@ -1,0 +1,54 @@
+﻿@model IEnumerable<MRPharma.Models.SalesMainModel>
+
+<main class="content">
+    <div class="container-fluid p-0">
+
+        <div class="mb-3">
+            <a type="submit" class="btn btn-primary" asp-controller="Sales" asp-action="Create" style="margin-left:710px;">Add Sale</a>
+
+
+        </div>
+
+        <div class="card">
+            <div class="card-header pb-0">
+                <h5 class="card-title mb-0">Sales Orders</h5>
+            </div>
+            <div class="card-body">
+                <table id="datatables-orders" class="table table-responsive table-striped" width="100%">
+                    <thead>
+                        <tr>
+                            <th>Sales NO</th>
+                            <th>Date</th>
+                            <th>Customer</th>
+                            <th>Note</th>
+                            <th>Total Sale Price</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var sales in Model)
+                        {
+                            <tr>
+                                <td>@sales.SaleNO</td>
+                                <td>@sales.SaleDate.ToString("dd/MM/yyyy")</td>
+                                <td>@sales.CustomerName</td>
+                                <td>@sales.Note</td>
+                                <td>@sales.TotalSalePrice</td>
+                                <td>
+                                    <a asp-controller="Sales" asp-action="Details" asp-route-id="@sales.Id"><i class="align-middle me-2 fas fa-fw fa-eye"></i></a>
+                                </td>
+                                <td class="table-action">
+@*                                     <a asp-controller="Sales" asp-action="Edit" asp-route-id="@sales.Id"><i class="align-middle" data-feather="edit-2"></i></a>
+ *@                                    <a asp-action="Delete" asp-route-id="@sales.Id"><i class="align-middle" data-feather="trash"></i></a>
+
+
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+</main>

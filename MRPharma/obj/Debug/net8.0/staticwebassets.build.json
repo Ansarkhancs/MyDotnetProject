@@ -1,0 +1,3421 @@
+{
+  "Version": 1,
+  "Hash": "uBxUl7irVGVVGS/55bnD05Z3HTKF0K7jmnSnOVnM22U=",
+  "Source": "MRPharma",
+  "BasePath": "_content/MRPharma",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "MRPharma\\wwwroot",
+      "Source": "MRPharma",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\bundle\\MRPharma.styles.css",
+      "SourceId": "MRPharma",
+      "SourceType": "Computed",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "MRPharma#[.{fingerprint}]?.styles.css",
+      "AssetKind": "All",
+      "AssetMode": "CurrentProject",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ApplicationBundle",
+      "Fingerprint": "8ca5l3adad",
+      "Integrity": "mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\bundle\\MRPharma.styles.css"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\MRPharma.bundle.scp.css",
+      "SourceId": "MRPharma",
+      "SourceType": "Computed",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "MRPharma#[.{fingerprint}]!.bundle.scp.css",
+      "AssetKind": "All",
+      "AssetMode": "Reference",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ProjectBundle",
+      "Fingerprint": "8ca5l3adad",
+      "Integrity": "mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\MRPharma.bundle.scp.css"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\css\\light.css",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "css/light#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "32qzdxb33r",
+      "Integrity": "qy9F31Ly/Y4omVtpaeDz8zN1xU+sth+b3BMwuVK8oBA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\light.css"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\favicon.ico",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "favicon#[.{fingerprint}]?.ico",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "61n19gt1b8",
+      "Integrity": "Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\favicon.ico"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.ttf",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "fonts/fa-brands-400#[.{fingerprint}]?.ttf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4jvdbgbmhz",
+      "Integrity": "IMSli8nR1p6TXQbxUokjZGpxW+XiGGZWVcrej18bjAA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\fonts\\fa-brands-400.ttf"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.woff2",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "fonts/fa-brands-400#[.{fingerprint}]?.woff2",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gjto57buk3",
+      "Integrity": "dIMyCQxLjiD5XQ/1nwviD6nIiTWdOzbUuIbXM3YFQgc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\fonts\\fa-brands-400.woff2"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.ttf",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "fonts/fa-regular-400#[.{fingerprint}]?.ttf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ucinmkpy3t",
+      "Integrity": "Uo0CLc5nJfiggR/ZHY5lE0Rcge8zNTpcMjTquTJVGr8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\fonts\\fa-regular-400.ttf"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.woff2",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "fonts/fa-regular-400#[.{fingerprint}]?.woff2",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yrqo96mk2j",
+      "Integrity": "jn5eobFfYqsU29QXaOj7zSHMhZpOpdqBJFfucUKZ+zU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\fonts\\fa-regular-400.woff2"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.ttf",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "fonts/fa-solid-900#[.{fingerprint}]?.ttf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "59585y2ezo",
+      "Integrity": "Z6ZXY8f4CQPYFgO765BJ/CvyhQhHm4PtAR/iTHH6lQo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\fonts\\fa-solid-900.ttf"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.woff2",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "fonts/fa-solid-900#[.{fingerprint}]?.woff2",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "bxa1shs6v7",
+      "Integrity": "cVKmkz7j1pDsKvPQnanXAXI9Fqo0EKbYDyj/iGbzuIA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\fonts\\fa-solid-900.woff2"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar.jpg",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/avatars/avatar#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "u65h4wb4xh",
+      "Integrity": "hui6AardTqs0/oHDCWOY5O4hyuHw8/D2GTr79JsuG+s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\avatars\\avatar.jpg"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-2.jpg",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/avatars/avatar-2#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "fxj01qgbir",
+      "Integrity": "HZJl+AGNjqnOhrkDpXinp2JAwXNXZJmwnqj7/HOLmYM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\avatars\\avatar-2.jpg"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-3.jpg",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/avatars/avatar-3#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "iutaz3yx7d",
+      "Integrity": "ZvsFbaDPkCPRFAwLLv3ipj8QeHeZlOaR40ZPABlNX4A=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\avatars\\avatar-3.jpg"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-4.jpg",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/avatars/avatar-4#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "1i8kxb8zk3",
+      "Integrity": "CXVMlPvTncwTFp8ay1E81Tr+gzhcaai+JG0CGVI82mE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\avatars\\avatar-4.jpg"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-5.jpg",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/avatars/avatar-5#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "l21vepyvru",
+      "Integrity": "0zbsV+ltSMr8jxmTuoq/kvyE0r8exBQABYtlhNkhMYU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\avatars\\avatar-5.jpg"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\de.png",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/flags/de#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hxwpy4k437",
+      "Integrity": "C1sGvA+9S9fW7GbF0vjDPPsx4HiM0Ush7V2Nj/n21xA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\flags\\de.png"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\es.png",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/flags/es#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ylwdgh5asl",
+      "Integrity": "qlW9t/WKL1LWSpF4AqSLAybokbBSHEI5yy/wEc6ZGOg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\flags\\es.png"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\ru.png",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/flags/ru#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "aeshop1idy",
+      "Integrity": "/qkNw+xcsdf7WuJTjvANnlA//I8dRY3IfeMmV/9RLfc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\flags\\ru.png"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\us.png",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/flags/us#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "fd25u0daxh",
+      "Integrity": "vTY0ZMfVRfXg/LWGeLZOwBN5vMOVBQfH/RnOl2ZWs8g=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\flags\\us.png"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-1.svg",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/icons/brand-1#[.{fingerprint}]?.svg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ylm1hdahd4",
+      "Integrity": "tg2FPv/MqvMUm85K0lPUpQX7PLoOJ5tDLsOPb/jChHI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\icons\\brand-1.svg"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-2.svg",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/icons/brand-2#[.{fingerprint}]?.svg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "6b3ycejwc5",
+      "Integrity": "vgbJhjMxC8LgVyDV+w33sBwJyIdhwfMmC863KMdyan0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\icons\\brand-2.svg"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-3.svg",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/icons/brand-3#[.{fingerprint}]?.svg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "jh0dypn72w",
+      "Integrity": "SSaFNHSBoKC0ykEYAsjbxIwRUZ9WlmOhOXMx+nF4Oc4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\icons\\brand-3.svg"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-4.svg",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/icons/brand-4#[.{fingerprint}]?.svg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "jz3282cyw4",
+      "Integrity": "rxBdsN/0iMsrSfKAP+dJjxgE1HXX8nEyhlS2n4r9LU4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\icons\\brand-4.svg"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-5.svg",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/icons/brand-5#[.{fingerprint}]?.svg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "vpneiwhgh9",
+      "Integrity": "k1EFfUXs6/1K4H2PoLnp1TuiiKRiqrV2mmXCKPjj0OE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\icons\\brand-5.svg"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\icon-48x48.png",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/icons/icon-48x48#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "51ma9bq6ag",
+      "Integrity": "CWNKQ8pSa9dcUQrSx4F2g4+YpBK+xcOFPrmfBEcZT7M=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\icons\\icon-48x48.png"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\log.png",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/icons/log#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "r3ayb8b0m5",
+      "Integrity": "pyIHvvMsDdtkl39ev0mOCVxiyLrQHZVTlgkoWm21cd8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\icons\\log.png"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-1.jpg",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/photos/unsplash-1#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "o8m66kya9t",
+      "Integrity": "GOw+k+fNHHp5i/xm4tibzDb6lXxTqU94poUk40bTsDQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\photos\\unsplash-1.jpg"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-2.jpg",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/photos/unsplash-2#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2c2x1uocn0",
+      "Integrity": "7hy05TTDR/v/rMywbMBebmyDE42cLqbmyykMFrj5IHw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\photos\\unsplash-2.jpg"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-3.jpg",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "img/photos/unsplash-3#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9xbjrmp85z",
+      "Integrity": "HWaXaWMoH/QeCMUeHoCLxxYl7Qqez8f9KWaDNFkgQf8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\photos\\unsplash-3.jpg"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\js\\app.js",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "js/app#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "g2giwgb2qb",
+      "Integrity": "KE4cN9PDO46Gf8TAPKMue07toHNmeKQPdgD9fUzC/VQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\app.js"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\js\\datatables.js",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "js/datatables#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ezsrf8ot60",
+      "Integrity": "ehrWXJTamnhIwOu7fGBvLO400L6ab8agcNpVT3xgK3U=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\datatables.js"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\js\\fullcalendar.js",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "js/fullcalendar#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "v476i9e1sg",
+      "Integrity": "n5+OKWcv5vkvMcpd3+gX1Pkm+KVVMtwgabO9Y17B+sM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\fullcalendar.js"
+    },
+    {
+      "Identity": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\js\\settings.js",
+      "SourceId": "MRPharma",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "BasePath": "_content/MRPharma",
+      "RelativePath": "js/settings#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "14m5ts6s09",
+      "Integrity": "MYxSUMq5ic8pFpoXywdSNYmyyTEIaoGWXkF0fWMOskU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\settings.js"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/light.32qzdxb33r.css",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\css\\light.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "547104"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qy9F31Ly/Y4omVtpaeDz8zN1xU+sth+b3BMwuVK8oBA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "32qzdxb33r"
+        },
+        {
+          "Name": "label",
+          "Value": "css/light.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-qy9F31Ly/Y4omVtpaeDz8zN1xU+sth+b3BMwuVK8oBA="
+        }
+      ]
+    },
+    {
+      "Route": "css/light.css",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\css\\light.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "547104"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qy9F31Ly/Y4omVtpaeDz8zN1xU+sth+b3BMwuVK8oBA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-qy9F31Ly/Y4omVtpaeDz8zN1xU+sth+b3BMwuVK8oBA="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.61n19gt1b8.ico",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\favicon.ico",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5430"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/x-icon"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 12:42:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "61n19gt1b8"
+        },
+        {
+          "Name": "label",
+          "Value": "favicon.ico"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.ico",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\favicon.ico",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5430"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/x-icon"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 12:42:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-brands-400.4jvdbgbmhz.ttf",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.ttf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "187208"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/x-font-ttf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IMSli8nR1p6TXQbxUokjZGpxW+XiGGZWVcrej18bjAA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4jvdbgbmhz"
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/fa-brands-400.ttf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-IMSli8nR1p6TXQbxUokjZGpxW+XiGGZWVcrej18bjAA="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-brands-400.gjto57buk3.woff2",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "108020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dIMyCQxLjiD5XQ/1nwviD6nIiTWdOzbUuIbXM3YFQgc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gjto57buk3"
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/fa-brands-400.woff2"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-dIMyCQxLjiD5XQ/1nwviD6nIiTWdOzbUuIbXM3YFQgc="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-brands-400.ttf",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.ttf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "187208"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/x-font-ttf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IMSli8nR1p6TXQbxUokjZGpxW+XiGGZWVcrej18bjAA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-IMSli8nR1p6TXQbxUokjZGpxW+XiGGZWVcrej18bjAA="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-brands-400.woff2",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "108020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dIMyCQxLjiD5XQ/1nwviD6nIiTWdOzbUuIbXM3YFQgc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-dIMyCQxLjiD5XQ/1nwviD6nIiTWdOzbUuIbXM3YFQgc="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-regular-400.ttf",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.ttf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "63952"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/x-font-ttf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Uo0CLc5nJfiggR/ZHY5lE0Rcge8zNTpcMjTquTJVGr8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Uo0CLc5nJfiggR/ZHY5lE0Rcge8zNTpcMjTquTJVGr8="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-regular-400.ucinmkpy3t.ttf",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.ttf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "63952"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/x-font-ttf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Uo0CLc5nJfiggR/ZHY5lE0Rcge8zNTpcMjTquTJVGr8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ucinmkpy3t"
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/fa-regular-400.ttf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Uo0CLc5nJfiggR/ZHY5lE0Rcge8zNTpcMjTquTJVGr8="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-regular-400.woff2",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24948"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jn5eobFfYqsU29QXaOj7zSHMhZpOpdqBJFfucUKZ+zU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jn5eobFfYqsU29QXaOj7zSHMhZpOpdqBJFfucUKZ+zU="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-regular-400.yrqo96mk2j.woff2",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24948"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jn5eobFfYqsU29QXaOj7zSHMhZpOpdqBJFfucUKZ+zU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yrqo96mk2j"
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/fa-regular-400.woff2"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jn5eobFfYqsU29QXaOj7zSHMhZpOpdqBJFfucUKZ+zU="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-solid-900.59585y2ezo.ttf",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.ttf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "394628"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/x-font-ttf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z6ZXY8f4CQPYFgO765BJ/CvyhQhHm4PtAR/iTHH6lQo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:27:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "59585y2ezo"
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/fa-solid-900.ttf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z6ZXY8f4CQPYFgO765BJ/CvyhQhHm4PtAR/iTHH6lQo="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-solid-900.bxa1shs6v7.woff2",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "150124"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"cVKmkz7j1pDsKvPQnanXAXI9Fqo0EKbYDyj/iGbzuIA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bxa1shs6v7"
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/fa-solid-900.woff2"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-cVKmkz7j1pDsKvPQnanXAXI9Fqo0EKbYDyj/iGbzuIA="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-solid-900.ttf",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.ttf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "394628"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/x-font-ttf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z6ZXY8f4CQPYFgO765BJ/CvyhQhHm4PtAR/iTHH6lQo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:27:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z6ZXY8f4CQPYFgO765BJ/CvyhQhHm4PtAR/iTHH6lQo="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-solid-900.woff2",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "150124"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"cVKmkz7j1pDsKvPQnanXAXI9Fqo0EKbYDyj/iGbzuIA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-cVKmkz7j1pDsKvPQnanXAXI9Fqo0EKbYDyj/iGbzuIA="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar.jpg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "149342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hui6AardTqs0/oHDCWOY5O4hyuHw8/D2GTr79JsuG+s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hui6AardTqs0/oHDCWOY5O4hyuHw8/D2GTr79JsuG+s="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar.u65h4wb4xh.jpg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "149342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hui6AardTqs0/oHDCWOY5O4hyuHw8/D2GTr79JsuG+s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "u65h4wb4xh"
+        },
+        {
+          "Name": "label",
+          "Value": "img/avatars/avatar.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hui6AardTqs0/oHDCWOY5O4hyuHw8/D2GTr79JsuG+s="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar-2.fxj01qgbir.jpg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "282952"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HZJl+AGNjqnOhrkDpXinp2JAwXNXZJmwnqj7/HOLmYM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fxj01qgbir"
+        },
+        {
+          "Name": "label",
+          "Value": "img/avatars/avatar-2.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HZJl+AGNjqnOhrkDpXinp2JAwXNXZJmwnqj7/HOLmYM="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar-2.jpg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "282952"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HZJl+AGNjqnOhrkDpXinp2JAwXNXZJmwnqj7/HOLmYM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HZJl+AGNjqnOhrkDpXinp2JAwXNXZJmwnqj7/HOLmYM="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar-3.iutaz3yx7d.jpg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "228463"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZvsFbaDPkCPRFAwLLv3ipj8QeHeZlOaR40ZPABlNX4A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "iutaz3yx7d"
+        },
+        {
+          "Name": "label",
+          "Value": "img/avatars/avatar-3.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZvsFbaDPkCPRFAwLLv3ipj8QeHeZlOaR40ZPABlNX4A="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar-3.jpg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "228463"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZvsFbaDPkCPRFAwLLv3ipj8QeHeZlOaR40ZPABlNX4A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZvsFbaDPkCPRFAwLLv3ipj8QeHeZlOaR40ZPABlNX4A="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar-4.1i8kxb8zk3.jpg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "575339"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CXVMlPvTncwTFp8ay1E81Tr+gzhcaai+JG0CGVI82mE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1i8kxb8zk3"
+        },
+        {
+          "Name": "label",
+          "Value": "img/avatars/avatar-4.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CXVMlPvTncwTFp8ay1E81Tr+gzhcaai+JG0CGVI82mE="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar-4.jpg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "575339"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CXVMlPvTncwTFp8ay1E81Tr+gzhcaai+JG0CGVI82mE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CXVMlPvTncwTFp8ay1E81Tr+gzhcaai+JG0CGVI82mE="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar-5.jpg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-5.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "238020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0zbsV+ltSMr8jxmTuoq/kvyE0r8exBQABYtlhNkhMYU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:46 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0zbsV+ltSMr8jxmTuoq/kvyE0r8exBQABYtlhNkhMYU="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar-5.l21vepyvru.jpg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-5.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "238020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0zbsV+ltSMr8jxmTuoq/kvyE0r8exBQABYtlhNkhMYU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:46 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "l21vepyvru"
+        },
+        {
+          "Name": "label",
+          "Value": "img/avatars/avatar-5.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0zbsV+ltSMr8jxmTuoq/kvyE0r8exBQABYtlhNkhMYU="
+        }
+      ]
+    },
+    {
+      "Route": "img/flags/de.hxwpy4k437.png",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\de.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "107"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"C1sGvA+9S9fW7GbF0vjDPPsx4HiM0Ush7V2Nj/n21xA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hxwpy4k437"
+        },
+        {
+          "Name": "label",
+          "Value": "img/flags/de.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-C1sGvA+9S9fW7GbF0vjDPPsx4HiM0Ush7V2Nj/n21xA="
+        }
+      ]
+    },
+    {
+      "Route": "img/flags/de.png",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\de.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "107"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"C1sGvA+9S9fW7GbF0vjDPPsx4HiM0Ush7V2Nj/n21xA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-C1sGvA+9S9fW7GbF0vjDPPsx4HiM0Ush7V2Nj/n21xA="
+        }
+      ]
+    },
+    {
+      "Route": "img/flags/es.png",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\es.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1882"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qlW9t/WKL1LWSpF4AqSLAybokbBSHEI5yy/wEc6ZGOg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-qlW9t/WKL1LWSpF4AqSLAybokbBSHEI5yy/wEc6ZGOg="
+        }
+      ]
+    },
+    {
+      "Route": "img/flags/es.ylwdgh5asl.png",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\es.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1882"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qlW9t/WKL1LWSpF4AqSLAybokbBSHEI5yy/wEc6ZGOg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ylwdgh5asl"
+        },
+        {
+          "Name": "label",
+          "Value": "img/flags/es.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-qlW9t/WKL1LWSpF4AqSLAybokbBSHEI5yy/wEc6ZGOg="
+        }
+      ]
+    },
+    {
+      "Route": "img/flags/ru.aeshop1idy.png",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\ru.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "159"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/qkNw+xcsdf7WuJTjvANnlA//I8dRY3IfeMmV/9RLfc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "aeshop1idy"
+        },
+        {
+          "Name": "label",
+          "Value": "img/flags/ru.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/qkNw+xcsdf7WuJTjvANnlA//I8dRY3IfeMmV/9RLfc="
+        }
+      ]
+    },
+    {
+      "Route": "img/flags/ru.png",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\ru.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "159"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/qkNw+xcsdf7WuJTjvANnlA//I8dRY3IfeMmV/9RLfc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/qkNw+xcsdf7WuJTjvANnlA//I8dRY3IfeMmV/9RLfc="
+        }
+      ]
+    },
+    {
+      "Route": "img/flags/us.fd25u0daxh.png",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\us.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "775"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vTY0ZMfVRfXg/LWGeLZOwBN5vMOVBQfH/RnOl2ZWs8g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fd25u0daxh"
+        },
+        {
+          "Name": "label",
+          "Value": "img/flags/us.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-vTY0ZMfVRfXg/LWGeLZOwBN5vMOVBQfH/RnOl2ZWs8g="
+        }
+      ]
+    },
+    {
+      "Route": "img/flags/us.png",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\us.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "775"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vTY0ZMfVRfXg/LWGeLZOwBN5vMOVBQfH/RnOl2ZWs8g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-vTY0ZMfVRfXg/LWGeLZOwBN5vMOVBQfH/RnOl2ZWs8g="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-1.svg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-1.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2005"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tg2FPv/MqvMUm85K0lPUpQX7PLoOJ5tDLsOPb/jChHI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tg2FPv/MqvMUm85K0lPUpQX7PLoOJ5tDLsOPb/jChHI="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-1.ylm1hdahd4.svg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-1.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2005"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tg2FPv/MqvMUm85K0lPUpQX7PLoOJ5tDLsOPb/jChHI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ylm1hdahd4"
+        },
+        {
+          "Name": "label",
+          "Value": "img/icons/brand-1.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tg2FPv/MqvMUm85K0lPUpQX7PLoOJ5tDLsOPb/jChHI="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-2.6b3ycejwc5.svg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-2.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1941"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vgbJhjMxC8LgVyDV+w33sBwJyIdhwfMmC863KMdyan0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6b3ycejwc5"
+        },
+        {
+          "Name": "label",
+          "Value": "img/icons/brand-2.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-vgbJhjMxC8LgVyDV+w33sBwJyIdhwfMmC863KMdyan0="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-2.svg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-2.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1941"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vgbJhjMxC8LgVyDV+w33sBwJyIdhwfMmC863KMdyan0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-vgbJhjMxC8LgVyDV+w33sBwJyIdhwfMmC863KMdyan0="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-3.jh0dypn72w.svg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-3.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5689"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SSaFNHSBoKC0ykEYAsjbxIwRUZ9WlmOhOXMx+nF4Oc4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jh0dypn72w"
+        },
+        {
+          "Name": "label",
+          "Value": "img/icons/brand-3.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-SSaFNHSBoKC0ykEYAsjbxIwRUZ9WlmOhOXMx+nF4Oc4="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-3.svg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-3.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5689"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SSaFNHSBoKC0ykEYAsjbxIwRUZ9WlmOhOXMx+nF4Oc4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-SSaFNHSBoKC0ykEYAsjbxIwRUZ9WlmOhOXMx+nF4Oc4="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-4.jz3282cyw4.svg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-4.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1962"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rxBdsN/0iMsrSfKAP+dJjxgE1HXX8nEyhlS2n4r9LU4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jz3282cyw4"
+        },
+        {
+          "Name": "label",
+          "Value": "img/icons/brand-4.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-rxBdsN/0iMsrSfKAP+dJjxgE1HXX8nEyhlS2n4r9LU4="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-4.svg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-4.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1962"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rxBdsN/0iMsrSfKAP+dJjxgE1HXX8nEyhlS2n4r9LU4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-rxBdsN/0iMsrSfKAP+dJjxgE1HXX8nEyhlS2n4r9LU4="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-5.svg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-5.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2026"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k1EFfUXs6/1K4H2PoLnp1TuiiKRiqrV2mmXCKPjj0OE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-k1EFfUXs6/1K4H2PoLnp1TuiiKRiqrV2mmXCKPjj0OE="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-5.vpneiwhgh9.svg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-5.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2026"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k1EFfUXs6/1K4H2PoLnp1TuiiKRiqrV2mmXCKPjj0OE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "vpneiwhgh9"
+        },
+        {
+          "Name": "label",
+          "Value": "img/icons/brand-5.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-k1EFfUXs6/1K4H2PoLnp1TuiiKRiqrV2mmXCKPjj0OE="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/icon-48x48.51ma9bq6ag.png",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\icon-48x48.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1662"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CWNKQ8pSa9dcUQrSx4F2g4+YpBK+xcOFPrmfBEcZT7M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "51ma9bq6ag"
+        },
+        {
+          "Name": "label",
+          "Value": "img/icons/icon-48x48.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CWNKQ8pSa9dcUQrSx4F2g4+YpBK+xcOFPrmfBEcZT7M="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/icon-48x48.png",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\icon-48x48.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1662"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CWNKQ8pSa9dcUQrSx4F2g4+YpBK+xcOFPrmfBEcZT7M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CWNKQ8pSa9dcUQrSx4F2g4+YpBK+xcOFPrmfBEcZT7M="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/log.png",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\log.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "191711"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pyIHvvMsDdtkl39ev0mOCVxiyLrQHZVTlgkoWm21cd8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 15 Jul 2024 13:16:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-pyIHvvMsDdtkl39ev0mOCVxiyLrQHZVTlgkoWm21cd8="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/log.r3ayb8b0m5.png",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\log.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "191711"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pyIHvvMsDdtkl39ev0mOCVxiyLrQHZVTlgkoWm21cd8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 15 Jul 2024 13:16:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "r3ayb8b0m5"
+        },
+        {
+          "Name": "label",
+          "Value": "img/icons/log.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-pyIHvvMsDdtkl39ev0mOCVxiyLrQHZVTlgkoWm21cd8="
+        }
+      ]
+    },
+    {
+      "Route": "img/photos/unsplash-1.jpg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171146"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GOw+k+fNHHp5i/xm4tibzDb6lXxTqU94poUk40bTsDQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:27:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-GOw+k+fNHHp5i/xm4tibzDb6lXxTqU94poUk40bTsDQ="
+        }
+      ]
+    },
+    {
+      "Route": "img/photos/unsplash-1.o8m66kya9t.jpg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171146"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GOw+k+fNHHp5i/xm4tibzDb6lXxTqU94poUk40bTsDQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:27:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "o8m66kya9t"
+        },
+        {
+          "Name": "label",
+          "Value": "img/photos/unsplash-1.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-GOw+k+fNHHp5i/xm4tibzDb6lXxTqU94poUk40bTsDQ="
+        }
+      ]
+    },
+    {
+      "Route": "img/photos/unsplash-2.2c2x1uocn0.jpg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81412"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7hy05TTDR/v/rMywbMBebmyDE42cLqbmyykMFrj5IHw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:27:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2c2x1uocn0"
+        },
+        {
+          "Name": "label",
+          "Value": "img/photos/unsplash-2.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7hy05TTDR/v/rMywbMBebmyDE42cLqbmyykMFrj5IHw="
+        }
+      ]
+    },
+    {
+      "Route": "img/photos/unsplash-2.jpg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81412"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7hy05TTDR/v/rMywbMBebmyDE42cLqbmyykMFrj5IHw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:27:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7hy05TTDR/v/rMywbMBebmyDE42cLqbmyykMFrj5IHw="
+        }
+      ]
+    },
+    {
+      "Route": "img/photos/unsplash-3.9xbjrmp85z.jpg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "335328"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HWaXaWMoH/QeCMUeHoCLxxYl7Qqez8f9KWaDNFkgQf8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:27:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9xbjrmp85z"
+        },
+        {
+          "Name": "label",
+          "Value": "img/photos/unsplash-3.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HWaXaWMoH/QeCMUeHoCLxxYl7Qqez8f9KWaDNFkgQf8="
+        }
+      ]
+    },
+    {
+      "Route": "img/photos/unsplash-3.jpg",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "335328"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HWaXaWMoH/QeCMUeHoCLxxYl7Qqez8f9KWaDNFkgQf8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:27:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HWaXaWMoH/QeCMUeHoCLxxYl7Qqez8f9KWaDNFkgQf8="
+        }
+      ]
+    },
+    {
+      "Route": "js/app.g2giwgb2qb.js",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\js\\app.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1809757"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KE4cN9PDO46Gf8TAPKMue07toHNmeKQPdgD9fUzC/VQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "g2giwgb2qb"
+        },
+        {
+          "Name": "label",
+          "Value": "js/app.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-KE4cN9PDO46Gf8TAPKMue07toHNmeKQPdgD9fUzC/VQ="
+        }
+      ]
+    },
+    {
+      "Route": "js/app.js",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\js\\app.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1809757"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KE4cN9PDO46Gf8TAPKMue07toHNmeKQPdgD9fUzC/VQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-KE4cN9PDO46Gf8TAPKMue07toHNmeKQPdgD9fUzC/VQ="
+        }
+      ]
+    },
+    {
+      "Route": "js/datatables.ezsrf8ot60.js",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\js\\datatables.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "273259"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ehrWXJTamnhIwOu7fGBvLO400L6ab8agcNpVT3xgK3U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:27:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ezsrf8ot60"
+        },
+        {
+          "Name": "label",
+          "Value": "js/datatables.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ehrWXJTamnhIwOu7fGBvLO400L6ab8agcNpVT3xgK3U="
+        }
+      ]
+    },
+    {
+      "Route": "js/datatables.js",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\js\\datatables.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "273259"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ehrWXJTamnhIwOu7fGBvLO400L6ab8agcNpVT3xgK3U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:27:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ehrWXJTamnhIwOu7fGBvLO400L6ab8agcNpVT3xgK3U="
+        }
+      ]
+    },
+    {
+      "Route": "js/fullcalendar.js",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\js\\fullcalendar.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "271471"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"n5+OKWcv5vkvMcpd3+gX1Pkm+KVVMtwgabO9Y17B+sM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:27:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-n5+OKWcv5vkvMcpd3+gX1Pkm+KVVMtwgabO9Y17B+sM="
+        }
+      ]
+    },
+    {
+      "Route": "js/fullcalendar.v476i9e1sg.js",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\js\\fullcalendar.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "271471"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"n5+OKWcv5vkvMcpd3+gX1Pkm+KVVMtwgabO9Y17B+sM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:27:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v476i9e1sg"
+        },
+        {
+          "Name": "label",
+          "Value": "js/fullcalendar.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-n5+OKWcv5vkvMcpd3+gX1Pkm+KVVMtwgabO9Y17B+sM="
+        }
+      ]
+    },
+    {
+      "Route": "js/settings.14m5ts6s09.js",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\js\\settings.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "21531"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MYxSUMq5ic8pFpoXywdSNYmyyTEIaoGWXkF0fWMOskU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "14m5ts6s09"
+        },
+        {
+          "Name": "label",
+          "Value": "js/settings.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MYxSUMq5ic8pFpoXywdSNYmyyTEIaoGWXkF0fWMOskU="
+        }
+      ]
+    },
+    {
+      "Route": "js/settings.js",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\wwwroot\\js\\settings.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "21531"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MYxSUMq5ic8pFpoXywdSNYmyyTEIaoGWXkF0fWMOskU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 06:26:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MYxSUMq5ic8pFpoXywdSNYmyyTEIaoGWXkF0fWMOskU="
+        }
+      ]
+    },
+    {
+      "Route": "MRPharma.8ca5l3adad.bundle.scp.css",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\MRPharma.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1126"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 13:18:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8ca5l3adad"
+        },
+        {
+          "Name": "label",
+          "Value": "MRPharma.bundle.scp.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk="
+        }
+      ]
+    },
+    {
+      "Route": "MRPharma.8ca5l3adad.styles.css",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\bundle\\MRPharma.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1126"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 13:18:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8ca5l3adad"
+        },
+        {
+          "Name": "label",
+          "Value": "MRPharma.styles.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk="
+        }
+      ]
+    },
+    {
+      "Route": "MRPharma.bundle.scp.css",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\MRPharma.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1126"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 13:18:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk="
+        }
+      ]
+    },
+    {
+      "Route": "MRPharma.styles.css",
+      "AssetFile": "D:\\System\\SB POS\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\bundle\\MRPharma.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1126"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 13:18:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk="
+        }
+      ]
+    }
+  ]
+}

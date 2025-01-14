@@ -1,0 +1,35 @@
+﻿@model IEnumerable<MRPharma.Models.CustomerModel>
+
+
+<h2>List Of Customer</h2>
+<div style="margin-left:750px; padding-bottom:20px">
+	<a type="submit" class="btn btn-primary" asp-controller="Customer" asp-action="Create">Add Customer</a>
+</div>
+<table class="table table-striped">
+	<thead>
+		<tr>
+			<th>Customer</th>
+			<th>Email</th>
+			<th>Address</th>
+			<th>Phone No</th>
+			
+		</tr>
+	</thead>
+	<tbody>
+		@foreach (var user in Model)
+		{
+			<tr>
+				<td>@user.Name</td>
+				<td>@user.Email</td>
+				<td>@user.Address</td>
+				<td>@user.PhoneNo</td>
+
+				<td class="table-action">
+					<a asp-controller="Customer" asp-action="Edit" asp-route-id="@user.Id"><i class="align-middle" data-feather="edit-2"></i></a>
+					<a asp-action="Delete" asp-route-id="@user.Id"><i class="align-middle" data-feather="trash"></i></a>
+				</td>
+			</tr>
+
+		}
+	</tbody>
+</table>

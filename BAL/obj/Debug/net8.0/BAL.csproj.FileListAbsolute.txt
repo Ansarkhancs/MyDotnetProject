@@ -1,0 +1,43 @@
+C:\BAL\bin\Debug\net8.0\BAL.deps.json
+C:\BAL\bin\Debug\net8.0\BAL.dll
+C:\BAL\bin\Debug\net8.0\BAL.pdb
+C:\BAL\obj\Debug\net8.0\BAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\BAL\obj\Debug\net8.0\BAL.AssemblyInfoInputs.cache
+C:\BAL\obj\Debug\net8.0\BAL.AssemblyInfo.cs
+C:\BAL\obj\Debug\net8.0\BAL.csproj.CoreCompileInputs.cache
+C:\BAL\obj\Debug\net8.0\BAL.dll
+C:\BAL\obj\Debug\net8.0\refint\BAL.dll
+C:\BAL\obj\Debug\net8.0\BAL.pdb
+C:\BAL\obj\Debug\net8.0\ref\BAL.dll
+D:\System\MRPharma\BAL\bin\Debug\net8.0\BAL.deps.json
+D:\System\MRPharma\BAL\bin\Debug\net8.0\BAL.dll
+D:\System\MRPharma\BAL\bin\Debug\net8.0\BAL.pdb
+D:\System\MRPharma\BAL\bin\Debug\net8.0\DAL.dll
+D:\System\MRPharma\BAL\bin\Debug\net8.0\DAL.pdb
+D:\System\MRPharma\BAL\obj\Debug\net8.0\BAL.csproj.AssemblyReference.cache
+D:\System\MRPharma\BAL\obj\Debug\net8.0\BAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\System\MRPharma\BAL\obj\Debug\net8.0\BAL.AssemblyInfoInputs.cache
+D:\System\MRPharma\BAL\obj\Debug\net8.0\BAL.AssemblyInfo.cs
+D:\System\MRPharma\BAL\obj\Debug\net8.0\BAL.csproj.CoreCompileInputs.cache
+D:\System\MRPharma\BAL\obj\Debug\net8.0\BAL.sourcelink.json
+D:\System\MRPharma\BAL\obj\Debug\net8.0\BAL.csproj.Up2Date
+D:\System\MRPharma\BAL\obj\Debug\net8.0\BAL.dll
+D:\System\MRPharma\BAL\obj\Debug\net8.0\refint\BAL.dll
+D:\System\MRPharma\BAL\obj\Debug\net8.0\BAL.pdb
+D:\System\MRPharma\BAL\obj\Debug\net8.0\ref\BAL.dll
+D:\System\SB POS\Sb_Pos\BAL\bin\Debug\net8.0\BAL.deps.json
+D:\System\SB POS\Sb_Pos\BAL\bin\Debug\net8.0\BAL.dll
+D:\System\SB POS\Sb_Pos\BAL\bin\Debug\net8.0\BAL.pdb
+D:\System\SB POS\Sb_Pos\BAL\bin\Debug\net8.0\DAL.dll
+D:\System\SB POS\Sb_Pos\BAL\bin\Debug\net8.0\DAL.pdb
+D:\System\SB POS\Sb_Pos\BAL\obj\Debug\net8.0\BAL.csproj.AssemblyReference.cache
+D:\System\SB POS\Sb_Pos\BAL\obj\Debug\net8.0\BAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\System\SB POS\Sb_Pos\BAL\obj\Debug\net8.0\BAL.AssemblyInfoInputs.cache
+D:\System\SB POS\Sb_Pos\BAL\obj\Debug\net8.0\BAL.AssemblyInfo.cs
+D:\System\SB POS\Sb_Pos\BAL\obj\Debug\net8.0\BAL.csproj.CoreCompileInputs.cache
+D:\System\SB POS\Sb_Pos\BAL\obj\Debug\net8.0\BAL.sourcelink.json
+D:\System\SB POS\Sb_Pos\BAL\obj\Debug\net8.0\BAL.csproj.Up2Date
+D:\System\SB POS\Sb_Pos\BAL\obj\Debug\net8.0\BAL.dll
+D:\System\SB POS\Sb_Pos\BAL\obj\Debug\net8.0\refint\BAL.dll
+D:\System\SB POS\Sb_Pos\BAL\obj\Debug\net8.0\BAL.pdb
+D:\System\SB POS\Sb_Pos\BAL\obj\Debug\net8.0\ref\BAL.dll

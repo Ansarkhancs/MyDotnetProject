@@ -1,0 +1,44 @@
+C:\DAL\bin\Debug\net8.0\DAL.deps.json
+C:\DAL\bin\Debug\net8.0\DAL.runtimeconfig.json
+C:\DAL\bin\Debug\net8.0\DAL.dll
+C:\DAL\bin\Debug\net8.0\DAL.pdb
+C:\DAL\obj\Debug\net8.0\DAL.csproj.AssemblyReference.cache
+C:\DAL\obj\Debug\net8.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\DAL\obj\Debug\net8.0\DAL.AssemblyInfoInputs.cache
+C:\DAL\obj\Debug\net8.0\DAL.AssemblyInfo.cs
+C:\DAL\obj\Debug\net8.0\DAL.csproj.CoreCompileInputs.cache
+C:\DAL\obj\Debug\net8.0\DAL.dll
+C:\DAL\obj\Debug\net8.0\refint\DAL.dll
+C:\DAL\obj\Debug\net8.0\DAL.pdb
+C:\DAL\obj\Debug\net8.0\DAL.genruntimeconfig.cache
+C:\DAL\obj\Debug\net8.0\ref\DAL.dll
+D:\System\MRPharma\DAL\bin\Debug\net8.0\DAL.deps.json
+D:\System\MRPharma\DAL\bin\Debug\net8.0\DAL.runtimeconfig.json
+D:\System\MRPharma\DAL\bin\Debug\net8.0\DAL.dll
+D:\System\MRPharma\DAL\bin\Debug\net8.0\DAL.pdb
+D:\System\MRPharma\DAL\obj\Debug\net8.0\DAL.csproj.AssemblyReference.cache
+D:\System\MRPharma\DAL\obj\Debug\net8.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\System\MRPharma\DAL\obj\Debug\net8.0\DAL.AssemblyInfoInputs.cache
+D:\System\MRPharma\DAL\obj\Debug\net8.0\DAL.AssemblyInfo.cs
+D:\System\MRPharma\DAL\obj\Debug\net8.0\DAL.csproj.CoreCompileInputs.cache
+D:\System\MRPharma\DAL\obj\Debug\net8.0\DAL.sourcelink.json
+D:\System\MRPharma\DAL\obj\Debug\net8.0\DAL.dll
+D:\System\MRPharma\DAL\obj\Debug\net8.0\refint\DAL.dll
+D:\System\MRPharma\DAL\obj\Debug\net8.0\DAL.pdb
+D:\System\MRPharma\DAL\obj\Debug\net8.0\DAL.genruntimeconfig.cache
+D:\System\MRPharma\DAL\obj\Debug\net8.0\ref\DAL.dll
+D:\System\SB POS\Sb_Pos\DAL\bin\Debug\net8.0\DAL.deps.json
+D:\System\SB POS\Sb_Pos\DAL\bin\Debug\net8.0\DAL.runtimeconfig.json
+D:\System\SB POS\Sb_Pos\DAL\bin\Debug\net8.0\DAL.dll
+D:\System\SB POS\Sb_Pos\DAL\bin\Debug\net8.0\DAL.pdb
+D:\System\SB POS\Sb_Pos\DAL\obj\Debug\net8.0\DAL.csproj.AssemblyReference.cache
+D:\System\SB POS\Sb_Pos\DAL\obj\Debug\net8.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\System\SB POS\Sb_Pos\DAL\obj\Debug\net8.0\DAL.AssemblyInfoInputs.cache
+D:\System\SB POS\Sb_Pos\DAL\obj\Debug\net8.0\DAL.AssemblyInfo.cs
+D:\System\SB POS\Sb_Pos\DAL\obj\Debug\net8.0\DAL.csproj.CoreCompileInputs.cache
+D:\System\SB POS\Sb_Pos\DAL\obj\Debug\net8.0\DAL.sourcelink.json
+D:\System\SB POS\Sb_Pos\DAL\obj\Debug\net8.0\DAL.dll
+D:\System\SB POS\Sb_Pos\DAL\obj\Debug\net8.0\refint\DAL.dll
+D:\System\SB POS\Sb_Pos\DAL\obj\Debug\net8.0\DAL.pdb
+D:\System\SB POS\Sb_Pos\DAL\obj\Debug\net8.0\DAL.genruntimeconfig.cache
+D:\System\SB POS\Sb_Pos\DAL\obj\Debug\net8.0\ref\DAL.dll

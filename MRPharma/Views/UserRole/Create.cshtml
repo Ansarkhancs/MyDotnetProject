@@ -1,0 +1,42 @@
+﻿@model MRPharma.Models.UserRoleModel
+
+<h2>Add User Role</h2>
+
+
+<form id="userRoleForm" asp-action="Create" asp-controller="UserRole">
+	<div class="row">
+		<div class="mb-3 col-md-6">
+			<label class="form-label" asp-for="Name">User Role <span class="text-danger">*</span></label>
+			<input type="text" class="form-control" placeholder="Please Add User Role" asp-for="Name" required>
+			<span asp-validation-for="Name" class="text-danger"></span>
+		</div>
+	</div>
+
+	<div class="mb-3">
+		<label class="form-check m-0">
+			<input type="checkbox" class="form-check-input" asp-for="IsActive">
+			<span class="form-check-label">IsActive</span>
+		</label>
+	</div>
+	<button id="submitButton" type="submit" class="btn btn-primary" disabled>Submit</button>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script>
+        function checkForm() {
+            var isValid = true;
+            $('#userRoleForm input[required]').each(function () {
+                if ($.trim($(this).val()) == '') {
+                    isValid = false;
+                    return false;
+                }
+            });
+            $('#submitButton').prop('disabled', !isValid);
+        }
+        $('#userRoleForm input[required]').on('input', checkForm);
+        checkForm();
+    </script>
+}

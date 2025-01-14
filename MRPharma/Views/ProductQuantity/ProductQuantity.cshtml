@@ -1,0 +1,61 @@
+﻿@model IEnumerable<MRPharma.Models.ProductQuantityModel>
+
+<div class="card" style="width: 7rem; position:absolute;top:90px; right:100px;background-color:#F5F7FB">
+    <ul class="list-group list-group-flush" style="list-style-type: none;">
+
+        <li class="card-title"><span class="badge bg-success" style="height:15px; width:22px"> </span> High stock</li>
+        <li class="card-title"> <span class="badge bg-warning" style="height:15px; width:22px"> </span> Low stock</li>
+        <li class="card-title"><span class="badge bg-danger" style="height:15px; width:22px"> </span> Zero stock</li>
+    </ul>
+</div>
+
+   
+<main class="content">
+    <div class="container-fluid p-0">
+       
+        <div class="mb-3">
+            <h1 class="h3 d-inline align-middle">Stock Reports</h1>
+        </div>
+
+        <div class="card">
+            <div class="card-header pb-0">
+                <h5 class="card-title mb-0">Quantity Details</h5>
+                
+            </div>
+            <div class="card-body">
+                <table id="datatables-orders" class="table table-responsive table-striped" width="100%">
+                    <thead>
+                        <tr>
+                            <th>Product Name</th>
+                            <th>Remaining Quantity</th>
+
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var product in Model)
+                        {
+                            <tr>
+                                <td>@product.ProductName</td>
+                                <td>
+                                    @if (product.Quantity == 0)
+                                    {
+                                        <span class="badge bg-danger">Out of Stock</span>
+                                    }
+                                    else if (product.Quantity < 50)
+                                    {
+                                        <span class="badge bg-warning">@product.Quantity</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-success">@product.Quantity</span>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+</main>

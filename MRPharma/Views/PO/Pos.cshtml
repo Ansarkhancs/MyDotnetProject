@@ -1,0 +1,54 @@
+﻿@model IEnumerable<MRPharma.Models.POMainModel>
+
+<main class="content">
+    <div class="container-fluid p-0">
+
+        <div class="mb-3">
+            <a type="submit" class="btn btn-primary" asp-controller="PO" asp-action="Create" style="margin-left:725px;">Add PO</a>
+           
+            
+        </div>
+    
+        <div class="card">
+            <div class="card-header pb-0">
+                <h5 class="card-title mb-0">Purchase Orders</h5>
+            </div>
+            <div class="card-body">
+                <table id="datatables-orders" class="table table-responsive table-striped" width="100%">
+                    <thead>
+                        <tr>
+                            <th>PO Number</th>
+                            <th>Date</th>
+                            <th>Vendor</th>
+                            <th>Note</th>
+                            <th>Total PO Price</th>
+                            <th>Details</th> 
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var po in Model)
+                        {
+                            <tr>
+                                <td>@po.PONumber</td>
+                                <td>@po.PODate.ToString("dd/MM/yyyy")</td>
+                                <td>@po.RoleName</td>
+                                <td>@po.Note</td>
+                                <td>@po.TotalPOPrice</td>
+                                <td>
+                                    <a asp-controller="PO" asp-action="Details" asp-route-id="@po.Id"><i class="align-middle me-2 fas fa-fw fa-eye"></i></a>
+                                </td>
+                                <td class="table-action">
+                                    <a asp-controller="PO" asp-action="Edit" asp-route-id="@po.Id"><i class="align-middle" data-feather="edit-2"></i></a>
+                                    <a asp-action="Delete" asp-route-id="@po.Id"><i class="align-middle" data-feather="trash"></i></a>
+                                
+
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+</main>

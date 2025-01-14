@@ -1,0 +1,254 @@
+﻿@model MRPharma.Models.POMainModel
+
+<div class="container ">
+
+
+    <form asp-action="Create" asp-controller="PO">
+
+
+        <div class="row">
+            <h3 style="font-weight:bold">Purchase Order</h3>
+            <div class="mb-3 col-md-6">
+                <label class="form-label">PO Number</label>
+                <input type="text" class="form-control" placeholder="Enter PO Number" asp-for="PONumber" style="background-color: #e3e3e3;" readonly>
+            </div>
+            <div class="mb-3 col-md-6">
+                <label class="form-label">PO Date</label>
+                <input type="date" class="form-control" asp-for="PODate" />
+            </div>
+        </div>
+
+
+        <div class="row">
+            <div class="mb-3 col-md-6">
+                <label class="form-label" asp-for="VendorId">Vendor</label>
+                <select class="form-select" asp-for="VendorId" asp-items="ViewBag.Vendor">
+                    <option value="" disabled selected>Select Vendor...</option>
+                </select>
+            </div>
+            <div class="mb-3 col-md-6">
+                <label class="form-label" asp-for="Note">Note</label>
+                <input type="text" class="form-control" asp-for="Note" placeholder="Write your comments here" />
+            </div>
+        </div>
+
+
+        <hr />
+        <h4 style="font-weight:bold">Product Details</h4>
+        <hr />
+
+
+        <div class="row">
+            <div class="mb-3 col-md-6">
+                <select id="productDropdown" class="form-select" name="PODetails.ProductId" asp-items="ViewBag.Product">
+                    <option value="" disabled selected>Select Product...</option>
+                </select>
+                <div id="productError" class="text-danger" style="display: none;">Please select a product.</div>
+                <div id="ExistErrorMessage" class="text-danger" style="display: none;">This product is already select.</div>
+            </div>
+            <div class="mb-3 col-md-6">
+                <button id="btnAddDetailRow" type="button" class="btn btn-success visible">Add Purchase Order</button>
+            </div>
+        </div>
+
+
+
+        <div class="col-12 ml-5">
+
+            <table id="CodesTable" class="table table-borderless table-sm mb-0 pb-0">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Quantity</th>
+                        <th>Price</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @for (int i = 0; i < Model.PODetails.Count; i++)
+                    {
+                        <tr class="detail-row" style="display: none;">
+                            <td>
+                                <input name="PODetails[@i].ProductId" type="hidden" value="" />
+                                <input type="text" name="PODetails[@i].ProductId" class="form-control" style="background-color: #e3e3e3;" readonly />
+                            </td>
+                            <td>
+                                <input name="PODetails[@i].Quantity" class="form-control" placeholder="Enter Quantity..." oninput="calculateTotalPrice(this)" />
+                            </td>
+                            <td>
+                                <input name="PODetails[@i].PurchasePrice" class="form-control" placeholder="Enter Price..." oninput="calculateTotalPrice(this)" />
+                            </td>
+                            <td>
+                                <input name="PODetails[@i].TotalPrice" class="form-control" style="background-color: #e3e3e3;" readonly />
+                            </td>
+                            <td style="width:60px;">
+                                <button id="btnremove-@i" type="button" class="btn btn-sm btn-danger visible">
+                                    Delete
+                                </button>
+                            </td>
+                        </tr>
+
+                    }
+                </tbody>
+            </table>
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-8"></div>
+                    <div class="col-1 detail-row" style="margin-left:-61px;margin-top:10px; display: none;">
+                        <label class="form-label" style="white-space: nowrap;padding-top:8px;font-weight:bold">Total Price</label> &nbsp;
+                    </div>
+                    <div class="col-3 detail-row" style="margin-top:10px; display: none;">
+                        <input type="text" class="form-control" id="totalPurchasePrice" style="background-color: #e3e3e3;" asp-for="TotalPOPrice" readonly>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div style="padding-left:5px; padding-top:10px">
+            <button type="submit" class="btn btn-primary btn-lg">Submit</button>
+        </div>
+
+    </form>
+</div>
+
+
+@section Scripts {
+    <script>
+
+        var isFirstClick = true;
+
+        document.addEventListener("DOMContentLoaded", function () {
+            attachDeleteEventListeners();
+        });
+
+
+
+        function attachDeleteEventListeners() {
+            document.querySelectorAll("[id^=btnremove]").forEach(function (button) {
+                button.addEventListener("click", function () {
+                    var rows = document.querySelectorAll("#CodesTable tbody tr");
+                    if (rows.length === 1) {
+                        var inputs = this.closest("tr").querySelectorAll("input");
+                        inputs.forEach(function (input) {
+                            input.value = "";
+                        });
+                    } else {
+                        var row = this.closest("tr");
+                        row.remove();
+                    }
+                    updateTotalPurchasePrice();
+                });
+            });
+        }
+
+
+
+        function replaceFirstRow(i) {
+            var firstRow = document.querySelector("#CodesTable tbody tr:first-child");
+            var selectedProductId = document.querySelector("#productDropdown").value;
+            var selectedProductName = document.querySelector("#productDropdown option:checked").text;
+            firstRow.querySelector("input[name$='ProductId']").value = selectedProductId;
+            firstRow.querySelector("input[type='text']").value = selectedProductName;
+            firstRow.querySelectorAll("input[type='text']").forEach(function (input) {
+                if (input.name !== "PODetails[" + i + "].ProductId") {
+                    input.value = "";
+                }
+            });
+            attachDeleteEventListeners();
+            updateTotalPurchasePrice();
+        }
+
+
+
+        function addNewRow(productId) {
+            if (!productId) {
+                document.getElementById("productError").style.display = "block";
+                return;
+            }
+
+            document.getElementById("productError").style.display = "none";
+
+            var alreadySelected = false;
+            document.querySelectorAll("input[name$='.ProductId']").forEach(function (input) {
+                if (input.value == productId) {
+                    alreadySelected = true;
+                }
+            });
+
+            if (alreadySelected) {
+                document.getElementById("ExistErrorMessage").style.display = "block";
+                
+                return;
+            }
+            document.getElementById("ExistErrorMessage").style.display = "none";
+
+            var lastRow = document.querySelector("#CodesTable tbody tr:last-child");
+            var newRow = lastRow.cloneNode(true);
+            var newIndex = document.querySelectorAll("#CodesTable tbody tr").length;
+            var selectedProductName = document.querySelector("#productDropdown option[value='" + productId + "']").text;
+
+            newRow.querySelector("input[name$='ProductId']").value = productId;
+            newRow.querySelector("input[type='text']").value = selectedProductName;
+            newRow.querySelector("input[name$='.Quantity']").value = "";
+            newRow.querySelector("input[name$='.PurchasePrice']").value = "";
+
+            newRow.querySelectorAll("input[type='text']").forEach(function (input) {
+                if (input.name.indexOf("ProductId") === -1) {
+                    input.value = "";
+                }
+            });
+
+            newRow.querySelectorAll("input, select").forEach(function (input) {
+                input.name = input.name.replace(/\[\d+\]/, "[" + newIndex + "]");
+            });
+
+            document.querySelector("#CodesTable tbody").appendChild(newRow);
+            newRow.classList.remove("hidden");
+            attachDeleteEventListeners();
+            updateTotalPurchasePrice();
+        }
+
+
+
+        document.getElementById("btnAddDetailRow").addEventListener("click", function () {
+            if (isFirstClick) {
+                replaceFirstRow(0);
+                isFirstClick = false;
+            } else {
+                var selectedProductId = document.querySelector("select[name='PODetails.ProductId']").value;
+                var rowCount = document.querySelectorAll("#CodesTable tbody tr").length;
+                addNewRow(selectedProductId, rowCount);
+            }
+            document.querySelector("select[name='PODetails.ProductId']").value = "";
+
+            document.querySelectorAll(".detail-row").forEach(function (row) {
+                row.style.display = "table-row";
+            });
+        });
+
+
+
+        function calculateTotalPrice(input) {
+            var row = input.closest("tr");
+            var quantity = parseFloat(row.querySelector("input[name$='.Quantity']").value) || 0;
+            var price = parseFloat(row.querySelector("input[name$='.PurchasePrice']").value) || 0;
+            var totalPrice = quantity * price;
+            row.querySelector("input[name$='.TotalPrice']").value = isNaN(totalPrice) ? "" : totalPrice.toFixed(2);
+            updateTotalPurchasePrice();
+        }
+
+
+
+        function updateTotalPurchasePrice() {
+            var total = 0;
+            document.querySelectorAll("input[name$='.TotalPrice']").forEach(function (input) {
+                total += parseFloat(input.value) || 0;
+            });
+            document.getElementById("totalPurchasePrice").value = isNaN(total) ? "" : total.toFixed(2);
+        }
+
+
+    </script>
+}

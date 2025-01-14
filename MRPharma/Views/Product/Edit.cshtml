@@ -1,0 +1,83 @@
+﻿@model MRPharma.Models.ProductModel
+
+<h2>Update Product</h2>
+
+
+<form id="productForm"  asp-action="Edit" asp-controller="Product">
+	<div class="row">
+		<div class="mb-3 col-md-6">
+			<label class="form-label" asp-for="Name">Product Name <span class="text-danger">*</span></label> 
+			<input type="text" class="form-control" placeholder="Write the product Name" asp-for="Name" required>
+			<span asp-validation-for="Name" class="text-danger"></span>
+		</div>
+		
+	</div>
+
+	<div class="row">
+		<div class="mb-3 col-md-6">
+			<label class="form-label" asp-for="Company">Company <span class="text-danger">*</span></label>
+			<input type="text" class="form-control" placeholder="Write the company name" asp-for="Company" required>
+			<span asp-validation-for="Company" class="text-danger"></span>
+		</div>
+		
+	</div>
+
+
+	<div class="row">
+		<div class="mb-3 col-md-6">
+			<label asp-for="TypeId" class="control-label">Product Type <span class="text-danger">*</span></label>
+			<select asp-for="TypeId" class="form-control" asp-items="ViewBag.Roles" required>
+				<option value="">Select Role</option>
+			</select>
+			<span asp-validation-for="TypeId" class="text-danger"></span>
+
+			
+		</div>
+		
+	</div
+	<div class="row">
+		<div class="mb-3 col-md-6">
+			<label class="form-label" asp-for="Description">Description <span class="text-danger">*</span></label>
+			<input type="text" class="form-control" placeholder="Write the description" asp-for="Description" required>
+			<span asp-validation-for="Description" class="text-danger"></span>
+		</div>
+		<div class="mb-3 col-md-6">
+			<label class="form-check">
+			<input type="checkbox" class="form-check-input" asp-for="Status">
+			<span class="form-check-label">IsActive</span>
+		</label>
+		</div>
+		<div class="mb-3">
+			<button id="submitButton" type="submit" class="btn btn-primary" disabled>Update</button>
+		</div>
+		
+	</div>
+
+
+
+</form>
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+    <script>
+        
+        function checkForm() {
+            var isValid = true;
+            $('#productForm input[required], #productForm select[required]').each(function () {
+                if ($.trim($(this).val()) == '') {
+                    isValid = false;
+                    return false;
+                }
+            });
+
+           
+            $('#submitButton').prop('disabled', !isValid);
+        }
+
+        
+        $('#productForm input[required], #productForm select[required]').on('input change', checkForm);
+
+        
+        checkForm();
+    </script>
+}
+

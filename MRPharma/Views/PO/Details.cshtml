@@ -1,0 +1,43 @@
+﻿@using DAL.Enities
+
+@model MRPharma.Models.POMainModel
+
+<main class="content">
+    <div class="container-fluid p-0">
+
+        <div class="mb-3">
+            <h1 class="h3 d-inline align-middle">Order Details</h1>
+        </div>
+
+        <div class="card">
+            <div class="card-header pb-0">
+                <h5 class="card-title mb-0">Order Details</h5>
+            </div>
+            <div class="card-body">
+                <table id="datatables-orders" class="table table-responsive table-striped" width="100%">
+                    <thead>
+                        <tr>
+                            <th>Product Name</th>
+                            <th>Quantity</th>
+                            <th>Purchase price</th>
+                            <th>Total Price</th>
+                            
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var detail in Model.PODetails)
+                        {
+                            <tr>
+                                <td>@Model.ProductName(detail.ProductId)</td>
+                                <td>@detail.Quantity</td>
+                                <td>@detail.PurchasePrice</td>
+                                <td>@detail.TotalPrice</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+</main>

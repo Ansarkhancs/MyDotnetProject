@@ -1,0 +1,43 @@
+﻿@model MRPharma.Models.ProductTypeModel
+
+<h2>Add Product Type</h2>
+
+
+<form id="productTypeForm" asp-action="Edit" asp-controller="ProductType">
+	<div class="row">
+		<div class="mb-3 col-md-6">
+            <label class="form-label" asp-for="Name">Product Type <span class="text-danger">*</span></label>
+			<input type="text" class="form-control" placeholder="Please Add your Product Type" asp-for="Name" required>
+			<span asp-validation-for="Name" class="text-danger"></span>
+		</div>
+	</div>
+
+	<div class="mb-3">
+		<label class="form-check m-0">
+			<input type="checkbox" class="form-check-input" asp-for="IsActive">
+			<span class="form-check-label">IsActive</span>
+		</label>
+	</div>
+	<button id="submitButton" type="submit" class="btn btn-primary" disabled>Submit</button>
+</form>
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script>
+        
+        function checkForm() {
+            var isValid = true;
+            $('#productTypeForm input[required]').each(function () {
+                if ($.trim($(this).val()) == '') {
+                    isValid = false;
+                    return false; 
+                }
+            });
+            $('#submitButton').prop('disabled', !isValid);
+        }
+        $('#productTypeForm input[required]').on('input', checkForm);
+
+        checkForm();
+    </script>
+}

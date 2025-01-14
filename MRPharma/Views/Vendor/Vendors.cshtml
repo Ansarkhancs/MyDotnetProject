@@ -1,0 +1,40 @@
+﻿@model IEnumerable<MRPharma.Models.VendorModel>
+
+
+<h2>List Of Vendors</h2>
+<div style="margin-left:750px; padding-bottom:20px">
+	<a type="submit" class="btn btn-primary" asp-controller="Vendor" asp-action="Create">Add Vendor</a>
+</div>
+<table class="table table-striped">
+	<thead>
+		<tr>
+			<th>Vendor Name</th>
+			<th>Location</th>
+			<th>Status</th>
+		</tr>
+	</thead>
+	<tbody>
+		@foreach (var user in Model)
+		{
+			<tr>
+				<td>@user.Name</td>
+				<td>@user.Location</td>
+				<td class="d-none d-md-table-cell">
+					@if (user.Status)
+					{
+						<span class="badge bg-success">Active</span>
+					}
+					else
+					{
+						<span class="badge bg-danger">Inactive</span>
+					}
+				</td>
+				<td class="table-action">
+					<a asp-controller="Vendor" asp-action="Edit" asp-route-id="@user.Id"><i class="align-middle" data-feather="edit-2"></i></a>
+					<a asp-action="Delete" asp-route-id="@user.Id"><i class="align-middle" data-feather="trash"></i></a>
+				</td>
+			</tr>
+
+		}
+	</tbody>
+</table>

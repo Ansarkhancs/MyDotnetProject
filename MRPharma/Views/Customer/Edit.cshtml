@@ -1,0 +1,68 @@
+﻿@model MRPharma.Models.CustomerModel
+
+<h2>Edit Customer</h2>
+
+<form id="customerForm" asp-action="Edit" asp-controller="Customer">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="row">
+        <div class="mb-3 col-md-6">
+            <label class="form-label" asp-for="Name">Customer Name <span class="text-danger">*</span></label>
+            <input type="text" class="form-control" asp-for="Name" placeholder="Write the customer name here" required>
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="mb-3 col-md-6">
+            <label class="form-label" asp-for="Email">Email <span class="text-danger">*</span></label>
+            <input type="text" class="form-control" asp-for="Email" placeholder="Write your email here" required>
+            <span asp-validation-for="Email" class="text-danger"></span>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="mb-3 col-md-6">
+            <label class="form-label" asp-for="Address">Address <span class="text-danger">*</span></label>
+            <input type="text" class="form-control" asp-for="Address" placeholder="Write your address here" required>
+            <span asp-validation-for="Address" class="text-danger"></span>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="mb-3 col-md-6">
+            <label class="form-label" asp-for="PhoneNo">Phone No <span class="text-danger">*</span></label>
+            <input type="text" class="form-control" asp-for="PhoneNo" placeholder="Write your phone No here" required>
+            <span asp-validation-for="PhoneNo" class="text-danger"></span>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="mb-3">
+            <button id="submitButton" type="submit" class="btn btn-primary" disabled>Update</button>
+        </div>
+    </div>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script>
+        function checkForm() {
+            var isValid = true;
+            $('#customerForm input[required]').each(function () {
+                if ($.trim($(this).val()) == '') {
+                    isValid = false;
+                    return false;
+                }
+            });
+
+            $('#submitButton').prop('disabled', !isValid);
+        }
+
+        $('#customerForm input[required]').on('input', checkForm);
+
+        checkForm();
+    </script>
+}

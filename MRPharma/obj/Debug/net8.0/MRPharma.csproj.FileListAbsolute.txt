@@ -1,0 +1,806 @@
+C:\MRPharma\bin\Debug\net8.0\appsettings.Development.json
+C:\MRPharma\bin\Debug\net8.0\appsettings.json
+C:\MRPharma\bin\Debug\net8.0\MRPharma.staticwebassets.runtime.json
+C:\MRPharma\bin\Debug\net8.0\MRPharma.exe
+C:\MRPharma\bin\Debug\net8.0\MRPharma.deps.json
+C:\MRPharma\bin\Debug\net8.0\MRPharma.runtimeconfig.json
+C:\MRPharma\bin\Debug\net8.0\MRPharma.dll
+C:\MRPharma\bin\Debug\net8.0\MRPharma.pdb
+C:\MRPharma\bin\Debug\net8.0\Azure.Core.dll
+C:\MRPharma\bin\Debug\net8.0\Azure.Identity.dll
+C:\MRPharma\bin\Debug\net8.0\Humanizer.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.Build.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\MRPharma\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\MRPharma\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\MRPharma\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\MRPharma\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\MRPharma\bin\Debug\net8.0\NuGet.Common.dll
+C:\MRPharma\bin\Debug\net8.0\NuGet.Configuration.dll
+C:\MRPharma\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+C:\MRPharma\bin\Debug\net8.0\NuGet.Frameworks.dll
+C:\MRPharma\bin\Debug\net8.0\NuGet.LibraryModel.dll
+C:\MRPharma\bin\Debug\net8.0\NuGet.Packaging.dll
+C:\MRPharma\bin\Debug\net8.0\NuGet.ProjectModel.dll
+C:\MRPharma\bin\Debug\net8.0\NuGet.Protocol.dll
+C:\MRPharma\bin\Debug\net8.0\NuGet.Versioning.dll
+C:\MRPharma\bin\Debug\net8.0\System.CodeDom.dll
+C:\MRPharma\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\MRPharma\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\MRPharma\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\MRPharma\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\MRPharma\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\MRPharma\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\MRPharma\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\MRPharma\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\MRPharma\bin\Debug\net8.0\System.Memory.Data.dll
+C:\MRPharma\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+C:\MRPharma\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\MRPharma\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\MRPharma\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\MRPharma\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\MRPharma\bin\Debug\net8.0\af\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ar\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\az\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\bg\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\cs\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\da\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\de\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\el\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\es\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\fa\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\fr\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\he\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\hr\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\hu\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\hy\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\id\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\is\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\it\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ja\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ku\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\lv\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\mt\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\nb\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\nl\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\pl\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\pt\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ro\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ru\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\sk\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\sl\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\sr\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\sv\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\tr\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\uk\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\vi\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+C:\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\MRPharma\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\MRPharma\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\MRPharma\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\MRPharma\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\MRPharma\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
+C:\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
+C:\MRPharma\obj\Debug\net8.0\MRPharma.csproj.AssemblyReference.cache
+C:\MRPharma\obj\Debug\net8.0\MRPharma.GeneratedMSBuildEditorConfig.editorconfig
+C:\MRPharma\obj\Debug\net8.0\MRPharma.AssemblyInfoInputs.cache
+C:\MRPharma\obj\Debug\net8.0\MRPharma.AssemblyInfo.cs
+C:\MRPharma\obj\Debug\net8.0\MRPharma.csproj.CoreCompileInputs.cache
+C:\MRPharma\obj\Debug\net8.0\MRPharma.MvcApplicationPartsAssemblyInfo.cache
+C:\MRPharma\obj\Debug\net8.0\MRPharma.RazorAssemblyInfo.cache
+C:\MRPharma\obj\Debug\net8.0\MRPharma.RazorAssemblyInfo.cs
+C:\MRPharma\obj\Debug\net8.0\staticwebassets.build.json
+C:\MRPharma\obj\Debug\net8.0\staticwebassets.development.json
+C:\MRPharma\obj\Debug\net8.0\staticwebassets\msbuild.MRPharma.Microsoft.AspNetCore.StaticWebAssets.props
+C:\MRPharma\obj\Debug\net8.0\staticwebassets\msbuild.build.MRPharma.props
+C:\MRPharma\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.MRPharma.props
+C:\MRPharma\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.MRPharma.props
+C:\MRPharma\obj\Debug\net8.0\staticwebassets.pack.json
+C:\MRPharma\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\MRPharma\obj\Debug\net8.0\scopedcss\bundle\MRPharma.styles.css
+C:\MRPharma\obj\Debug\net8.0\scopedcss\projectbundle\MRPharma.bundle.scp.css
+C:\MRPharma\obj\Debug\net8.0\MRPharma.csproj.CopyComplete
+C:\MRPharma\obj\Debug\net8.0\MRPharma.dll
+C:\MRPharma\obj\Debug\net8.0\refint\MRPharma.dll
+C:\MRPharma\obj\Debug\net8.0\MRPharma.pdb
+C:\MRPharma\obj\Debug\net8.0\MRPharma.genruntimeconfig.cache
+C:\MRPharma\obj\Debug\net8.0\ref\MRPharma.dll
+C:\MRPharma\bin\Debug\net8.0\BAL.dll
+C:\MRPharma\bin\Debug\net8.0\DAL.dll
+C:\MRPharma\bin\Debug\net8.0\BAL.pdb
+C:\MRPharma\bin\Debug\net8.0\DAL.pdb
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\appsettings.Development.json
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\appsettings.json
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\MRPharma.staticwebassets.runtime.json
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\MRPharma.staticwebassets.endpoints.json
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\MRPharma.exe
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\MRPharma.deps.json
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\MRPharma.runtimeconfig.json
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\MRPharma.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\MRPharma.pdb
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Azure.Core.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Azure.Identity.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\BCrypt.Net-Core.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\BouncyCastle.Crypto.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\HtmlRenderer.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\HtmlRenderer.PdfSharp.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Humanizer.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\itextsharp.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.Build.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\NuGet.Common.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\PdfSharp.Charting.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\PdfSharp.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\PdfSharpCore.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ICSharpCode.SharpZipLib.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\SixLabors.Fonts.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\SixLabors.ImageSharp.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\System.CodeDom.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\System.Memory.Data.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\de\PdfSharp.Charting.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\de\PdfSharp.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\de\PdfSharpCore.resources.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\BAL.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\DAL.dll
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\BAL.pdb
+D:\System\MRPharma\MRPharma\bin\Debug\net8.0\DAL.pdb
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\MRPharma.csproj.AssemblyReference.cache
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\MRPharma.GeneratedMSBuildEditorConfig.editorconfig
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\MRPharma.AssemblyInfoInputs.cache
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\MRPharma.AssemblyInfo.cs
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\MRPharma.csproj.CoreCompileInputs.cache
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\MRPharma.MvcApplicationPartsAssemblyInfo.cache
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\MRPharma.RazorAssemblyInfo.cache
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\MRPharma.RazorAssemblyInfo.cs
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\MRPharma.sourcelink.json
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\scopedcss\bundle\MRPharma.styles.css
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\scopedcss\projectbundle\MRPharma.bundle.scp.css
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\staticwebassets.build.json
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\staticwebassets.development.json
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\staticwebassets\msbuild.MRPharma.Microsoft.AspNetCore.StaticWebAssets.props
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\staticwebassets\msbuild.MRPharma.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\staticwebassets\msbuild.build.MRPharma.props
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.MRPharma.props
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.MRPharma.props
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\staticwebassets.pack.json
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\MRPharma.csproj.Up2Date
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\MRPharma.dll
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\refint\MRPharma.dll
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\MRPharma.pdb
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\MRPharma.genruntimeconfig.cache
+D:\System\MRPharma\MRPharma\obj\Debug\net8.0\ref\MRPharma.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\appsettings.Development.json
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\appsettings.json
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\MRPharma.staticwebassets.endpoints.json
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\MRPharma.staticwebassets.runtime.json
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\MRPharma.exe
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\MRPharma.deps.json
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\MRPharma.runtimeconfig.json
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\MRPharma.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\MRPharma.pdb
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Azure.Core.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Azure.Identity.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\BCrypt.Net-Core.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\BouncyCastle.Crypto.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\HtmlRenderer.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\HtmlRenderer.PdfSharp.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Humanizer.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\itextsharp.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.Build.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\NuGet.Common.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\PdfSharp.Charting.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\PdfSharp.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\PdfSharpCore.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ICSharpCode.SharpZipLib.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\SixLabors.Fonts.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\SixLabors.ImageSharp.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\System.CodeDom.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\System.Memory.Data.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\de\PdfSharp.Charting.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\de\PdfSharp.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\de\PdfSharpCore.resources.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\BAL.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\DAL.dll
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\BAL.pdb
+D:\System\SB POS\Sb_Pos\MRPharma\bin\Debug\net8.0\DAL.pdb
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\MRPharma.csproj.AssemblyReference.cache
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\MRPharma.GeneratedMSBuildEditorConfig.editorconfig
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\MRPharma.AssemblyInfoInputs.cache
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\MRPharma.AssemblyInfo.cs
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\MRPharma.csproj.CoreCompileInputs.cache
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\MRPharma.MvcApplicationPartsAssemblyInfo.cache
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\MRPharma.RazorAssemblyInfo.cache
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\MRPharma.RazorAssemblyInfo.cs
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\MRPharma.sourcelink.json
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\scopedcss\bundle\MRPharma.styles.css
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\scopedcss\projectbundle\MRPharma.bundle.scp.css
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\staticwebassets.build.json
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\staticwebassets.development.json
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\staticwebassets\msbuild.MRPharma.Microsoft.AspNetCore.StaticWebAssets.props
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\staticwebassets\msbuild.MRPharma.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\staticwebassets\msbuild.build.MRPharma.props
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.MRPharma.props
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.MRPharma.props
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\staticwebassets.pack.json
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\MRPharma.csproj.Up2Date
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\MRPharma.dll
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\refint\MRPharma.dll
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\MRPharma.pdb
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\MRPharma.genruntimeconfig.cache
+D:\System\SB POS\Sb_Pos\MRPharma\obj\Debug\net8.0\ref\MRPharma.dll
