@@ -12,8 +12,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace DAL.Migrations
 {
     [DbContext(typeof(MRContext))]
-    [Migration("20250116065658_Customerkata")]
-    partial class Customerkata
+    [Migration("20250122063739_modifykata")]
+    partial class modifykata
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -63,12 +63,37 @@ namespace DAL.Migrations
                     b.Property<DateTime>("OrderDate")
                         .HasColumnType("datetime2");
 
-                    b.Property<decimal>("RemaningAmount")
-                        .HasColumnType("decimal(18,2)");
+                    b.Property<int>("RemaningAmount")
+                        .HasColumnType("int");
 
                     b.HasKey("Id");
 
                     b.ToTable("CustomerKatas");
+                });
+
+            modelBuilder.Entity("DAL.Enities.DailyExpenses", b =>
+                {
+                    b.Property<Guid>("ID")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<int>("Amount")
+                        .HasColumnType("int");
+
+                    b.Property<string>("CreatedBy")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime>("Date")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("Note")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("ID");
+
+                    b.ToTable("DailyExpenses");
                 });
 
             modelBuilder.Entity("DAL.Enities.PODetail", b =>

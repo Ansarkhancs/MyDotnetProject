@@ -45,6 +45,29 @@ namespace DAL.Migrations
                     b.ToTable("Customers");
                 });
 
+            modelBuilder.Entity("DAL.Enities.CustomerKata", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<Guid>("CustomerId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<decimal>("OrderAmount")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<DateTime>("OrderDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<int>("RemaningAmount")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("CustomerKatas");
+                });
+
             modelBuilder.Entity("DAL.Enities.DailyExpenses", b =>
                 {
                     b.Property<Guid>("ID")
@@ -68,29 +91,6 @@ namespace DAL.Migrations
                     b.HasKey("ID");
 
                     b.ToTable("DailyExpenses");
-                });
-
-            modelBuilder.Entity("DAL.Enities.CustomerKata", b =>
-                {
-                    b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("uniqueidentifier");
-
-                    b.Property<Guid>("CustomerId")
-                        .HasColumnType("uniqueidentifier");
-
-                    b.Property<decimal>("OrderAmount")
-                        .HasColumnType("decimal(18,2)");
-
-                    b.Property<DateTime>("OrderDate")
-                        .HasColumnType("datetime2");
-
-                    b.Property<decimal>("RemaningAmount")
-                        .HasColumnType("decimal(18,2)");
-
-                    b.HasKey("Id");
-
-                    b.ToTable("CustomerKatas");
                 });
 
             modelBuilder.Entity("DAL.Enities.PODetail", b =>
