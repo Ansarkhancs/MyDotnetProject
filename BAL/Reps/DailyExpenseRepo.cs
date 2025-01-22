@@ -18,30 +18,89 @@ namespace BAL.Reps
 		{
 			_context = context;
 		}
-		public bool AddDailyExpense(DailyExpenses customer)
+		public bool AddDailyExpense(DailyExpenses Expense)
 		{
-			throw new NotImplementedException();
+			try
+			{
+				_context.DailyExpenses.Add(Expense);
+				_context.SaveChanges();
+				return true;
+			}
+			catch (Exception)
+			{
+				throw;
+			}
 		}
 
 		public void DeleteDailyExpense(Guid id)
 		{
+			try
+			{
+				var Expense = _context.DailyExpenses.FirstOrDefault(x => x.ID == id);
+				if (Expense != null)
+				{
+					_context.DailyExpenses.Remove(Expense);
+					_context.SaveChanges();
+				}
 
-			throw new NotImplementedException();
+			}
+			catch (Exception)
+			{
+				throw;
+			}
+
 		}
+
 
 		public IEnumerable<DailyExpenses> GetAllDailyExpense()
 		{
-			throw new NotImplementedException();
+			try
+			{
+				return _context.DailyExpenses.ToList();
+			}
+			catch(Exception)
+			{
+				throw;
+			}
 		}
 
 		public DailyExpenses GetDailyExpenseById(Guid id)
 		{
-			throw new NotImplementedException();
+			try
+			{
+				var ExpenseByID=_context.DailyExpenses.FirstOrDefault(a=>a.ID == id);
+				if(ExpenseByID == null)
+				{
+					throw new InvalidOperationException("Expense Not Found");
+				}
+				return ExpenseByID;
+			}
+			catch(Exception)
+			{
+				throw;
+			}
 		}
 
-		public void UpdateDailyExpense(DailyExpenses customer)
+		public void UpdateDailyExpense(DailyExpenses Expense)
 		{
-			throw new NotImplementedException();
+			try
+			{
+				var existingExpense = _context.DailyExpenses.FirstOrDefault(u => u.ID == Expense.ID);
+				if (existingExpense != null)
+				{
+					existingExpense.Amount = Expense.Amount;
+					existingExpense.Date = Expense.Date;
+					existingExpense.Note = Expense.Note;
+					existingExpense.CreatedBy = Expense.CreatedBy;
+
+					_context.SaveChanges();
+				}
+			}
+			catch (Exception)
+			{
+
+				throw;
+			}
 		}
 	}
 }

@@ -23,6 +23,7 @@ builder.Services.AddScoped<IPO,PORepo>();
 builder.Services.AddScoped<ICustomer,CustomerRepo>();
 builder.Services.AddScoped<ISales,SalesRepo>();
 builder.Services.AddScoped<IProductQuantity, ProductQuantityRepo>();
+builder.Services.AddScoped<IDailyExpenses, DailyExpenseRepo>();
 
 builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)
 	.AddCookie(option =>
