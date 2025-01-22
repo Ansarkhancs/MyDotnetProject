@@ -70,6 +70,29 @@ namespace DAL.Migrations
                     b.ToTable("DailyExpenses");
                 });
 
+            modelBuilder.Entity("DAL.Enities.CustomerKata", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<Guid>("CustomerId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<decimal>("OrderAmount")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<DateTime>("OrderDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<decimal>("RemaningAmount")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("CustomerKatas");
+                });
+
             modelBuilder.Entity("DAL.Enities.PODetail", b =>
                 {
                     b.Property<Guid>("Id")

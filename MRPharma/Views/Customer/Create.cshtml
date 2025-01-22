@@ -1,46 +1,51 @@
 ﻿@model MRPharma.Models.CustomerModel
 
-<h2>Update Product</h2>
+<h2>Add Customer</h2>
 
-<form id="customerForm" asp-action="Create" asp-controller="Customer">
-	<div class="row">
-		<div class="mb-3 col-md-6">
-			<label class="form-label" asp-for="Name">Customer Name <span class="text-danger">*</span></label>
-			<input type="text" class="form-control" placeholder="Write the customer name here" asp-for="Name" required>
-			<span asp-validation-for="Name" class="text-danger"></span>
-		</div>
-	</div>
+<div class="card">
+	<div class="card-body">
+		<form id="customerForm" asp-action="Create" asp-controller="Customer">
+			<div class="row">
+				<div class="mb-3 col-md-6">
+					<label class="form-label" asp-for="Name">Customer Name <span class="text-danger">*</span></label>
+					<input type="text" class="form-control" placeholder="Write the customer name here" asp-for="Name" required>
+					<span asp-validation-for="Name" class="text-danger"></span>
+				</div>
+			</div>
 
-	<div class="row">
-		<div class="mb-3 col-md-6">
-			<label class="form-label" asp-for="Email">Email <span class="text-danger">*</span></label>
-			<input type="text" class="form-control" placeholder="Write your email here" asp-for="Email" required>
-			<span asp-validation-for="Email" class="text-danger"></span>
-		</div>
-	</div>
+			<div class="row">
+				<div class="mb-3 col-md-6">
+					<label class="form-label" asp-for="Email">Email <span class="text-danger"></span></label>
+					<input type="text" class="form-control" placeholder="Write your email here" asp-for="Email">
+					<span asp-validation-for="Email" class="text-danger"></span>
+				</div>
+			</div>
 
-	<div class="row">
-		<div class="mb-3 col-md-6">
-			<label class="form-label" asp-for="Address">Address <span class="text-danger">*</span></label>
-			<input type="text" class="form-control" placeholder="Write your address here" asp-for="Address" required>
-			<span asp-validation-for="Address" class="text-danger"></span>
-		</div>
-	</div>
+			<div class="row">
+				<div class="mb-3 col-md-6">
+					<label class="form-label" asp-for="Address">Address <span class="text-danger">*</span></label>
+					<input type="text" class="form-control" placeholder="Write your address here" asp-for="Address" required>
+					<span asp-validation-for="Address" class="text-danger"></span>
+				</div>
+			</div>
 
-	<div class="row">
-		<div class="mb-3 col-md-6">
-			<label class="form-label" asp-for="PhoneNo">Phone No <span class="text-danger">*</span></label>
-			<input type="text" class="form-control" placeholder="Write your phone No here" asp-for="PhoneNo" required>
-			<span asp-validation-for="PhoneNo" class="text-danger"></span>
-		</div>
-	</div>
+			<div class="row">
+				<div class="mb-3 col-md-6">
+					<label class="form-label" asp-for="PhoneNo">Phone No <span class="text-danger">*</span></label>
+					<input type="text" class="form-control" placeholder="Write your phone No here" asp-for="PhoneNo" required>
+					<span asp-validation-for="PhoneNo" class="text-danger"></span>
+				</div>
+			</div>
 
-	<div class="row">
-		<div class="mb-3">
-			<button id="submitButton" type="submit" class="btn btn-primary" disabled>Add</button>
-		</div>
+			<div class="row">
+				<div class="mb-3">
+					<button id="submitButton" type="submit" class="btn btn-primary" disabled>Add</button>
+				</div>
+			</div>
+		</form>
+
 	</div>
-</form>
+</div>
 
 @section Scripts {
 	@{

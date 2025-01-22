@@ -268,7 +268,7 @@ namespace MRPharma.Controllers
                 
 
                 PdfPCell imageCell = new PdfPCell();
-                string imagePath = Path.Combine(_webHostEnvironment.WebRootPath, "img", "icons", "log.png");
+                string imagePath = Path.Combine(_webHostEnvironment.WebRootPath, "img", "icons", "icon-48x48.png");
                 Image logo = Image.GetInstance(imagePath);
                 logo.ScaleToFit(100f, 100f); 
                 imageCell.AddElement(logo);
