@@ -20,6 +20,7 @@ namespace DAL
         public DbSet<SalesDetail> SalesDetails { get; set; }
 
         public DbSet<ProductQuantity> ProductQuantity { get; set; }
+        public DbSet<CustomerKata> CustomerKatas { get; set; }
 
 
 

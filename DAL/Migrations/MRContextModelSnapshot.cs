@@ -45,6 +45,29 @@ namespace DAL.Migrations
                     b.ToTable("Customers");
                 });
 
+            modelBuilder.Entity("DAL.Enities.CustomerKata", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<Guid>("CustomerId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<decimal>("OrderAmount")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<DateTime>("OrderDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<decimal>("RemaningAmount")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("CustomerKatas");
+                });
+
             modelBuilder.Entity("DAL.Enities.PODetail", b =>
                 {
                     b.Property<Guid>("Id")
@@ -126,43 +149,6 @@ namespace DAL.Migrations
                     b.ToTable("Products");
                 });
 
-            modelBuilder.Entity("DAL.Enities.ProductInventory", b =>
-                {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
-
-                    b.Property<Guid>("POMainId")
-                        .HasColumnType("uniqueidentifier");
-
-                    b.Property<string>("Price")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<Guid>("ProductId")
-                        .HasColumnType("uniqueidentifier");
-
-                    b.Property<string>("Quantity")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<Guid>("SaleMainId")
-                        .HasColumnType("uniqueidentifier");
-
-                    b.Property<DateTime>("UpdatedDate")
-                        .HasColumnType("datetime2");
-
-                    b.HasKey("Id");
-
-                    b.HasIndex("POMainId");
-
-                    b.HasIndex("SaleMainId");
-
-                    b.ToTable("ProductInvntory");
-                });
-
             modelBuilder.Entity("DAL.Enities.ProductQuantity", b =>
                 {
                     b.Property<Guid>("Id")
@@ -170,7 +156,7 @@ namespace DAL.Migrations
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<decimal>("Price")
-                        .HasColumnType("decimal(18,2)");
+                        .HasColumnType("decimal(18, 2)");
 
                     b.Property<Guid>("ProductId")
                         .HasColumnType("uniqueidentifier");
@@ -329,25 +315,6 @@ namespace DAL.Migrations
                         .IsRequired();
 
                     b.Navigation("POMain");
-                });
-
-            modelBuilder.Entity("DAL.Enities.ProductInventory", b =>
-                {
-                    b.HasOne("DAL.Enities.POMain", "POMain")
-                        .WithMany()
-                        .HasForeignKey("POMainId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.HasOne("DAL.Enities.SalesMain", "SalesMain")
-                        .WithMany()
-                        .HasForeignKey("SaleMainId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.Navigation("POMain");
-
-                    b.Navigation("SalesMain");
                 });
 
             modelBuilder.Entity("DAL.Enities.SalesDetail", b =>

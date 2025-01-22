@@ -1,7 +1,8 @@
 ﻿@model MRPharma.Models.CustomerModel
 
 <h2>Edit Customer</h2>
-
+<div class="card">
+    <div class="card-body">
 <form id="customerForm" asp-action="Edit" asp-controller="Customer">
     <input type="hidden" asp-for="Id" />
 
@@ -43,7 +44,8 @@
         </div>
     </div>
 </form>
-
+</div>
+</div>
 @section Scripts {
     @{
         await Html.RenderPartialAsync("_ValidationScriptsPartial");

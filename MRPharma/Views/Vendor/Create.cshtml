@@ -1,7 +1,8 @@
 ﻿@model MRPharma.Models.VendorModel
 
 <h2>Add Vendor</h2>
-
+<div class="card">
+    <div class="card-body">
 
 <form id="vendorForm" asp-action="Create" asp-controller="Vendor">
     <div class="row">
@@ -28,6 +29,8 @@
     </div>
     <button id="submitButton" type="submit" class="btn btn-primary" disabled>Submit</button>
 </form>
+</div>
+</div>
 
 @section Scripts {
     @{
