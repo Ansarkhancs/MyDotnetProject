@@ -20,10 +20,11 @@ namespace DAL
         public DbSet<SalesDetail> SalesDetails { get; set; }
 
         public DbSet<ProductQuantity> ProductQuantity { get; set; }
+		public DbSet<DailyExpenses> DailyExpenses { get; set; }
 
 
 
-        protected override void OnModelCreating(ModelBuilder modelBuilder)
+		protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             // Configure relationships
             modelBuilder.Entity<POMain>()
