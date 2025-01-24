@@ -66,31 +66,58 @@ namespace MRPharma.Controllers
         {
             try
             {
-               var kata=_customerKata.GetCustomerKataById(ID);
-                if(kata == null)
+              
+                var kata = _customerKata.GetCustomerKataById(ID);
+
+                
+                if (kata == null)
                 {
                     return NotFound();
                 }
 
-                var customerkataModel=new CustomerKataModel();
+                
+                var customerkataModel = new CustomerKataModel
                 {
-                    ID=kata.Id,
-                    OrderDate= DateTime.Now,
-                    OrderAmount=kata.OrderAmount,
-                    RemainingAmount = kata.RemaningAmount
+                    ID = kata.Id,
+                    OrderDate = DateTime.Now, 
+                    OrderAmount = kata.OrderAmount,
+                    RemaningAmount = kata.RemaningAmount 
                 };
+
                 return View(customerkataModel);
-                    
             }
             catch (Exception)
             {
-                throw;
-            }           
+                
+                throw; 
+            }
         }
+
         [HttpPost]
-        public IActionResult Edit(Guid Id)
+        public IActionResult Edit(Guid Id, CustomerKataModel kata)
         {
-            return ();
+            try
+            {
+                if (ModelState.IsValid)
+                {
+                    var updatecustomerkata = new CustomerKata
+                    {
+                        Id = kata.ID,
+                        OrderDate = DateTime.Now,
+                        OrderAmount = kata.OrderAmount,
+                        RemaningAmount = kata.RemaningAmount
+                    };
+                    _customerKata.UpdateCustomerKata(updatecustomerkata);
+                    return RedirectToAction("Create");
+                }
+                return View(kata);
+
+            }
+            catch
+            {
+                throw;
+            }
+            
         }
 
     }
