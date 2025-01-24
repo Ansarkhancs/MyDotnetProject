@@ -1,0 +1,49 @@
+﻿@model IEnumerable<MRPharma.Models.CustomerKataModel>
+@{
+	ViewData["Title"] = "List";
+}
+
+<h2>List of Expenses</h2>
+<div style="margin-left:750px; margin-bottom:20px">
+	<a type="submit" class="btn btn-primary" asp-controller="CustomerKataController" asp-action="List"></a>
+
+</div>
+<table class="table table-striped">
+	<thead>
+		<tr>
+			<th>OrderDate</th>
+			<th>OrderAmount</th>
+			<th>OrderRemaining</th>
+			<th>Status</th>
+			
+		</tr>
+	</thead>
+	<tbody>
+		@foreach(var kata in Model)
+		{
+			<tr>
+				<td>@kata.OrderDate</td>
+				<td>@kata.OrderAmount</td>
+				<td>@kata.RemaningAmount</td>
+				<td class="d-none d-md-table-cell">
+					@if (kata.IsActive)
+					{
+						<span class="badge bg-success">Active</span>
+					}
+					else
+					{
+						<span class="badge bg-danger">InActive</span>
+					}
+				</td>
+				<td>
+					<a asp-controller="CustomerKataController" asp-action="Edit" asp-route-id="@kata.ID">
+						<i class="align-middle" data-feather="edit-2"></i>
+					</a>
+					<a asp-action="Delete" asp-route-id="@kata.ID"></a>
+					<i class="align-middle" data-feather="trash" ></i>
+				</td>
+			</tr>
+		}
+	</tbody>
+
+</table>
