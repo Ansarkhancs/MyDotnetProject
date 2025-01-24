@@ -42,7 +42,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Customers");
+                    b.ToTable("Customers", (string)null);
                 });
 
             modelBuilder.Entity("DAL.Enities.CustomerKata", b =>
@@ -65,7 +65,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("CustomerKatas");
+                    b.ToTable("CustomerKatas", (string)null);
                 });
 
             modelBuilder.Entity("DAL.Enities.DailyExpenses", b =>
@@ -90,7 +90,7 @@ namespace DAL.Migrations
 
                     b.HasKey("ID");
 
-                    b.ToTable("DailyExpenses");
+                    b.ToTable("DailyExpenses", (string)null);
                 });
 
             modelBuilder.Entity("DAL.Enities.PODetail", b =>
@@ -118,7 +118,7 @@ namespace DAL.Migrations
 
                     b.HasIndex("POMainId");
 
-                    b.ToTable("PODetails");
+                    b.ToTable("PODetails", (string)null);
                 });
 
             modelBuilder.Entity("DAL.Enities.POMain", b =>
@@ -144,7 +144,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("POMains");
+                    b.ToTable("POMains", (string)null);
                 });
 
             modelBuilder.Entity("DAL.Enities.Product", b =>
@@ -171,7 +171,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Products");
+                    b.ToTable("Products", (string)null);
                 });
 
             modelBuilder.Entity("DAL.Enities.ProductQuantity", b =>
@@ -191,7 +191,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("ProductQuantity");
+                    b.ToTable("ProductQuantity", (string)null);
                 });
 
             modelBuilder.Entity("DAL.Enities.ProductType", b =>
@@ -208,7 +208,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("ProductTypes");
+                    b.ToTable("ProductTypes", (string)null);
                 });
 
             modelBuilder.Entity("DAL.Enities.SalesDetail", b =>
@@ -236,7 +236,7 @@ namespace DAL.Migrations
 
                     b.HasIndex("SaleMainId");
 
-                    b.ToTable("SalesDetails");
+                    b.ToTable("SalesDetails", (string)null);
                 });
 
             modelBuilder.Entity("DAL.Enities.SalesMain", b =>
@@ -262,7 +262,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("SalesMains");
+                    b.ToTable("SalesMains", (string)null);
                 });
 
             modelBuilder.Entity("DAL.Enities.User", b =>
@@ -291,7 +291,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Users");
+                    b.ToTable("Users", (string)null);
                 });
 
             modelBuilder.Entity("DAL.Enities.UserRole", b =>
@@ -308,7 +308,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("UserRoles");
+                    b.ToTable("UserRoles", (string)null);
                 });
 
             modelBuilder.Entity("DAL.Enities.Vendor", b =>
@@ -328,7 +328,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Vendors");
+                    b.ToTable("Vendors", (string)null);
                 });
 
             modelBuilder.Entity("DAL.Enities.PODetail", b =>
