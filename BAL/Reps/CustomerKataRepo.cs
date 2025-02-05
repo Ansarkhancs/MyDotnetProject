@@ -1,6 +1,7 @@
 ﻿using BAL.Interfaces;
 using DAL;
 using DAL.Enities;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Internal;
 using System;
 using System.Collections.Generic;
@@ -10,20 +11,20 @@ using System.Threading.Tasks;
 
 namespace BAL.Reps
 {
-    public class CustomerKataRepo: ICustomerKata
+    public class CustomerKataRepo: ICustomerKata   // CustomerKataRepo is our class name, which inherit from ICustomerKata interface, where we define our methods and here we give that methods a body.
     {
         private readonly MRContext _context;
-        public CustomerKataRepo(MRContext context)
+        public CustomerKataRepo(MRContext context)  // this is constructor of our CustomerKataRepo class, which take a parameter of MRContext which is our DbContext class.
         {
             _context = context;
         }
 
-        public bool AddCustomerKata(CustomerKata Kata)
+        public bool AddCustomerKata(CustomerKata Kata)   // CustomerKata is Model Or entity.
         {
             try
 
             {
-                _context.CustomerKatas.Add(Kata);
+                _context.CustomerKatas.Add(Kata);  // _context represent Dbcontext and CustomerKatas is table in it. 
                 _context.SaveChanges();
                 return true;
             }
@@ -67,7 +68,7 @@ namespace BAL.Reps
             try
             {
                var Kata= _context.CustomerKatas.FirstOrDefault(k=>k.Id==Id);
-                if(Kata != null)
+                if(Kata == null)
                 {
                     throw new InvalidOperationException("Kata Not Found");
                 }
@@ -78,13 +79,42 @@ namespace BAL.Reps
                 throw;
             }
         }
+      
+		public List<CustomerKata> GetCustomerKataByCustomer(Guid Id)
+		{
+			try
+			{
+				var kata = _context.CustomerKatas.Where(k => k.CustomerId == Id).ToList();
+                if (kata == null)
+                {
+                    throw new InvalidOperationException("Kata Not Found");
+				}
+				return kata; 
+			}
+			catch (Exception)
+			{
+				throw;
+			}
+		}
 
-        public CustomerKata GetCustomerKataById(Guid Id)
-        {
-            throw new NotImplementedException();
-        }
+		public CustomerKata GetCustomerKataById(Guid Id)
+		{
+			try
+			{
+				var kata = _context.CustomerKatas.Where(k => k.Id == Id).FirstOrDefault();
+				if (kata == null)
+				{
+					throw new InvalidOperationException("Kata Not Found");
+				}
+				return kata; // If not found, this will be null (no need for exception)
+			}
+			catch (Exception)
+			{
+				throw;
+			}
+		}
 
-        public void UpdateCustomerKata (CustomerKata kata)
+		public void UpdateCustomerKata (CustomerKata kata)
         {
             try
             {

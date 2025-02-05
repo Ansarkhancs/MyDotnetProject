@@ -16,7 +16,9 @@ namespace BAL.Interfaces
 
         IEnumerable<CustomerKata> GetAllCustomerKatas();
 
-        CustomerKata GetCustomerKataById(Guid Id);
-        
-    }
+        List<CustomerKata> GetCustomerKataByCustomer(Guid Id);
+
+		CustomerKata GetCustomerKataById(Guid Id);
+
+	}
 }

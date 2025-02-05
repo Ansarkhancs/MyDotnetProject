@@ -42,7 +42,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Customers", (string)null);
+                    b.ToTable("Customers");
                 });
 
             modelBuilder.Entity("DAL.Enities.CustomerKata", b =>
@@ -55,7 +55,7 @@ namespace DAL.Migrations
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<decimal>("OrderAmount")
-                        .HasColumnType("decimal(18,2)");
+                        .HasColumnType("decimal(18, 2)");
 
                     b.Property<DateTime>("OrderDate")
                         .HasColumnType("datetime2");
@@ -63,9 +63,17 @@ namespace DAL.Migrations
                     b.Property<int>("RemaningAmount")
                         .HasColumnType("int");
 
+                    b.Property<Guid?>("SalesMainId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<decimal>("TotalSalePrice")
+                        .HasColumnType("decimal(18, 2)");
+
                     b.HasKey("Id");
 
-                    b.ToTable("CustomerKatas", (string)null);
+                    b.HasIndex("SalesMainId");
+
+                    b.ToTable("CustomerKatas");
                 });
 
             modelBuilder.Entity("DAL.Enities.DailyExpenses", b =>
@@ -90,7 +98,7 @@ namespace DAL.Migrations
 
                     b.HasKey("ID");
 
-                    b.ToTable("DailyExpenses", (string)null);
+                    b.ToTable("DailyExpenses");
                 });
 
             modelBuilder.Entity("DAL.Enities.PODetail", b =>
@@ -118,7 +126,7 @@ namespace DAL.Migrations
 
                     b.HasIndex("POMainId");
 
-                    b.ToTable("PODetails", (string)null);
+                    b.ToTable("PODetails");
                 });
 
             modelBuilder.Entity("DAL.Enities.POMain", b =>
@@ -144,7 +152,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("POMains", (string)null);
+                    b.ToTable("POMains");
                 });
 
             modelBuilder.Entity("DAL.Enities.Product", b =>
@@ -171,7 +179,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Products", (string)null);
+                    b.ToTable("Products");
                 });
 
             modelBuilder.Entity("DAL.Enities.ProductQuantity", b =>
@@ -191,7 +199,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("ProductQuantity", (string)null);
+                    b.ToTable("ProductQuantity");
                 });
 
             modelBuilder.Entity("DAL.Enities.ProductType", b =>
@@ -208,7 +216,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("ProductTypes", (string)null);
+                    b.ToTable("ProductTypes");
                 });
 
             modelBuilder.Entity("DAL.Enities.SalesDetail", b =>
@@ -224,7 +232,8 @@ namespace DAL.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<Guid>("SaleMainId")
-                        .HasColumnType("uniqueidentifier");
+                        .HasColumnType("uniqueidentifier")
+                        .HasColumnName("SaleMainId");
 
                     b.Property<string>("SalePrice")
                         .HasColumnType("nvarchar(max)");
@@ -236,7 +245,7 @@ namespace DAL.Migrations
 
                     b.HasIndex("SaleMainId");
 
-                    b.ToTable("SalesDetails", (string)null);
+                    b.ToTable("SalesDetails");
                 });
 
             modelBuilder.Entity("DAL.Enities.SalesMain", b =>
@@ -262,7 +271,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("SalesMains", (string)null);
+                    b.ToTable("SalesMains");
                 });
 
             modelBuilder.Entity("DAL.Enities.User", b =>
@@ -291,7 +300,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Users", (string)null);
+                    b.ToTable("Users");
                 });
 
             modelBuilder.Entity("DAL.Enities.UserRole", b =>
@@ -308,7 +317,7 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("UserRoles", (string)null);
+                    b.ToTable("UserRoles");
                 });
 
             modelBuilder.Entity("DAL.Enities.Vendor", b =>
@@ -328,7 +337,14 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Vendors", (string)null);
+                    b.ToTable("Vendors");
+                });
+
+            modelBuilder.Entity("DAL.Enities.CustomerKata", b =>
+                {
+                    b.HasOne("DAL.Enities.SalesMain", null)
+                        .WithMany("CustomerKatas")
+                        .HasForeignKey("SalesMainId");
                 });
 
             modelBuilder.Entity("DAL.Enities.PODetail", b =>
@@ -360,6 +376,8 @@ namespace DAL.Migrations
 
             modelBuilder.Entity("DAL.Enities.SalesMain", b =>
                 {
+                    b.Navigation("CustomerKatas");
+
                     b.Navigation("SalesDetails");
                 });
 #pragma warning restore 612, 618
