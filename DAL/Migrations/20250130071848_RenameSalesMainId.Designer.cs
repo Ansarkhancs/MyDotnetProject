@@ -12,8 +12,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace DAL.Migrations
 {
     [DbContext(typeof(MRContext))]
-    [Migration("20250116065658_Customerkata")]
-    partial class Customerkata
+    [Migration("20250130071848_RenameSalesMainId")]
+    partial class RenameSalesMainId
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -58,17 +58,47 @@ namespace DAL.Migrations
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<decimal>("OrderAmount")
-                        .HasColumnType("decimal(18,2)");
+                        .HasColumnType("decimal(18, 2)");
 
                     b.Property<DateTime>("OrderDate")
                         .HasColumnType("datetime2");
 
-                    b.Property<decimal>("RemaningAmount")
-                        .HasColumnType("decimal(18,2)");
+                    b.Property<int>("RemaningAmount")
+                        .HasColumnType("int");
+
+                    b.Property<Guid?>("SalesMainId")
+                        .HasColumnType("uniqueidentifier");
 
                     b.HasKey("Id");
 
+                    b.HasIndex("SalesMainId");
+
                     b.ToTable("CustomerKatas");
+                });
+
+            modelBuilder.Entity("DAL.Enities.DailyExpenses", b =>
+                {
+                    b.Property<Guid>("ID")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<int>("Amount")
+                        .HasColumnType("int");
+
+                    b.Property<string>("CreatedBy")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime>("Date")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("Note")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("ID");
+
+                    b.ToTable("DailyExpenses");
                 });
 
             modelBuilder.Entity("DAL.Enities.PODetail", b =>
@@ -202,7 +232,8 @@ namespace DAL.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<Guid>("SaleMainId")
-                        .HasColumnType("uniqueidentifier");
+                        .HasColumnType("uniqueidentifier")
+                        .HasColumnName("SaleMainId");
 
                     b.Property<string>("SalePrice")
                         .HasColumnType("nvarchar(max)");
@@ -309,6 +340,13 @@ namespace DAL.Migrations
                     b.ToTable("Vendors");
                 });
 
+            modelBuilder.Entity("DAL.Enities.CustomerKata", b =>
+                {
+                    b.HasOne("DAL.Enities.SalesMain", null)
+                        .WithMany("CustomerKatas")
+                        .HasForeignKey("SalesMainId");
+                });
+
             modelBuilder.Entity("DAL.Enities.PODetail", b =>
                 {
                     b.HasOne("DAL.Enities.POMain", "POMain")
@@ -338,6 +376,8 @@ namespace DAL.Migrations
 
             modelBuilder.Entity("DAL.Enities.SalesMain", b =>
                 {
+                    b.Navigation("CustomerKatas");
+
                     b.Navigation("SalesDetails");
                 });
 #pragma warning restore 612, 618

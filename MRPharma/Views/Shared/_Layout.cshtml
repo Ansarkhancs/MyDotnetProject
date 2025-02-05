@@ -125,6 +125,7 @@
 						<ul id="customer" class="sidebar-dropdown list-unstyled collapse " data-bs-parent="#sidebar">
 							<li class="sidebar-item"><a class='sidebar-link' asp-controller="Customer" asp-action="Create">Add Customer</a></li>
 							<li class="sidebar-item"><a class='sidebar-link' asp-controller="Customer" asp-action="Customers">Customers</a></li>
+							<li class="sidebar-item"><a class='sidebar-link' asp-controller="CustomerKata" asp-action="List">Customer Kata</a></li>
 							
 						</ul>
 					</li>
@@ -147,6 +148,14 @@
 						<ul id="quantity" class="sidebar-dropdown list-unstyled collapse " data-bs-parent="#sidebar">
 							<li class="sidebar-item"><a class='sidebar-link' asp-controller="ProductQuantity" asp-action="ProductQuantity">Stock Reports</a></li>
 
+						</ul>
+					</li>
+					<li class="sidebar-item">
+						<a data-bs-target="#DailyExpense" data-bs-toggle="collapse" class="sidebar-link collapsed">
+							<i class="align-middle" data-feather="pocket"></i><span class="align-middle">Daily Expense</span>
+						</a>
+						<ul id="Dailyexpense" class="sidebar-dropdown list-unstyled collapse" data-bs-parent="#sidebar">
+							<li class="sidebar-item"><a class="sidebar-link" asp-controller="DailyExpense" asp-action="Create">Add Expense</a></li>
 						</ul>
 					</li>
 

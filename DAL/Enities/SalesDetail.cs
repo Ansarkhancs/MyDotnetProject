@@ -12,9 +12,12 @@ namespace DAL.Enities
         public Guid Id { get; set; }
 
         [ForeignKey("SalesMain")]
-        public Guid SaleMainId { get; set; }
+		[Column("SaleMainId")]
+		public Guid SaleMainId { get; set; }
         public virtual SalesMain SalesMain { get; set; }
-        public Guid ProductId { get; set; }
+
+		[ForeignKey("Product")]
+		public Guid ProductId { get; set; }
         public string? Quantity { get; set; }
         public string? SalePrice { get; set; }
         public string? TotalPrice { get; set; }

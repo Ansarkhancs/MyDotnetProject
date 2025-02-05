@@ -15,26 +15,30 @@ namespace MRPharma.Controllers
         private readonly IProduct _productService;
         private readonly IWebHostEnvironment _webHostEnvironment;
         private readonly IProductQuantity _quantityService;
-        public SalesController(ISales saleService, ICustomer customerService, IProduct productService, IWebHostEnvironment webHostEnvironment, IProductQuantity quantityService)
+        private readonly ICustomerKata _customerKata;
+        public SalesController(ISales saleService, ICustomer customerService, IProduct productService, IWebHostEnvironment webHostEnvironment, IProductQuantity quantityService, ICustomerKata customerKata)
         {
             _customerService = customerService;
             _saleService = saleService;
             _productService = productService;
             _webHostEnvironment = webHostEnvironment;
             _quantityService = quantityService;
-        }
+            _customerKata = customerKata;
 
+		}
+
+        [HttpGet]
         public IActionResult AllSalesList()
         {
             try
             {
                 var saleListModel = new List<SalesMainModel>();
-                var allsales = _saleService.GetAllSales();
+                var allsales = _saleService.GetAllSales();            //_saleService represent Isale interface and GetAllSales is a method in it.
                 if (allsales != null)
                 {
                     foreach (var sale in allsales)
                     {
-                        var vendorName = _customerService.GetCustomerById(sale.CustomerId)?.Name;
+                        var vendorName = _customerService.GetCustomerById(sale.CustomerId)?.Name;   //_customerService represent ICustomer Interface.
                         var model = new SalesMainModel()
                         {
                             SaleNO = sale.SaleNO,
@@ -58,7 +62,7 @@ namespace MRPharma.Controllers
 
         public ActionResult Create()
         {
-            SalesMainModel model = new SalesMainModel();
+            SalesMainModel model = new SalesMainModel();                            // confusion
             model.SalesDetails.Add(new SalesDetail() { Id = Guid.NewGuid() });
 
             var products = _productService.GetAllProduct();
@@ -81,10 +85,18 @@ namespace MRPharma.Controllers
         }
 
 		[HttpPost]
-		public async Task<ActionResult> Create(SalesMainModel saleModel)
+		public async Task<ActionResult> Create(SalesMainModel saleModel, CustomerKataModel Kata)
 		{
+
+			if (saleModel.Id == Guid.Empty)
+			{
+				saleModel.Id = Guid.NewGuid();  // Set a new Id if it's not set already
+			}
+
+
 			try
 			{
+
 				foreach (var detail in saleModel.SalesDetails)
 				{
 					var availableQuantity = await _quantityService.GetAvailableQuantity(detail.ProductId);
@@ -95,14 +107,32 @@ namespace MRPharma.Controllers
 					}
 				}
 
-				var saleEntity = new SalesMain
+                
+
+				var customerkata = new CustomerKata
+                {
+                    Id = Guid.NewGuid(),
+                    CustomerId = saleModel.CustomerId,
+                    OrderDate = DateTime.Now,
+                    OrderAmount = Kata.OrderAmount,
+					TotalSalePrice=decimal.Parse(saleModel.TotalSalePrice), 
+					RemaningAmount = Kata.RemaningAmount,
+					
+
+                    
+				};
+                _customerKata.AddCustomerKata(customerkata);
+
+                var saleEntity = new SalesMain    // passing data from model to entity. SalesMain is entity. salemodel represent Model.
 				{
+                    Id=saleModel.Id,
 					SaleNO = saleModel.SaleNO,
 					CustomerId = saleModel.CustomerId,
 					SaleDate = saleModel.SaleDate,
 					TotalSalePrice = saleModel.TotalSalePrice,
 					Note = saleModel.Note,
-					SalesDetails = saleModel.SalesDetails
+                  
+            
 				};
 
 				foreach (var detail in saleModel.SalesDetails)
@@ -110,9 +140,13 @@ namespace MRPharma.Controllers
 					await _quantityService.UpdateInventoryOnSale(detail.ProductId, int.Parse(detail.Quantity));
 				}
 
+
+
 				_saleService.AddSale(saleEntity);
 
 				return RedirectToAction("AllSalesList");
+
+				
 			}
 			catch (Exception)
 			{

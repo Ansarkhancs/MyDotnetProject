@@ -6,13 +6,14 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace DAL.Migrations
 {
     /// <inheritdoc />
-    public partial class Customerkata : Migration
+    public partial class tableadded : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
-            migrationBuilder.DropTable(
-                name: "ProductInvntory");
+            migrationBuilder.Sql(
+                "IF OBJECT_ID('ProductInvntory', 'U') IS NOT NULL DROP TABLE ProductInvntory;"
+            );
 
             migrationBuilder.CreateTable(
                 name: "CustomerKatas",
@@ -28,13 +29,32 @@ namespace DAL.Migrations
                 {
                     table.PrimaryKey("PK_CustomerKatas", x => x.Id);
                 });
+
+            migrationBuilder.CreateTable(
+                name: "DailyExpenses",
+                columns: table => new
+                {
+                    ID = table.Column<Guid>(type: "uniqueidentifier", nullable: false),
+                    Amount = table.Column<int>(type: "int", nullable: false),
+                    Date = table.Column<DateTime>(type: "datetime2", nullable: false),
+                    Note = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    CreatedBy = table.Column<string>(type: "nvarchar(max)", nullable: false)
+                },
+                constraints: table =>
+                {
+                    table.PrimaryKey("PK_DailyExpenses", x => x.ID);
+                });
         }
+
 
         /// <inheritdoc />
         protected override void Down(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.DropTable(
                 name: "CustomerKatas");
+
+            migrationBuilder.DropTable(
+                name: "DailyExpenses");
 
             migrationBuilder.CreateTable(
                 name: "ProductInvntory",

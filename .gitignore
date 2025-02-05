@@ -4,3 +4,15 @@
 
 /MRPharma/.vs
 /MRPharma/bin/Debug/net8.0
+/BAL/obj/Debug/net8.0/BAL.AssemblyInfo.cs
+/BAL/obj/Debug/net8.0/BAL.AssemblyInfoInputs.cache
+/BAL/obj/Debug/net8.0/BAL.csproj.AssemblyReference.cache
+/BAL/obj/Debug/net8.0/BAL.GeneratedMSBuildEditorConfig.editorconfig
+/DAL/obj/Debug/net8.0/DAL.AssemblyInfo.cs
+/DAL/obj/Debug/net8.0/DAL.AssemblyInfoInputs.cache
+/DAL/obj/Debug/net8.0/DAL.GeneratedMSBuildEditorConfig.editorconfig
+/DAL/obj/Debug/net8.0/DAL.csproj.AssemblyReference.cache
+/MRPharma/obj/Debug/net8.0/MRPharma.AssemblyInfo.cs
+/MRPharma/obj/Debug/net8.0/MRPharma.AssemblyInfoInputs.cache
+/MRPharma/obj/Debug/net8.0/MRPharma.csproj.AssemblyReference.cache
+/MRPharma/obj/Debug/net8.0/MRPharma.GeneratedMSBuildEditorConfig.editorconfig

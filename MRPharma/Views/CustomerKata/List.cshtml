@@ -1,0 +1,142 @@
+﻿@model IEnumerable<MRPharma.Models.CustomerKataModel>
+@{
+	ViewData["Title"] = "List";
+}
+
+<h2>Customer Kata</h2>
+<div class="row">
+	<div class="mb-3 col-md-6">
+		<label class="control-label">Customer Kata<span class="text-danger">*</span></label>
+		<select id="customerDropdown" class="form-control" asp-items="ViewBag.customer">
+			<option value="">Select Customer Kata</option>
+		</select>
+		<span class="text-danger"></span>
+	</div>
+	<div style="margin-left:750px; margin-bottom:20px" class="col-md-6">
+		<a type="submit" class="btn btn-primary" asp-controller="CustomerKata" asp-action="Create">Add</a>
+
+	</div>
+</div>
+
+<table class="table table-striped" id="customerDetailsTable" >
+	<thead>
+		<tr>
+			<th>OrderDate</th>
+			<th>Total Sale</th>
+			<th>PaidAmount</th>
+			<th>AmountRemaining</th>
+			
+			
+		</tr>
+	</thead>
+	<tbody>
+@* 		@foreach(var kata in Model)
+		{
+			<tr>
+				<td>@kata.OrderDate</td>
+				<td>@kata.OrderAmount</td>
+				<td>@kata.RemaningAmount</td>
+				<td class="d-none d-md-table-cell">
+					@if (kata.IsActive)
+					{
+						<span class="badge bg-success">Active</span>
+					}
+					else
+					{
+						<span class="badge bg-danger">InActive</span>
+					}
+				</td>
+				<td>
+					<a asp-controller="CustomerKataController" asp-action="Edit" asp-route-id="@kata.ID">
+						<i class="align-middle" data-feather="edit-2"></i>
+					</a>
+					<a asp-action="Delete" asp-route-id="@kata.ID"></a>
+					<i class="align-middle" data-feather="trash" ></i>
+				</td>
+			</tr>
+		}
+ *@	</tbody>
+
+</table>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+
+	$(document).ready(function () {
+    $('#customerDropdown').on('change', function () {
+        var customerId = $(this).val(); // Get selected customer ID
+
+        if (customerId) {
+            $.ajax({
+                url: '/CustomerKata/GetCustomerDetails', // Update with your correct endpoint
+                type: 'GET',
+                data: { id: customerId },
+                success: function (response) {
+                    $('#customerDetailsTable tbody').empty(); // Clear existing rows
+                    console.log(response); // Debugging: Check response in console
+
+                    if (response.length > 0) {
+                        $.each(response, function (index, item) {
+                            $('#customerDetailsTable tbody').append(`
+                                <tr>
+                                    <td>${item.orderDate}</td>
+									<td>${item.totalSalePrice}</td>
+                                    <td>${item.orderAmount}</td>
+                                    <td>${item.remaningAmount}</td>
+                                </tr>
+                            `);
+                        });
+                    } else {
+                        $('#customerDetailsTable tbody').append('<tr><td colspan="3">No records found</td></tr>');
+                    }
+                },
+                error: function () {
+                    alert('An error occurred while fetching customer details.');
+                }
+            });
+        } else {
+            $('#customerDetailsTable tbody').empty();
+        }
+    });
+});
+
+	// $(document).ready(function () {
+	// 	When the dropdown value changes
+	// 	$('#customerDropdown').on('change', 
+	// 	function () {
+	// 		var customerId = $(this).val(); Get selected customer ID
+
+	// 		if (customerId) {
+	// 			Make an Ajax request to fetch details
+	// 			$.ajax({
+	// 				url: '/CustomerKata/GetCustomerDetails', Update with your endpoint
+	// 				type: 'GET',
+	// 				data: { id: customerId },
+	// 				success: function (response) {
+	// 					Clear existing rows in the table
+	// 					$('#customerDetailsTable tbody').empty();
+	// 					console.log(response)
+	// 					if (response) {
+	// 						Append customer details to the table
+	// 						$('#customerDetailsTable tbody').append(`
+	// 							<tr>
+	// 									<td>${response.orderDate}</td>             /* the data first word must be small like orderDate,OrderAmount,remainingAmount */
+	// 									<td>${response.orderAmount}</td>
+	// 									<td>${response.remaningAmount}</td>
+	// 							</tr>
+	// 						`);
+	// 					} else {
+	// 						$('#customerDetailsTable tbody').append('<tr><td colspan="3">No details found</td></tr>');
+	// 					}
+	// 				},
+	// 				error: function () {
+	// 					alert('An error occurred while fetching customer details.');
+	// 				}
+	// 			});
+	// 		} else {
+	// 			Clear table if no customer is selected
+	// 			$('#customerDetailsTable tbody').empty();
+	// 		}
+	// 	});
+	// });
+
+</script>

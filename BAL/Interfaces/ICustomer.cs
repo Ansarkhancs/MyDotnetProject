@@ -1,4 +1,5 @@
 ﻿using DAL.Enities;
+using Microsoft.AspNetCore.Mvc;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -14,5 +15,7 @@ namespace BAL.Interfaces
         void DeleteCustomer(Guid id);
         IEnumerable<Customer> GetAllCustomer();
         Customer GetCustomerById(Guid id);
-    }
+       
+
+	}
 }

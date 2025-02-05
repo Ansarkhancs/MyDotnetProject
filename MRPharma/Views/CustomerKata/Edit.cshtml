@@ -1,0 +1,41 @@
+﻿@model MRPharma.Models.CustomerKataModel;
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h2>Update Customer Kata</h2>
+<div class="card">
+    <div class="card-body">
+        <form asp-action="Edit" asp-controller="CustomerKataController">
+            <div class="row">
+                <div class="mb-3 col-md-6">
+                    <label class="form-label" asp-for="OrderDate">OrderDate<span class="text-danger">*</span></label>
+                    <input type="text" placeholder="OrderDate" class="form-control" asp-for="OrderDate"/>
+                    <span class="text-danger" asp-validation-for="OrderDate"></span>
+
+                </div>
+                <div class="mb-3 col-md-6">
+                    <label class="form-label" asp-for="OrderAmount">OrderAmount<span class="text-danger">*</span></label>
+                    <input type="text" placeholder="OrderAmount" class="form-control" asp-for="OrderAmount" />
+                    <span class="text-danger" asp-validation-for="OrderAmount"></span>
+
+                </div>
+                <div class="mb-3 col-md-6">
+                    <label class="form-label" asp-for="RemaningAmount">RemaningAmount<span class="text-danger">*</span></label>
+                    <input type="text" placeholder="RemaningAmount" class="form-control" asp-for="RemaningAmount" />
+                    <span class="text-danger" asp-validation-for="RemaningAmount"></span>
+
+                </div>
+     
+
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+
+        </form>
+    </div>
+
+</div>
+<div>
+    <a asp-action="Create">Back to list</a>
+</div>
+

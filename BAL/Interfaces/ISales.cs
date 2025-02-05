@@ -15,5 +15,6 @@ namespace BAL.Interfaces
         SalesMain GetSaleById(Guid id);
         bool UpdateSale(SalesMain sale);
         public string GetNewSaleNUmber();
-    }
+		
+	}
 }

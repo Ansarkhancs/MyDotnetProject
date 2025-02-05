@@ -1,0 +1,46 @@
+﻿@model MRPharma.Models.CustomerKataModel;
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h2>Create</h2>
+<div class="card">
+    <div class="card-body">
+        <form asp-action="Create" asp-controller="CustomerKata">
+            <div class="row">
+               <div class="mb-3 col-md-6">
+                   <label asp-for="OrderDate" class="form-label">OrderDate<span class="text-danger">*</span></label>
+                   <input type="date" placeholder="OrderDate" class="form-control"/>
+                   <span asp-validation-for="OrderDate" class="text-danger"></span>
+               </div>
+                <div class="mb-3 col-md-6">
+                    <label asp-for="CustomerId" class="form-label">Customer List<span class="text-danger">*</span></label>
+                    <select asp-for="CustomerId" class="form-control" asp-items="ViewBag.customer">
+                        <option value="">Select Customer</option>
+                    </select>
+                    <span asp-validation-for="CustomerId" class="text-danger"></span>
+                </div>
+
+               <div class="mb-3 col-md-6">
+                   <label asp-for="OrderAmount" class="form-label">OrderAmount<span class="text-danger">*</span></label>
+                   <input type="text" asp-for="OrderAmount" placeholder="OrderAmount" class="form-control"/>
+                   <span class="text-danger" asp-validation-for="OrderAmount"></span>
+
+               </div>
+               <div class="mb-3 col-md-6">
+                   <label asp-for="RemaningAmount" class="form-label">RemainingAmount<span class="text-danger">*</span></label>
+                   <input type="text" asp-for="RemaningAmount" placeholder="RemainingAmount" class="form-control"/>
+                   <span class="text-danger" asp-validation-for="RemaningAmount"></span>
+               </div>
+           
+            </div>
+            <button id="submitBtn" type="submit" class="btn btn-primary">Create</button>
+
+        </form>
+    </div>
+</div>
+<div>
+    <a asp-action="List">Back to List</a>
+</div>
+
+ 

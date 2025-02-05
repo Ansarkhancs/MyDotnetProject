@@ -17,14 +17,15 @@ namespace DAL
         public DbSet<PODetail> PODetails { get; set; }
         public DbSet<Customer> Customers { get; set; }
         public DbSet<SalesMain> SalesMains { get; set; }
-        public DbSet<SalesDetail> SalesDetails { get; set; }
+        public DbSet<SalesDetail> SalesDetails { get; set; }   // SalesDetail is entity and SalesDetails is table name in database.
 
         public DbSet<ProductQuantity> ProductQuantity { get; set; }
+		public DbSet<DailyExpenses> DailyExpenses { get; set; }
         public DbSet<CustomerKata> CustomerKatas { get; set; }
 
 
 
-        protected override void OnModelCreating(ModelBuilder modelBuilder)
+		protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             // Configure relationships
             modelBuilder.Entity<POMain>()
@@ -40,9 +41,18 @@ namespace DAL
             modelBuilder.Entity<ProductQuantity>()
         .Property(p => p.Price)
         .HasColumnType("decimal(18, 2)");
-        }
+
+			modelBuilder.Entity<CustomerKata>()
+				.Property(c => c.OrderAmount)
+				.HasColumnType("decimal(18, 2)");
+
+			modelBuilder.Entity<CustomerKata>()
+				.Property(c => c.TotalSalePrice)
+				.HasColumnType("decimal(18, 2)");
+		}
+	
 
 
 
-    }
+	}
 }
