@@ -1,7 +1,10 @@
-﻿namespace MRPharma.Models
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace MRPharma.Models
 {
 	public class DailyExpensesModel
 	{
+        [Key]
         public Guid ID { get; set; }
         public int Amount { get; set; }
         public DateTime Date { get; set; }

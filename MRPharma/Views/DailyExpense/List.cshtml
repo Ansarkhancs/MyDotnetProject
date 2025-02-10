@@ -5,14 +5,15 @@
 
 <h2>List of Expenses</h2>
 <div style="margin-left:750px; margin-bottom:20px">
-	<a type="submit" class="btn btn-primary" asp-controller="DailyExpenseController" asp-action="List"></a>
+	<a type="submit" class="btn btn-primary" asp-controller="DailyExpense" asp-action="Create">Add</a>
 </div>
 <table class="table table-striped">
 	<thead>
 		<tr>
-			<th>Amount</th>
 			<th>Date</th>
 			<th>Note</th>
+			<th>Amount</th>
+			<th>CreatedBy</th>
 			<th>Status</th>
 		</tr>
 	</thead>
@@ -23,7 +24,7 @@
 				<td>@expense.Date.ToShortDateString()</td>
 				<td>@expense.Note</td>
 				<td>@expense.Amount.ToString("C")</td>
-				}
+				
 				<td class="d-none d-md-table-cell">
 					@if (expense.IsActive)
 					{
@@ -36,10 +37,10 @@
 				</td>
 
 				<td class="table-action">
-					<a asp-controller="Users" asp-action="Edit" asp-route-id="@expense.ID">
+					<a asp-controller="DailyExpense" asp-action="Edit" asp-route-id="@expense.ID">
 						<i class="align-middle" data-feather="edit-2"></i>
 					</a>
-					<a asp-action="Delete" asp-route-id="@expense.ID">
+					<a asp-action="Delete" asp-route-id="@expense.ID" asp-controller="DailyExpense">
 						<i class="align-middle" data-feather="trash"></i>
 					</a>
 				</td>
