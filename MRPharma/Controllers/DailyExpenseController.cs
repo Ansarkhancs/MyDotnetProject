@@ -2,16 +2,21 @@
 using DAL.Enities;
 using Microsoft.AspNetCore.Mvc;
 using MRPharma.Models;
-using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace MRPharma.Controllers
 {
     public class DailyExpenseController : Controller
     {
-        private IDailyExpenses _dailyExpenses;
-        public DailyExpenseController(IDailyExpenses dailyExpenses)
+        private readonly IDailyExpenses _dailyExpenses;
+       
+		
+        public DailyExpenseController(IDailyExpenses dailyExpenses, IUser users)
         {
             _dailyExpenses = dailyExpenses;
+         
+
+
+            
         }
         public IActionResult List()
         {
@@ -25,6 +30,9 @@ namespace MRPharma.Controllers
                     model.Note = item.Note;
                     model.Amount = item.Amount;
                     model.Date = item.Date;
+                    model.CreatedBy = item.CreatedBy;
+                    model.IsActive = item.IsActive;
+                    model.ID = item.ID;
                     listModel.Add(model);
                 }
 
@@ -45,21 +53,32 @@ namespace MRPharma.Controllers
         [HttpPost]
         public IActionResult Create(DailyExpensesModel expenses)
         {
+         
             try
             {
 
 
-                if (ModelState.IsValid)
-                {
-                    var dailydata = new DailyExpenses();
-                    dailydata.ID = Guid.NewGuid();
-                    dailydata.Date = expenses.Date;
-                    dailydata.Note = expenses.Note;
-                    dailydata.Amount = expenses.Amount;
-                    var DailyExpense = _dailyExpenses.AddDailyExpense(dailydata);
-                }
+                //if (ModelState.IsValid)
+                //{
+                    var dailydata = new DailyExpenses    // object for entity
+                    {
+                        ID = Guid.NewGuid(),
+                        Date = expenses.Date,
+                        Note = expenses.Note,
+                        Amount = expenses.Amount,
+                        CreatedBy=expenses.CreatedBy,
+                        IsActive=expenses.IsActive,
+                    };
 
-                return View(expenses);
+                    _dailyExpenses.AddDailyExpense(dailydata);
+                    return RedirectToAction("Create");
+               
+				//}
+    //            else
+    //            {
+				//	return View(expenses);
+				//}
+                
             }
             catch (Exception)
             {
@@ -68,13 +87,13 @@ namespace MRPharma.Controllers
         }
 
         [HttpGet]
-        public IActionResult Edit(Guid ID)
+        public IActionResult Edit(Guid Id)
         {
             try
             {
 
                 // here we pass the repository Data to Model, we store the repository data in expense variable, and then create object for medel by giving the name dailyExpenseModel.
-                var expense = _dailyExpenses.GetDailyExpenseById(ID);
+                var expense = _dailyExpenses.GetDailyExpenseById(Id);
                 if (expense == null)
                 {
                     return NotFound();
@@ -84,9 +103,13 @@ namespace MRPharma.Controllers
                     ID = expense.ID,
                     Note = expense.Note,
                     Amount = expense.Amount,
+                    CreatedBy=expense.CreatedBy,
+                    IsActive=expense.IsActive,
                     Date = expense.Date
+                    
                 };
                 return View(dailyExpenseModel);
+
             }
             catch (Exception)
             {
@@ -109,10 +132,12 @@ namespace MRPharma.Controllers
                         Amount = expenses.Amount,
                         Date = expenses.Date,
                         Note = expenses.Note,
+						CreatedBy = expenses.CreatedBy,
+						IsActive = expenses.IsActive,
 
-                    };
+					};
                     _dailyExpenses.UpdateDailyExpense(updateDailyExpense);
-                    return RedirectToAction("Create");
+                    return RedirectToAction("List");
                 }
                 return View(expenses);
             }
@@ -126,7 +151,7 @@ namespace MRPharma.Controllers
         public IActionResult Delete(Guid Id)
         {
             _dailyExpenses.DeleteDailyExpense(Id);
-            return RedirectToAction("Create");
+            return RedirectToAction("List");
         }
     }
 }

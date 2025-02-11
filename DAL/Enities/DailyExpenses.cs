@@ -13,5 +13,6 @@ namespace DAL.Enities
         public DateTime Date { get; set; }
         public string Note { get; set; }
         public string CreatedBy { get; set; }
-    }
+		public bool IsActive { get; set; }
+	}
 }

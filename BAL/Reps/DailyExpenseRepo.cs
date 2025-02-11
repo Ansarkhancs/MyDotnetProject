@@ -26,7 +26,7 @@ namespace BAL.Reps
 				_context.SaveChanges();
 				return true;
 			}
-			catch (Exception)
+			catch (Exception ex)
 			{
 				throw;
 			}

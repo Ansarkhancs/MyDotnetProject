@@ -9,8 +9,8 @@ namespace BAL.Interfaces
 {
 	public interface IDailyExpenses
 	{
-		public bool AddDailyExpense(DailyExpenses customer);
-		void UpdateDailyExpense(DailyExpenses customer);
+		public bool AddDailyExpense(DailyExpenses Expense);
+		void UpdateDailyExpense(DailyExpenses Expense);
 		void DeleteDailyExpense(Guid id);
 		IEnumerable<DailyExpenses> GetAllDailyExpense();
 		DailyExpenses GetDailyExpenseById(Guid id);
