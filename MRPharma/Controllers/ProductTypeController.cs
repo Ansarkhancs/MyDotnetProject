@@ -12,10 +12,12 @@ namespace MRPharma.Controllers
 	public class ProductTypeController : Controller
 	{
 		private readonly IProductType _productType;
+		private readonly IDeletedRecord _deletedRecord;
 
-		public ProductTypeController(IProductType productType)
+		public ProductTypeController(IProductType productType,IDeletedRecord deletedRecord)
 		{
 			_productType = productType;
+			_deletedRecord = deletedRecord;
 		}
 
 		[HttpGet]
@@ -103,6 +105,21 @@ namespace MRPharma.Controllers
 		[HttpGet]
 		public IActionResult Delete(Guid id)
 		{
+
+			var producttype=_productType.GetProductTypeById(id);
+			if (producttype == null)
+			{
+				return NotFound();
+			}
+
+			var deletedRecords = new DeletedRecord
+			{
+				ModuleType="ProductType",
+				ModuleId=producttype.Id,
+				DeletedAt=DateTime.Now,
+				DeletedBy=User.Identity.Name
+			};
+			_deletedRecord.AddDeletedRecord(deletedRecords);
 			_productType.DeleteProductType(id);
 			return RedirectToAction(nameof(ProductTypes));
 		}

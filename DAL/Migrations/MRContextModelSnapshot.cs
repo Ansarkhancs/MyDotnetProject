@@ -104,6 +104,30 @@ namespace DAL.Migrations
                     b.ToTable("DailyExpenses");
                 });
 
+            modelBuilder.Entity("DAL.Enities.DeletedRecord", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<DateTime>("DeletedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("DeletedBy")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<Guid>("ModuleId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<string>("ModuleType")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("DeletedRecords");
+                });
+
             modelBuilder.Entity("DAL.Enities.PODetail", b =>
                 {
                     b.Property<Guid>("Id")

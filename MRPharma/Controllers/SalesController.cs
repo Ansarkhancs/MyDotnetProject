@@ -16,7 +16,9 @@ namespace MRPharma.Controllers
         private readonly IWebHostEnvironment _webHostEnvironment;
         private readonly IProductQuantity _quantityService;
         private readonly ICustomerKata _customerKata;
-        public SalesController(ISales saleService, ICustomer customerService, IProduct productService, IWebHostEnvironment webHostEnvironment, IProductQuantity quantityService, ICustomerKata customerKata)
+		private readonly IDeletedRecord _deletedRecord;
+
+		public SalesController(ISales saleService, ICustomer customerService, IProduct productService, IWebHostEnvironment webHostEnvironment, IProductQuantity quantityService, ICustomerKata customerKata,IDeletedRecord deletedRecord)
         {
             _customerService = customerService;
             _saleService = saleService;
@@ -24,7 +26,7 @@ namespace MRPharma.Controllers
             _webHostEnvironment = webHostEnvironment;
             _quantityService = quantityService;
             _customerKata = customerKata;
-
+			_deletedRecord = deletedRecord;
 		}
 
         [HttpGet]
@@ -232,6 +234,20 @@ namespace MRPharma.Controllers
         [HttpGet]
         public async Task<IActionResult> Delete(Guid id)
         {
+            var sale=_saleService.GetSaleById(id);
+            if (sale == null)
+            {
+                return NotFound();
+            }
+
+            var deletedRecords = new DeletedRecord
+            {
+                ModuleType="Sales",
+                ModuleId=sale.Id,
+                DeletedAt=DateTime.Now,
+                DeletedBy=User.Identity.Name,
+            };
+            _deletedRecord.AddDeletedRecord(deletedRecords);
             _saleService.DeleteSale(id);
             return RedirectToAction(nameof(AllSalesList));
         }

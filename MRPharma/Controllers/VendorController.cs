@@ -10,9 +10,12 @@ namespace MRPharma.Controllers
 	public class VendorController : Controller
 	{
 		private readonly IVendor _vendor;
-		public VendorController(IVendor vendor)
+		private readonly IDeletedRecord _deletedRecord;
+
+		public VendorController(IVendor vendor,IDeletedRecord deletedRecord)
 		{
 			_vendor = vendor;
+			_deletedRecord = deletedRecord;
 		}
 		[HttpGet]
 		public IActionResult Vendors()
@@ -103,6 +106,19 @@ namespace MRPharma.Controllers
 		[HttpGet]
 		public IActionResult Delete(Guid id)
 		{
+			var vendor=_vendor.GetVendorById(id);
+			if (vendor == null)
+			{
+				return NotFound();
+			}
+			var deletedRecords = new DeletedRecord
+			{
+				ModuleType = "Vendor",
+				ModuleId = vendor.Id,
+				DeletedAt = DateTime.Now,
+				DeletedBy = User.Identity.Name,
+			};
+			_deletedRecord.AddDeletedRecord(deletedRecords);
 			_vendor.DeleteVendor(id);
 			return RedirectToAction(nameof(Vendors));
 		}

@@ -5,7 +5,9 @@ namespace DAL
 {
     public class MRContext : DbContext
     {
-        public MRContext(DbContextOptions<MRContext> options)
+		private DbSet<DeletedRecord> removedRecords;
+
+		public MRContext(DbContextOptions<MRContext> options)
             : base(options)
         { }
         public DbSet<User> Users { get; set; }
@@ -22,6 +24,7 @@ namespace DAL
         public DbSet<ProductQuantity> ProductQuantity { get; set; }
 		public DbSet<DailyExpenses> DailyExpenses { get; set; }
         public DbSet<CustomerKata> CustomerKatas { get; set; }
+        public DbSet<DeletedRecord>DeletedRecords { get; set; }
 
 
 
@@ -50,9 +53,5 @@ namespace DAL
 				.Property(c => c.TotalSalePrice)
 				.HasColumnType("decimal(18, 2)");
 		}
-	
-
-
-
 	}
 }

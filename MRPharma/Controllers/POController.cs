@@ -19,12 +19,14 @@ namespace MRPharma.Controllers
         private readonly IVendor _vendorService;
         private readonly IProduct _productService;
         private readonly IProductQuantity _quantityService;
-        public POController(IPO poService, IVendor vendorService, IProduct productService, IProductQuantity quantityService)
+        private readonly IDeletedRecord _deletedRecords;
+        public POController(IPO poService, IVendor vendorService, IProduct productService, IProductQuantity quantityService,IDeletedRecord deletedRecord)
         {
             _poService = poService;
             _vendorService = vendorService;
             _productService = productService;
             _quantityService = quantityService;
+            _deletedRecords = deletedRecord;
         }
 
         public IActionResult POs()
@@ -220,7 +222,21 @@ namespace MRPharma.Controllers
 
         [HttpGet]
         public async Task<IActionResult> Delete(Guid id)
-        {
+        { 
+            var purchase=_poService.GetPOById(id);
+            if (purchase == null)
+            {
+                return NotFound();
+            }
+
+            var deletedrecords = new DeletedRecord
+            {
+                ModuleType="PO",
+                ModuleId=purchase.Id,
+                DeletedAt=DateTime.Now,
+                DeletedBy=User.Identity.Name
+            };
+            _deletedRecords.AddDeletedRecord(deletedrecords);
             _poService.DeletePo(id);
             return RedirectToAction(nameof(POs));
         }

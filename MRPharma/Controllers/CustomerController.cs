@@ -10,9 +10,11 @@ namespace MRPharma.Controllers
     public class CustomerController : Controller
     {
         private readonly ICustomer _customer;
-        public CustomerController(ICustomer customer)
+        private readonly IDeletedRecord _deletedRecords;
+        public CustomerController(ICustomer customer, IDeletedRecord deletedRecords)
         {
             _customer = customer;
+            _deletedRecords = deletedRecords;
         }
         [HttpGet]
         public ActionResult Customers()
@@ -108,6 +110,21 @@ namespace MRPharma.Controllers
         [HttpGet]
         public IActionResult Delete(Guid id)
         {
+            var customer = _customer.GetCustomerById(id);
+            if (customer == null)
+            {
+                return NotFound();
+            }
+
+            var deleteRecords = new DeletedRecord
+            {
+                ModuleType = "Customer",
+                ModuleId = customer.Id,
+                DeletedBy = User.Identity.Name,
+                DeletedAt = DateTime.Now,
+            };
+
+            _deletedRecords.AddDeletedRecord(deleteRecords);
             _customer.DeleteCustomer(id);
             return RedirectToAction(nameof(Customers));
         }

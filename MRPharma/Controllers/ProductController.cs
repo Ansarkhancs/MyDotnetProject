@@ -13,10 +13,13 @@ namespace MRPharma.Controllers
 	{
 		private readonly IProduct _productService;
 		private readonly IProductType _producttypeService;
-		public ProductController(IProduct productService, IProductType producttypeService)
+		private readonly IDeletedRecord _deletedRecord;
+
+		public ProductController(IProduct productService, IProductType producttypeService,IDeletedRecord deletedRecord)
 		{
 			_productService = productService;
 			_producttypeService = producttypeService;
+			_deletedRecord = deletedRecord;
 		}
 
 		[HttpGet]
@@ -168,6 +171,21 @@ namespace MRPharma.Controllers
 		[HttpGet]
 		public async Task<IActionResult> Delete(Guid id)
 		{
+			var product=_productService.GetProductById(id);
+			if (product == null)
+			{
+				return NotFound();
+			}
+
+			var deletedRecords = new DeletedRecord
+			{
+				ModuleType ="Product",
+				ModuleId=product.Id,
+				DeletedAt = DateTime.Now,
+				DeletedBy=User.Identity.Name
+
+			};
+			_deletedRecord.AddDeletedRecord(deletedRecords);
 			_productService.DeleteProduct(id);
 			return RedirectToAction(nameof(Products));
 		}

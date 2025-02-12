@@ -18,13 +18,15 @@ namespace MRPharma.Controllers
         private readonly IUser _userService;
         private readonly IUserRole _userRoleService;
         private readonly IPasswordHashService _passwordHashService;
+		private readonly IDeletedRecord _deletedRecord;
 
-        public UsersController(IUser userService, IUserRole userRoleService, IPasswordHashService passwordHashService)
+		public UsersController(IUser userService, IUserRole userRoleService, IPasswordHashService passwordHashService,IDeletedRecord deletedRecord)
         {
             _userService = userService;
             _userRoleService = userRoleService;
             _passwordHashService = passwordHashService;
-        }
+			_deletedRecord = deletedRecord;
+		}
 
         [HttpGet]
         public IActionResult Users()
@@ -162,6 +164,19 @@ namespace MRPharma.Controllers
         [HttpGet]
         public async Task<IActionResult> Delete(Guid id)
         {
+            var user=_userService.GetUserById(id);
+            if (user == null)
+            {
+                return NotFound();
+            }
+            var deletedRecords = new DeletedRecord
+            {
+                ModuleType = "User",
+                ModuleId = user.Id,
+                DeletedAt = DateTime.Now,
+                DeletedBy = User.Identity.Name
+            };
+            _deletedRecord.AddDeletedRecord(deletedRecords);
             _userService.DeleteUser(id);
             return RedirectToAction(nameof(Users));
         }

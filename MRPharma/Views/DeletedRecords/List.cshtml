@@ -1,0 +1,29 @@
+﻿@model IEnumerable<MRPharma.Models.DeletedRecordModel>
+@{
+	ViewData["Title"] = "List";
+}
+<h2>List Of Deleted Records</h2>
+
+<table class="table table-striped">
+	<thead>
+		<tr>
+			<th>ModuleId</th>
+			<th>ModuleType</th>
+			<th>DeletedAt</th>
+			<th>DeletedBy</th>
+		</tr>
+	</thead>
+	<tbody>
+		@foreach (var record in Model)
+		{
+			<tr>
+				<td>@record.ModuleId</td>
+				<td>@record.ModuleType</td>
+				<td>@record.DeletedAt</td>
+				<td>@record.DeletedBy</td>
+			</tr>
+		}
+	</tbody>
+
+</table>
+

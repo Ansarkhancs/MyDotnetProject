@@ -152,11 +152,20 @@
 					</li>
 					<li class="sidebar-item">
 						<a data-bs-target="#DailyExpenses" data-bs-toggle="collapse" class="sidebar-link collapsed">
-							<i class="align-middle" data-feather="user"></i> <span class="align-middle">Daily Expenses</span>
+							<i class="align-middle" data-feather="bell"></i> <span class="align-middle">Daily Expenses</span>
 						</a>
 						<ul id="DailyExpenses" class="sidebar-dropdown list-unstyled collapse " data-bs-parent="#sidebar">
 							<li class="sidebar-item"><a class='sidebar-link' asp-controller="DailyExpense" asp-action="Create">Add Expenses</a></li>
 							<li class="sidebar-item"><a class='sidebar-link' asp-controller="DailyExpense" asp-action="List">Expenses</a></li>
+						</ul>
+					</li>
+					<li class="sidebar-item">
+						<a data-bs-target="#DeletedRecords" data-bs-toggle="collapse" class="sidebar-link collapsed">
+							<i class="align-middle" data-feather="shopping-cart"></i> <span class="align-middle">Deleted Records</span>
+						</a>
+						<ul id="DeletedRecords" class="sidebar-dropdown list-unstyled collapse " data-bs-parent="#sidebar">
+							<li class="sidebar-item"><a class='sidebar-link' asp-controller="DeletedRecords" asp-action="List">Records</a></li>
+							
 						</ul>
 					</li>
 

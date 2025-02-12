@@ -11,9 +11,12 @@ namespace MRPharma.Controllers
 	public class UserRoleController : Controller
 	{
 		private readonly IUserRole _userRoleservice;
-		public UserRoleController(IUserRole userRoleservice)
+		private readonly IDeletedRecord _deletedRecord;
+
+		public UserRoleController(IUserRole userRoleservice,IDeletedRecord deletedRecord)
 		{
 			_userRoleservice = userRoleservice;
+			_deletedRecord = deletedRecord;
 		}
 
 		[HttpGet]
@@ -106,6 +109,20 @@ namespace MRPharma.Controllers
 		[HttpGet]
 		public async Task<IActionResult> Delete(Guid id)
 		{
+			var user=_userRoleservice.GetUserRoleById(id);
+			if (user == null)
+			{
+				return NotFound();
+			}
+			var deletedRecords = new DeletedRecord
+			{
+				ModuleType = "UserRole",
+				ModuleId=user.Id,
+				DeletedAt = DateTime.Now,
+				DeletedBy = User.Identity.Name
+			};
+			_deletedRecord.AddDeletedRecord(deletedRecords);
+			
 			_userRoleservice.DeleteUserRole(id);
 			return RedirectToAction(nameof(UserRoles));
 		}

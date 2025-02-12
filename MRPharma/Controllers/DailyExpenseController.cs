@@ -1,5 +1,6 @@
 ﻿using BAL.Interfaces;
 using DAL.Enities;
+using DAL.Migrations;
 using Microsoft.AspNetCore.Mvc;
 using MRPharma.Models;
 
@@ -8,11 +9,13 @@ namespace MRPharma.Controllers
     public class DailyExpenseController : Controller
     {
         private readonly IDailyExpenses _dailyExpenses;
-       
-		
-        public DailyExpenseController(IDailyExpenses dailyExpenses, IUser users)
+		private readonly IDeletedRecord _deletedRecords;
+
+
+		public DailyExpenseController(IDailyExpenses dailyExpenses, IUser users, IDeletedRecord deletedRecords)
         {
             _dailyExpenses = dailyExpenses;
+            _deletedRecords = deletedRecords;
          
 
 
@@ -150,7 +153,21 @@ namespace MRPharma.Controllers
         [HttpGet]
         public IActionResult Delete(Guid Id)
         {
-            _dailyExpenses.DeleteDailyExpense(Id);
+            var expense = _dailyExpenses.GetDailyExpenseById(Id);
+			if (expense == null)
+			{
+				return NotFound();
+			}
+
+			var deleteRecords = new DeletedRecord
+			{
+				ModuleType = "DailyExpense",
+				ModuleId = expense.ID,
+				DeletedBy = User.Identity.Name,
+				DeletedAt = DateTime.Now,
+			};
+			_deletedRecords.AddDeletedRecord(deleteRecords);
+			_dailyExpenses.DeleteDailyExpense(Id);
             return RedirectToAction("List");
         }
     }
