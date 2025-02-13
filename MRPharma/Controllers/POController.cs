@@ -3,6 +3,7 @@ using BAL.Reps;
 using DAL.Enities;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using MRPharma.Models;
 using System;
@@ -20,13 +21,16 @@ namespace MRPharma.Controllers
         private readonly IProduct _productService;
         private readonly IProductQuantity _quantityService;
         private readonly IDeletedRecord _deletedRecords;
-        public POController(IPO poService, IVendor vendorService, IProduct productService, IProductQuantity quantityService,IDeletedRecord deletedRecord)
+        private readonly IPurchaseReport _purchaseReport;
+
+        public POController(IPO poService, IVendor vendorService, IProduct productService, IProductQuantity quantityService,IDeletedRecord deletedRecord,IPurchaseReport purchaseReport)
         {
             _poService = poService;
             _vendorService = vendorService;
             _productService = productService;
             _quantityService = quantityService;
             _deletedRecords = deletedRecord;
+            _purchaseReport = purchaseReport;
         }
 
         public IActionResult POs()
@@ -129,14 +133,29 @@ namespace MRPharma.Controllers
                     PODetails = poModel.PODetails,
                 };
 
+
+
                 // Update product inventory
                 foreach (var detail in poModel.PODetails)
                 {
                     await _quantityService.AddOrUpdateInventory(detail.ProductId, int.Parse(detail.Quantity), decimal.Parse(detail.PurchasePrice));
                 }
 
-                _poService.AddPO(poEntity);
+                var vendor = _vendorService.GetVendorById(poModel.VendorId);
+                var vendorName = vendor != null ? vendor.Name : "Unknown vendor";
 
+
+                var purchase = new PurchaseReport
+                {
+                    Date = poModel.PODate,
+                    Vendor = vendorName,
+                    Product = poModel.PONumber.ToString(),
+                    price = (int)Math.Floor(decimal.Parse(poModel.TotalPOPrice)),
+                };
+
+                _purchaseReport.Addpurchases(purchase);
+                _poService.AddPO(poEntity);
+                
                 return RedirectToAction("POs");
             }
             catch (Exception)

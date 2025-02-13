@@ -26,6 +26,10 @@ namespace DAL
         public DbSet<CustomerKata> CustomerKatas { get; set; }
         public DbSet<DeletedRecord>DeletedRecords { get; set; }
 
+        public DbSet<SalesReport> SalesReport { get; set; }
+        public DbSet<PurchaseReport> PurchaseReports { get; set; }
+       
+
 
 
 		protected override void OnModelCreating(ModelBuilder modelBuilder)

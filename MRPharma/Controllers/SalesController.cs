@@ -17,8 +17,10 @@ namespace MRPharma.Controllers
         private readonly IProductQuantity _quantityService;
         private readonly ICustomerKata _customerKata;
 		private readonly IDeletedRecord _deletedRecord;
+		private readonly ISalesReport _salesReport;
+		private readonly IVendor _vendor;
 
-		public SalesController(ISales saleService, ICustomer customerService, IProduct productService, IWebHostEnvironment webHostEnvironment, IProductQuantity quantityService, ICustomerKata customerKata,IDeletedRecord deletedRecord)
+		public SalesController(ISales saleService, ICustomer customerService, IProduct productService, IWebHostEnvironment webHostEnvironment, IProductQuantity quantityService, ICustomerKata customerKata,IDeletedRecord deletedRecord,ISalesReport salesReport,IVendor vendor)
         {
             _customerService = customerService;
             _saleService = saleService;
@@ -27,6 +29,8 @@ namespace MRPharma.Controllers
             _quantityService = quantityService;
             _customerKata = customerKata;
 			_deletedRecord = deletedRecord;
+			_salesReport = salesReport;
+			_vendor = vendor;
 		}
 
         [HttpGet]
@@ -141,12 +145,22 @@ namespace MRPharma.Controllers
 				{
 					await _quantityService.UpdateInventoryOnSale(detail.ProductId, int.Parse(detail.Quantity));
 				}
-
-
-
 				_saleService.AddSale(saleEntity);
 
-				return RedirectToAction("AllSalesList");
+				var customer = _customerService.GetCustomerById(saleModel.CustomerId);
+				var customerName = customer != null ? customer.Name : "Unknown Customer";
+
+				var records = new SalesReport
+                {
+                    Date = DateTime.Now,
+                    Vender = customerName,
+                    Note = saleModel.SaleNO,
+                    Price = (int)Math.Floor(decimal.Parse(saleModel.TotalSalePrice))
+
+                };
+                _salesReport.AddSales(records);
+
+                return RedirectToAction("AllSalesList");
 
 				
 			}

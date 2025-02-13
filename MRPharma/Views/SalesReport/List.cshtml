@@ -1,0 +1,110 @@
+﻿@model IEnumerable<MRPharma.Models.SalesReportModel>
+@{
+    ViewData["Title"] = "List";
+}
+<h2>Sales Reports</h2>
+
+<form method="get" asp-controller="SalesReport" asp-action="FilterSales">
+    <div class="container">
+
+        <div class="d-flex justify-content-end">
+            <a href="#" class="btn btn-danger ms-2" id="downloadPdfButton">Save & Download</a>
+            <a href="#" class="btn btn-success ms-2" id="printPdfButton">Save & Print</a>
+        </div>
+
+        <div id="totalPriceContainer" class="mt-4">
+            <h4>Total Sales Price: @ViewBag.TotalPrice</h4>
+        </div>
+        <div class="row">
+            <!-- From Date Input -->
+            <div class="col-md-5">
+                <label class="form-label mt-2">From Date</label>
+                <input class="form-control" type="date" name="FromDate" value="@ViewBag.FromDate?.ToString("yyyy-MM-dd")" />
+            </div>
+            <!-- To Date Input -->
+            <div class="col-md-5">
+                <label class="form-label mt-2">To Date</label>
+                <input class="form-control" type="date" name="ToDate" value="@ViewBag.ToDate?.ToString("yyyy-MM-dd")" />
+            </div>
+            <!-- Search Button -->
+            <div class="col-md-2 d-flex align-items-end">
+                <button class="btn btn-primary mt-4" type="submit">Search</button>
+            </div>
+        </div>
+    </div>
+</form>
+
+<table class="table table-striped" id="salesReportTable">
+    <thead>
+        <tr>
+            <th>Date</th>
+            <th>Customer</th>
+            <th>Note</th>
+            <th>Price</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var record in Model)
+        {
+            <tr>
+                <td>@record.Date</td>
+                <td>@record.Vender</td>
+                <td>@record.Note</td>
+                <td>@record.Price</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<!-- Total Sales Price that needs to be included in the PDF -->
+
+
+<!-- Include jsPDF library -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://rawgit.com/eKoopmans/html2pdf.js/master/dist/html2pdf.bundle.js"></script>
+
+<script>
+    // Print PDF functionality
+    document.getElementById('printPdfButton').addEventListener('click', function () {
+        var element = document.getElementById('salesReportTable');
+        var totalPriceElement = document.getElementById('totalPriceContainer');
+
+        // Create a container to include both the table and the total price in the PDF
+        var combinedElement = document.createElement('div');
+        combinedElement.appendChild(element.cloneNode(true)); // Clone table content
+        combinedElement.appendChild(totalPriceElement.cloneNode(true)); // Clone total sales price
+
+        var options = {
+            margin: 1,
+            filename: 'sales-report.pdf',
+            image: { type: 'jpeg', quality: 0.98 },
+            html2pdf: {
+                pageSize: 'A4',
+                download: false
+            }
+        };
+        html2pdf(combinedElement, options);
+    });
+
+    // Download PDF functionality
+    document.getElementById('downloadPdfButton').addEventListener('click', function () {
+        var element = document.getElementById('salesReportTable');
+        var totalPriceElement = document.getElementById('totalPriceContainer');
+
+        // Create a container to include both the table and the total price in the PDF
+        var combinedElement = document.createElement('div');
+        combinedElement.appendChild(element.cloneNode(true)); // Clone table content
+        combinedElement.appendChild(totalPriceElement.cloneNode(true)); // Clone total sales price
+
+        var options = {
+            margin: 1,
+            filename: 'sales-report.pdf',
+            image: { type: 'jpeg', quality: 0.98 },
+            html2pdf: {
+                pageSize: 'A4',
+                download: true
+            }
+        };
+        html2pdf(combinedElement, options);
+    });
+</script>

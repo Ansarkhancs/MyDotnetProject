@@ -246,6 +246,29 @@ namespace DAL.Migrations
                     b.ToTable("ProductTypes");
                 });
 
+            modelBuilder.Entity("DAL.Enities.PurchaseReport", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<DateTime>("Date")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("Product")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Vendor")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("price")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("PurchaseReports");
+                });
+
             modelBuilder.Entity("DAL.Enities.SalesDetail", b =>
                 {
                     b.Property<Guid>("Id")
@@ -299,6 +322,31 @@ namespace DAL.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("SalesMains");
+                });
+
+            modelBuilder.Entity("DAL.Enities.SalesReport", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<DateTime>("Date")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("Note")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("Price")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Vender")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("SalesReport");
                 });
 
             modelBuilder.Entity("DAL.Enities.User", b =>

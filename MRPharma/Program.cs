@@ -26,6 +26,9 @@ builder.Services.AddScoped<IProductQuantity, ProductQuantityRepo>();
 builder.Services.AddScoped<IDailyExpenses, DailyExpenseRepo>();
 builder.Services.AddScoped<ICustomerKata, CustomerKataRepo>();
 builder.Services.AddScoped<IDeletedRecord,DeletedRecordRepo>();
+builder.Services.AddScoped<ISalesReport, SalesReportRepo>();
+builder.Services.AddScoped<IPurchaseReport, PurchaseReportRepo>();
+
 
 
 builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)
