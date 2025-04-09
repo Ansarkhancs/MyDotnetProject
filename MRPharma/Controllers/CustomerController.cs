@@ -57,6 +57,7 @@ namespace MRPharma.Controllers
                     PhoneNo = customer.PhoneNo,
                 };
                 _customer.AddCustomer(addcustomer);
+                TempData["SuccessMessage"] = "Customer has been added successfully!";
                 return RedirectToAction("Customers");
             }
             return View(customer);
@@ -97,6 +98,7 @@ namespace MRPharma.Controllers
                         Email = customer.Email
                     };
                     _customer.UpdateCustomer(updateCustomer);
+                    TempData["SuccessMessage"] = "Customer has been Updated successfully!";
                     return RedirectToAction("Customers");
                 }
                 return View(customer);

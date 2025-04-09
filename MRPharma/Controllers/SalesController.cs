@@ -68,7 +68,7 @@ namespace MRPharma.Controllers
 
         public ActionResult Create()
         {
-            SalesMainModel model = new SalesMainModel();                            // confusion
+            SalesMainModel model = new SalesMainModel();                         
             model.SalesDetails.Add(new SalesDetail() { Id = Guid.NewGuid() });
 
             var products = _productService.GetAllProduct();
@@ -159,7 +159,7 @@ namespace MRPharma.Controllers
 
                 };
                 _salesReport.AddSales(records);
-
+                TempData["SuccessMessage"] = "Sale has been added successfully!";
                 return RedirectToAction("AllSalesList");
 
 				

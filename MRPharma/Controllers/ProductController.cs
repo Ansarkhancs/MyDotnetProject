@@ -93,6 +93,7 @@ namespace MRPharma.Controllers
 
 					addproduct.TypeId = product.TypeId ?? Guid.Empty;
 					_productService.AddProduct(addproduct);
+					TempData["SuccessMessage"] = "Product has been added successfully!";
 					return RedirectToAction("Products");
 				}
 				else

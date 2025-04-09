@@ -55,7 +55,9 @@ namespace MRPharma.Controllers
 					Location = vendor.Location,
 				};
 				_vendor.AddVendor(addvendor);
+				TempData["SuccessMessage"] = "Vendor has been added Successfully!";
 				return RedirectToAction("Vendors");
+
 			}
 			return View(vendor);
 		}

@@ -56,6 +56,7 @@ namespace MRPharma.Controllers
 					Name = productType.Name
 				};
 				_productType.AddProductType(addProductType);
+				TempData["SuccessMessage"] = "Product has been defined Successfully!";
 				return RedirectToAction("ProductTypes");
 			}
 			return View(productType);

@@ -30,7 +30,7 @@ namespace MRPharma.Controllers
 			return View();
 		}
 
-		[AllowAnonymous]
+		[AllowAnonymous]  //This attribute allows access to this action without requiring the user to be authenticated
         [HttpPost]
         public ActionResult LogIn(LogInModel model)
         {
@@ -38,7 +38,7 @@ namespace MRPharma.Controllers
             {
                 if (ModelState.IsValid)
                 {
-                    var user = _userservice.GetUserByEmailAsync(model.Username).Result;
+                    var user = _userservice.GetUserByEmailAsync(model.Username).Result; //The .Result is used here to synchronously get the result from the asynchronous method (though it’s generally better to use await in asynchronous code). 
                     if (user != null)
                     {
                         bool isValid = _passwordHashService.VerifyPassword(user.Password, model.Password);

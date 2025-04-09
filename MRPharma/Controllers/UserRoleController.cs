@@ -56,6 +56,7 @@ namespace MRPharma.Controllers
 				adduserrole.IsActive = userrole.IsActive;
 				adduserrole.Name = userrole.Name;
 				_userRoleservice.AddUserRole(adduserrole);
+				TempData["SuccessMessage"] = "UserRole has been defined successfully!";
 				return RedirectToAction("UserRoles");
 			}
 			return View(userrole);

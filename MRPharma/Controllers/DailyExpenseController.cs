@@ -16,10 +16,7 @@ namespace MRPharma.Controllers
         {
             _dailyExpenses = dailyExpenses;
             _deletedRecords = deletedRecords;
-         
-
-
-            
+          
         }
         public IActionResult List()
         {
@@ -74,7 +71,8 @@ namespace MRPharma.Controllers
                     };
 
                     _dailyExpenses.AddDailyExpense(dailydata);
-                    return RedirectToAction("Create");
+                TempData["SuccessMessage"] = "Expense has been added successfully!";
+                return RedirectToAction("Create");
                
 				//}
     //            else

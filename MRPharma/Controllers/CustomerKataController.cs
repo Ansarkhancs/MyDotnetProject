@@ -149,8 +149,8 @@ namespace MRPharma.Controllers
 					customerKatas.OrderAmount = kata.OrderAmount;
 					customerKatas.RemaningAmount = kata.RemaningAmount;
 					_customerKata.AddCustomerKata(customerKatas);
-
-					return RedirectToAction("Create");
+                    TempData["SuccessMessage"] = "Kata has been added successfully!";
+                    return RedirectToAction("Create");
 				}
 				else
 				{

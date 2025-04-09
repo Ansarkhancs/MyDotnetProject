@@ -15,6 +15,7 @@ namespace MRPharma.Controllers
 			_salesReport = salesReport;
 			_sales = sale;
 		}
+		
 
 		[HttpGet]
 		public IActionResult List()

@@ -2,6 +2,12 @@
 
 
 <h2>List Of Product Type</h2>
+@if(TempData["SuccessMessage"] != null)
+{
+	<div class="alert alert-success" id="successMessage">
+		@TempData["SuccessMessage"]
+	</div>
+}
 <div style="margin-left:750px; padding-bottom:20px">
 	<a type="submit" class="btn btn-primary" asp-controller="ProductType" asp-action="Create">Add Product Type</a>
 </div>
@@ -36,3 +42,21 @@
 		}
 	</tbody>
 </table>
+@section Scripts {
+	@{
+		await Html.RenderPartialAsync("_ValidationScriptsPartial");
+	}
+
+	<script>
+		// If the success message exists, hide it after 10 seconds
+		$(document).ready(function () {
+			var successMessage = $('#successMessage');
+			if (successMessage.length > 0) {
+				// Automatically hide the success message after 10 seconds
+				setTimeout(function () {
+					successMessage.fadeOut('slow');
+				}, 5000); // 5000 milliseconds = 5 seconds
+			}
+		});
+	</script>
+}

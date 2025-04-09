@@ -155,7 +155,7 @@ namespace MRPharma.Controllers
 
                 _purchaseReport.Addpurchases(purchase);
                 _poService.AddPO(poEntity);
-                
+                TempData["SuccessMessage"] = "PO has been added successfully!";
                 return RedirectToAction("POs");
             }
             catch (Exception)

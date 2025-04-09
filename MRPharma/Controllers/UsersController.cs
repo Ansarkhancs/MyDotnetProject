@@ -87,6 +87,7 @@ namespace MRPharma.Controllers
                     adduser.Email = user.Email;
                     adduser.RoleId = user.RoleId ?? Guid.Empty;
                     _userService.AddUser(adduser);
+                    TempData["SuccessMessage"] = "User has been added successfully!";
                     return RedirectToAction("Users");
                 }
                 else
