@@ -12,7 +12,7 @@ namespace BAL.Reps
     {
         public string HashPassword(string password)
         {
-            var passwordHash = BCrypt.Net.BCrypt.HashPassword(password);
+            var passwordHash = BCrypt.Net.BCrypt.HashPassword(password); //Here, the BCrypt.Net.BCrypt.HashPassword method is used to hash the password.
             return passwordHash;
         }
 

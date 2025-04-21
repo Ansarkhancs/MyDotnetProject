@@ -44,7 +44,7 @@ namespace MRPharma.Controllers
                         bool isValid = _passwordHashService.VerifyPassword(user.Password, model.Password);
 
                         if (isValid)
-                        {
+                        {   //ClaimsIdentity is a class in .NET used to represent a user's identity, which contains a collection of claims (information about the user).
                             var identity = new ClaimsIdentity(new[] { new Claim(ClaimTypes.Name, model.Username) }, CookieAuthenticationDefaults.AuthenticationScheme);
                             var principle = new ClaimsPrincipal(identity);
                             HttpContext.SignInAsync(CookieAuthenticationDefaults.AuthenticationScheme, principle);
