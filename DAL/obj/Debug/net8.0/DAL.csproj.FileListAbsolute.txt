@@ -57,3 +57,18 @@ C:\Users\ansar\OneDrive\Desktop\system links\pos\Sb_Pos\DAL\obj\Debug\net8.0\ref
 C:\Users\ansar\OneDrive\Desktop\system links\pos\Sb_Pos\DAL\obj\Debug\net8.0\DAL.pdb
 C:\Users\ansar\OneDrive\Desktop\system links\pos\Sb_Pos\DAL\obj\Debug\net8.0\DAL.genruntimeconfig.cache
 C:\Users\ansar\OneDrive\Desktop\system links\pos\Sb_Pos\DAL\obj\Debug\net8.0\ref\DAL.dll
+C:\ansar backup\system links\pos\Sb_Pos\DAL\bin\Debug\net8.0\DAL.deps.json
+C:\ansar backup\system links\pos\Sb_Pos\DAL\bin\Debug\net8.0\DAL.runtimeconfig.json
+C:\ansar backup\system links\pos\Sb_Pos\DAL\bin\Debug\net8.0\DAL.dll
+C:\ansar backup\system links\pos\Sb_Pos\DAL\bin\Debug\net8.0\DAL.pdb
+C:\ansar backup\system links\pos\Sb_Pos\DAL\obj\Debug\net8.0\DAL.csproj.AssemblyReference.cache
+C:\ansar backup\system links\pos\Sb_Pos\DAL\obj\Debug\net8.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\ansar backup\system links\pos\Sb_Pos\DAL\obj\Debug\net8.0\DAL.AssemblyInfoInputs.cache
+C:\ansar backup\system links\pos\Sb_Pos\DAL\obj\Debug\net8.0\DAL.AssemblyInfo.cs
+C:\ansar backup\system links\pos\Sb_Pos\DAL\obj\Debug\net8.0\DAL.csproj.CoreCompileInputs.cache
+C:\ansar backup\system links\pos\Sb_Pos\DAL\obj\Debug\net8.0\DAL.sourcelink.json
+C:\ansar backup\system links\pos\Sb_Pos\DAL\obj\Debug\net8.0\DAL.dll
+C:\ansar backup\system links\pos\Sb_Pos\DAL\obj\Debug\net8.0\refint\DAL.dll
+C:\ansar backup\system links\pos\Sb_Pos\DAL\obj\Debug\net8.0\DAL.pdb
+C:\ansar backup\system links\pos\Sb_Pos\DAL\obj\Debug\net8.0\DAL.genruntimeconfig.cache
+C:\ansar backup\system links\pos\Sb_Pos\DAL\obj\Debug\net8.0\ref\DAL.dll

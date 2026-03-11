@@ -8,6 +8,7 @@ using DAL;
 using Microsoft.VisualStudio.Web.CodeGenerators.Mvc.Templates.BlazorIdentity.Pages.Manage;
 using Microsoft.AspNetCore.Authorization;
 using BAL.Reps;
+using System.Net;
 
 namespace MRPharma.Controllers
 {
@@ -45,8 +46,14 @@ namespace MRPharma.Controllers
 
                         if (isValid)
                         {   //ClaimsIdentity is a class in .NET used to represent a user's identity, which contains a collection of claims (information about the user).
+                            //CookieAuthenticationDefaults class, and it specifies that you're using cookie-based authentication.
                             var identity = new ClaimsIdentity(new[] { new Claim(ClaimTypes.Name, model.Username) }, CookieAuthenticationDefaults.AuthenticationScheme);
+
+
+                           // It creates a ClaimsPrincipal object using the identity.
                             var principle = new ClaimsPrincipal(identity);
+
+                            //This line signs in the user by creating a cookie.
                             HttpContext.SignInAsync(CookieAuthenticationDefaults.AuthenticationScheme, principle);
                             HttpContext.Session.SetString("UserName", model.Username);
 							HttpContext.Session.SetString("name", user.Name);
@@ -79,9 +86,15 @@ namespace MRPharma.Controllers
 
         public IActionResult LogOut()
 		{
-			//HttpContext.Session.Clear();
-			HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);
-			var storedcookies = Request.Cookies.Keys;
+            //HttpContext.Session.Clear();
+            //It tells ASP.NET Core to remove the authentication cookie so the user is no longer logged in.
+            HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);
+
+           // This line gets all the names of the cookies that are currently stored in the browser and were sent to the server.
+		   //Request.Cookies is like a dictionary of all cookies.
+           //.Keys gets the names only(not the values).
+
+            var storedcookies = Request.Cookies.Keys;
 			foreach (var cokkie in storedcookies)
 			{
 				Response.Cookies.Delete(cokkie);

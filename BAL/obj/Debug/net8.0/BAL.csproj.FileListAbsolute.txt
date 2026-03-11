@@ -57,3 +57,19 @@ C:\Users\ansar\OneDrive\Desktop\system links\pos\Sb_Pos\BAL\obj\Debug\net8.0\BAL
 C:\Users\ansar\OneDrive\Desktop\system links\pos\Sb_Pos\BAL\obj\Debug\net8.0\refint\BAL.dll
 C:\Users\ansar\OneDrive\Desktop\system links\pos\Sb_Pos\BAL\obj\Debug\net8.0\BAL.pdb
 C:\Users\ansar\OneDrive\Desktop\system links\pos\Sb_Pos\BAL\obj\Debug\net8.0\ref\BAL.dll
+C:\ansar backup\system links\pos\Sb_Pos\BAL\bin\Debug\net8.0\BAL.deps.json
+C:\ansar backup\system links\pos\Sb_Pos\BAL\bin\Debug\net8.0\BAL.dll
+C:\ansar backup\system links\pos\Sb_Pos\BAL\bin\Debug\net8.0\BAL.pdb
+C:\ansar backup\system links\pos\Sb_Pos\BAL\bin\Debug\net8.0\DAL.dll
+C:\ansar backup\system links\pos\Sb_Pos\BAL\bin\Debug\net8.0\DAL.pdb
+C:\ansar backup\system links\pos\Sb_Pos\BAL\obj\Debug\net8.0\BAL.csproj.AssemblyReference.cache
+C:\ansar backup\system links\pos\Sb_Pos\BAL\obj\Debug\net8.0\BAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\ansar backup\system links\pos\Sb_Pos\BAL\obj\Debug\net8.0\BAL.AssemblyInfoInputs.cache
+C:\ansar backup\system links\pos\Sb_Pos\BAL\obj\Debug\net8.0\BAL.AssemblyInfo.cs
+C:\ansar backup\system links\pos\Sb_Pos\BAL\obj\Debug\net8.0\BAL.csproj.CoreCompileInputs.cache
+C:\ansar backup\system links\pos\Sb_Pos\BAL\obj\Debug\net8.0\BAL.sourcelink.json
+C:\ansar backup\system links\pos\Sb_Pos\BAL\obj\Debug\net8.0\BAL.csproj.Up2Date
+C:\ansar backup\system links\pos\Sb_Pos\BAL\obj\Debug\net8.0\BAL.dll
+C:\ansar backup\system links\pos\Sb_Pos\BAL\obj\Debug\net8.0\refint\BAL.dll
+C:\ansar backup\system links\pos\Sb_Pos\BAL\obj\Debug\net8.0\BAL.pdb
+C:\ansar backup\system links\pos\Sb_Pos\BAL\obj\Debug\net8.0\ref\BAL.dll

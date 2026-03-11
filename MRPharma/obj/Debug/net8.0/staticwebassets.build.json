@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "k9ImLPqGdAnq3+QljtJU3pCH30nanaJXZV9w5MuiQog=",
+  "Hash": "fbLje2wA6BFCJ5LxD1s2eeuS5T3ZlBH6MwqHlQXwRjw=",
   "Source": "MRPharma",
   "BasePath": "_content/MRPharma",
   "Mode": "Default",
@@ -10,19 +10,19 @@
     {
       "Name": "MRPharma\\wwwroot",
       "Source": "MRPharma",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
       "Pattern": "**"
     }
   ],
   "Assets": [
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\bundle\\MRPharma.styles.css",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\bundle\\MRPharma.styles.css",
       "SourceId": "MRPharma",
       "SourceType": "Computed",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "MRPharma.styles.css",
+      "RelativePath": "MRPharma#[.{fingerprint}]?.styles.css",
       "AssetKind": "All",
       "AssetMode": "CurrentProject",
       "AssetRole": "Primary",
@@ -31,17 +31,19 @@
       "RelatedAsset": "",
       "AssetTraitName": "ScopedCss",
       "AssetTraitValue": "ApplicationBundle",
+      "Fingerprint": "8ca5l3adad",
+      "Integrity": "mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\bundle\\MRPharma.styles.css"
+      "OriginalItemSpec": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\bundle\\MRPharma.styles.css"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\MRPharma.bundle.scp.css",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\MRPharma.bundle.scp.css",
       "SourceId": "MRPharma",
       "SourceType": "Computed",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "MRPharma.bundle.scp.css",
+      "RelativePath": "MRPharma#[.{fingerprint}]!.bundle.scp.css",
       "AssetKind": "All",
       "AssetMode": "Reference",
       "AssetRole": "Primary",
@@ -50,598 +52,3370 @@
       "RelatedAsset": "",
       "AssetTraitName": "ScopedCss",
       "AssetTraitValue": "ProjectBundle",
+      "Fingerprint": "8ca5l3adad",
+      "Integrity": "mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\MRPharma.bundle.scp.css"
+      "OriginalItemSpec": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\MRPharma.bundle.scp.css"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\css\\light.css",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\css\\light.css",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "css/light.css",
+      "RelativePath": "css/light#[.{fingerprint}]?.css",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "3oujrlvohp",
+      "Integrity": "A4EfX4/J5PIRLNKDTLbMbjef9LOh8UALm+xKuOHPkSQ=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\css\\light.css"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\favicon.ico",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\favicon.ico",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "favicon.ico",
+      "RelativePath": "favicon#[.{fingerprint}]?.ico",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "61n19gt1b8",
+      "Integrity": "Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\favicon.ico"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.ttf",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.ttf",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "fonts/fa-brands-400.ttf",
+      "RelativePath": "fonts/fa-brands-400#[.{fingerprint}]?.ttf",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "4jvdbgbmhz",
+      "Integrity": "IMSli8nR1p6TXQbxUokjZGpxW+XiGGZWVcrej18bjAA=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\fonts\\fa-brands-400.ttf"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.woff2",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.woff2",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "fonts/fa-brands-400.woff2",
+      "RelativePath": "fonts/fa-brands-400#[.{fingerprint}]?.woff2",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "gjto57buk3",
+      "Integrity": "dIMyCQxLjiD5XQ/1nwviD6nIiTWdOzbUuIbXM3YFQgc=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\fonts\\fa-brands-400.woff2"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.ttf",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.ttf",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "fonts/fa-regular-400.ttf",
+      "RelativePath": "fonts/fa-regular-400#[.{fingerprint}]?.ttf",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "ucinmkpy3t",
+      "Integrity": "Uo0CLc5nJfiggR/ZHY5lE0Rcge8zNTpcMjTquTJVGr8=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\fonts\\fa-regular-400.ttf"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.woff2",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.woff2",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "fonts/fa-regular-400.woff2",
+      "RelativePath": "fonts/fa-regular-400#[.{fingerprint}]?.woff2",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "yrqo96mk2j",
+      "Integrity": "jn5eobFfYqsU29QXaOj7zSHMhZpOpdqBJFfucUKZ+zU=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\fonts\\fa-regular-400.woff2"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.ttf",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.ttf",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "fonts/fa-solid-900.ttf",
+      "RelativePath": "fonts/fa-solid-900#[.{fingerprint}]?.ttf",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "59585y2ezo",
+      "Integrity": "Z6ZXY8f4CQPYFgO765BJ/CvyhQhHm4PtAR/iTHH6lQo=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\fonts\\fa-solid-900.ttf"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.woff2",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.woff2",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "fonts/fa-solid-900.woff2",
+      "RelativePath": "fonts/fa-solid-900#[.{fingerprint}]?.woff2",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "bxa1shs6v7",
+      "Integrity": "cVKmkz7j1pDsKvPQnanXAXI9Fqo0EKbYDyj/iGbzuIA=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\fonts\\fa-solid-900.woff2"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar.jpg",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar.jpg",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/avatars/avatar.jpg",
+      "RelativePath": "img/avatars/avatar#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "u65h4wb4xh",
+      "Integrity": "hui6AardTqs0/oHDCWOY5O4hyuHw8/D2GTr79JsuG+s=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\avatars\\avatar.jpg"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-2.jpg",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-2.jpg",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/avatars/avatar-2.jpg",
+      "RelativePath": "img/avatars/avatar-2#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "fxj01qgbir",
+      "Integrity": "HZJl+AGNjqnOhrkDpXinp2JAwXNXZJmwnqj7/HOLmYM=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\avatars\\avatar-2.jpg"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-3.jpg",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-3.jpg",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/avatars/avatar-3.jpg",
+      "RelativePath": "img/avatars/avatar-3#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "iutaz3yx7d",
+      "Integrity": "ZvsFbaDPkCPRFAwLLv3ipj8QeHeZlOaR40ZPABlNX4A=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\avatars\\avatar-3.jpg"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-4.jpg",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-4.jpg",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/avatars/avatar-4.jpg",
+      "RelativePath": "img/avatars/avatar-4#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "1i8kxb8zk3",
+      "Integrity": "CXVMlPvTncwTFp8ay1E81Tr+gzhcaai+JG0CGVI82mE=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\avatars\\avatar-4.jpg"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-5.jpg",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-5.jpg",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/avatars/avatar-5.jpg",
+      "RelativePath": "img/avatars/avatar-5#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "l21vepyvru",
+      "Integrity": "0zbsV+ltSMr8jxmTuoq/kvyE0r8exBQABYtlhNkhMYU=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\avatars\\avatar-5.jpg"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\de.png",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\de.png",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/flags/de.png",
+      "RelativePath": "img/flags/de#[.{fingerprint}]?.png",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "hxwpy4k437",
+      "Integrity": "C1sGvA+9S9fW7GbF0vjDPPsx4HiM0Ush7V2Nj/n21xA=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\flags\\de.png"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\es.png",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\es.png",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/flags/es.png",
+      "RelativePath": "img/flags/es#[.{fingerprint}]?.png",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "ylwdgh5asl",
+      "Integrity": "qlW9t/WKL1LWSpF4AqSLAybokbBSHEI5yy/wEc6ZGOg=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\flags\\es.png"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\ru.png",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\ru.png",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/flags/ru.png",
+      "RelativePath": "img/flags/ru#[.{fingerprint}]?.png",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "aeshop1idy",
+      "Integrity": "/qkNw+xcsdf7WuJTjvANnlA//I8dRY3IfeMmV/9RLfc=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\flags\\ru.png"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\us.png",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\us.png",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/flags/us.png",
+      "RelativePath": "img/flags/us#[.{fingerprint}]?.png",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "fd25u0daxh",
+      "Integrity": "vTY0ZMfVRfXg/LWGeLZOwBN5vMOVBQfH/RnOl2ZWs8g=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\flags\\us.png"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-1.svg",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-1.svg",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/icons/brand-1.svg",
+      "RelativePath": "img/icons/brand-1#[.{fingerprint}]?.svg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "r483qt0rb5",
+      "Integrity": "FQYPaxgn953bSAZnoZq0eLo1qrvId5UWFTLDhNNVHHM=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\icons\\brand-1.svg"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-2.svg",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-2.svg",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/icons/brand-2.svg",
+      "RelativePath": "img/icons/brand-2#[.{fingerprint}]?.svg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "yrd36m2zic",
+      "Integrity": "fiaJyIrO/moRf+SJi9yeEuzCW+6ekbpTjCsUZh7RRVs=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\icons\\brand-2.svg"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-3.svg",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-3.svg",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/icons/brand-3.svg",
+      "RelativePath": "img/icons/brand-3#[.{fingerprint}]?.svg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "jez11ttq40",
+      "Integrity": "hRGVBbp4uSjvLT5kG/zAjkM7v1BMCQPDTIKuYn76nM8=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\icons\\brand-3.svg"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-4.svg",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-4.svg",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/icons/brand-4.svg",
+      "RelativePath": "img/icons/brand-4#[.{fingerprint}]?.svg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "k8u33br2il",
+      "Integrity": "LCUirR94jpLu1x9oD3I3H5jQ9vb0bD7+VldS5YVVKP0=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\icons\\brand-4.svg"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-5.svg",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-5.svg",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/icons/brand-5.svg",
+      "RelativePath": "img/icons/brand-5#[.{fingerprint}]?.svg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "wdkuclgdl1",
+      "Integrity": "tAK8fXuL4u0MWt4UTd3iNTToCBoadm4k+Z92+giEn5I=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\icons\\brand-5.svg"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\icon-48x48.png",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\icon-48x48.png",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/icons/icon-48x48.png",
+      "RelativePath": "img/icons/icon-48x48#[.{fingerprint}]?.png",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "51ma9bq6ag",
+      "Integrity": "CWNKQ8pSa9dcUQrSx4F2g4+YpBK+xcOFPrmfBEcZT7M=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\icons\\icon-48x48.png"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\log.png",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\log.png",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/icons/log.png",
+      "RelativePath": "img/icons/log#[.{fingerprint}]?.png",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "r3ayb8b0m5",
+      "Integrity": "pyIHvvMsDdtkl39ev0mOCVxiyLrQHZVTlgkoWm21cd8=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\icons\\log.png"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-1.jpg",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-1.jpg",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/photos/unsplash-1.jpg",
+      "RelativePath": "img/photos/unsplash-1#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "o8m66kya9t",
+      "Integrity": "GOw+k+fNHHp5i/xm4tibzDb6lXxTqU94poUk40bTsDQ=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\photos\\unsplash-1.jpg"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-2.jpg",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-2.jpg",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/photos/unsplash-2.jpg",
+      "RelativePath": "img/photos/unsplash-2#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "2c2x1uocn0",
+      "Integrity": "7hy05TTDR/v/rMywbMBebmyDE42cLqbmyykMFrj5IHw=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\photos\\unsplash-2.jpg"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-3.jpg",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-3.jpg",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "img/photos/unsplash-3.jpg",
+      "RelativePath": "img/photos/unsplash-3#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "9xbjrmp85z",
+      "Integrity": "HWaXaWMoH/QeCMUeHoCLxxYl7Qqez8f9KWaDNFkgQf8=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\img\\photos\\unsplash-3.jpg"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\app.js",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\app.js",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "js/app.js",
+      "RelativePath": "js/app#[.{fingerprint}]?.js",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "six66wflsm",
+      "Integrity": "NGVk+V+sXLNHIkSLzMtzbr/paTkaAdgfqW7SgBxrmwA=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\js\\app.js"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\datatables.js",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\datatables.js",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "js/datatables.js",
+      "RelativePath": "js/datatables#[.{fingerprint}]?.js",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "ng21zdmxtf",
+      "Integrity": "t7l2Xwxh0ioy+EHtB5ZLrxKuqGuE0+6HgtCFRnXn2T4=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\js\\datatables.js"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\fullcalendar.js",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\fullcalendar.js",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "js/fullcalendar.js",
+      "RelativePath": "js/fullcalendar#[.{fingerprint}]?.js",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "v476i9e1sg",
+      "Integrity": "n5+OKWcv5vkvMcpd3+gX1Pkm+KVVMtwgabO9Y17B+sM=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\js\\fullcalendar.js"
     },
     {
-      "Identity": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\settings.js",
+      "Identity": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\settings.js",
       "SourceId": "MRPharma",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
+      "ContentRoot": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\",
       "BasePath": "_content/MRPharma",
-      "RelativePath": "js/settings.js",
+      "RelativePath": "js/settings#[.{fingerprint}]?.js",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeBehavior": "",
       "AssetMergeSource": "",
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
+      "Fingerprint": "14m5ts6s09",
+      "Integrity": "MYxSUMq5ic8pFpoXywdSNYmyyTEIaoGWXkF0fWMOskU=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\js\\settings.js"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/light.3oujrlvohp.css",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\css\\light.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "547142"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"A4EfX4/J5PIRLNKDTLbMbjef9LOh8UALm+xKuOHPkSQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3oujrlvohp"
+        },
+        {
+          "Name": "label",
+          "Value": "css/light.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-A4EfX4/J5PIRLNKDTLbMbjef9LOh8UALm+xKuOHPkSQ="
+        }
+      ]
+    },
+    {
+      "Route": "css/light.css",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\css\\light.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "547142"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"A4EfX4/J5PIRLNKDTLbMbjef9LOh8UALm+xKuOHPkSQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-A4EfX4/J5PIRLNKDTLbMbjef9LOh8UALm+xKuOHPkSQ="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.61n19gt1b8.ico",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\favicon.ico",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5430"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/x-icon"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "61n19gt1b8"
+        },
+        {
+          "Name": "label",
+          "Value": "favicon.ico"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.ico",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\favicon.ico",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5430"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/x-icon"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-brands-400.4jvdbgbmhz.ttf",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.ttf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "187208"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/x-font-ttf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IMSli8nR1p6TXQbxUokjZGpxW+XiGGZWVcrej18bjAA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4jvdbgbmhz"
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/fa-brands-400.ttf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-IMSli8nR1p6TXQbxUokjZGpxW+XiGGZWVcrej18bjAA="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-brands-400.gjto57buk3.woff2",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "108020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dIMyCQxLjiD5XQ/1nwviD6nIiTWdOzbUuIbXM3YFQgc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gjto57buk3"
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/fa-brands-400.woff2"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-dIMyCQxLjiD5XQ/1nwviD6nIiTWdOzbUuIbXM3YFQgc="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-brands-400.ttf",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.ttf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "187208"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/x-font-ttf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IMSli8nR1p6TXQbxUokjZGpxW+XiGGZWVcrej18bjAA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-IMSli8nR1p6TXQbxUokjZGpxW+XiGGZWVcrej18bjAA="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-brands-400.woff2",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "108020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dIMyCQxLjiD5XQ/1nwviD6nIiTWdOzbUuIbXM3YFQgc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-dIMyCQxLjiD5XQ/1nwviD6nIiTWdOzbUuIbXM3YFQgc="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-regular-400.ttf",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.ttf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "63952"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/x-font-ttf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Uo0CLc5nJfiggR/ZHY5lE0Rcge8zNTpcMjTquTJVGr8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Uo0CLc5nJfiggR/ZHY5lE0Rcge8zNTpcMjTquTJVGr8="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-regular-400.ucinmkpy3t.ttf",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.ttf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "63952"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/x-font-ttf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Uo0CLc5nJfiggR/ZHY5lE0Rcge8zNTpcMjTquTJVGr8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ucinmkpy3t"
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/fa-regular-400.ttf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Uo0CLc5nJfiggR/ZHY5lE0Rcge8zNTpcMjTquTJVGr8="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-regular-400.woff2",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24948"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jn5eobFfYqsU29QXaOj7zSHMhZpOpdqBJFfucUKZ+zU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jn5eobFfYqsU29QXaOj7zSHMhZpOpdqBJFfucUKZ+zU="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-regular-400.yrqo96mk2j.woff2",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24948"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jn5eobFfYqsU29QXaOj7zSHMhZpOpdqBJFfucUKZ+zU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yrqo96mk2j"
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/fa-regular-400.woff2"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jn5eobFfYqsU29QXaOj7zSHMhZpOpdqBJFfucUKZ+zU="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-solid-900.59585y2ezo.ttf",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.ttf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "394628"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/x-font-ttf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z6ZXY8f4CQPYFgO765BJ/CvyhQhHm4PtAR/iTHH6lQo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "59585y2ezo"
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/fa-solid-900.ttf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z6ZXY8f4CQPYFgO765BJ/CvyhQhHm4PtAR/iTHH6lQo="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-solid-900.bxa1shs6v7.woff2",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "150124"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"cVKmkz7j1pDsKvPQnanXAXI9Fqo0EKbYDyj/iGbzuIA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bxa1shs6v7"
+        },
+        {
+          "Name": "label",
+          "Value": "fonts/fa-solid-900.woff2"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-cVKmkz7j1pDsKvPQnanXAXI9Fqo0EKbYDyj/iGbzuIA="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-solid-900.ttf",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.ttf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "394628"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/x-font-ttf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z6ZXY8f4CQPYFgO765BJ/CvyhQhHm4PtAR/iTHH6lQo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z6ZXY8f4CQPYFgO765BJ/CvyhQhHm4PtAR/iTHH6lQo="
+        }
+      ]
+    },
+    {
+      "Route": "fonts/fa-solid-900.woff2",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.woff2",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "150124"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "font/woff2"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"cVKmkz7j1pDsKvPQnanXAXI9Fqo0EKbYDyj/iGbzuIA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-cVKmkz7j1pDsKvPQnanXAXI9Fqo0EKbYDyj/iGbzuIA="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar.jpg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "149342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hui6AardTqs0/oHDCWOY5O4hyuHw8/D2GTr79JsuG+s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hui6AardTqs0/oHDCWOY5O4hyuHw8/D2GTr79JsuG+s="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar.u65h4wb4xh.jpg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "149342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hui6AardTqs0/oHDCWOY5O4hyuHw8/D2GTr79JsuG+s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "u65h4wb4xh"
+        },
+        {
+          "Name": "label",
+          "Value": "img/avatars/avatar.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hui6AardTqs0/oHDCWOY5O4hyuHw8/D2GTr79JsuG+s="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar-2.fxj01qgbir.jpg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "282952"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HZJl+AGNjqnOhrkDpXinp2JAwXNXZJmwnqj7/HOLmYM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fxj01qgbir"
+        },
+        {
+          "Name": "label",
+          "Value": "img/avatars/avatar-2.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HZJl+AGNjqnOhrkDpXinp2JAwXNXZJmwnqj7/HOLmYM="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar-2.jpg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "282952"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HZJl+AGNjqnOhrkDpXinp2JAwXNXZJmwnqj7/HOLmYM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HZJl+AGNjqnOhrkDpXinp2JAwXNXZJmwnqj7/HOLmYM="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar-3.iutaz3yx7d.jpg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "228463"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZvsFbaDPkCPRFAwLLv3ipj8QeHeZlOaR40ZPABlNX4A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "iutaz3yx7d"
+        },
+        {
+          "Name": "label",
+          "Value": "img/avatars/avatar-3.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZvsFbaDPkCPRFAwLLv3ipj8QeHeZlOaR40ZPABlNX4A="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar-3.jpg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "228463"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZvsFbaDPkCPRFAwLLv3ipj8QeHeZlOaR40ZPABlNX4A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZvsFbaDPkCPRFAwLLv3ipj8QeHeZlOaR40ZPABlNX4A="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar-4.1i8kxb8zk3.jpg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "575339"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CXVMlPvTncwTFp8ay1E81Tr+gzhcaai+JG0CGVI82mE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1i8kxb8zk3"
+        },
+        {
+          "Name": "label",
+          "Value": "img/avatars/avatar-4.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CXVMlPvTncwTFp8ay1E81Tr+gzhcaai+JG0CGVI82mE="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar-4.jpg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "575339"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CXVMlPvTncwTFp8ay1E81Tr+gzhcaai+JG0CGVI82mE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CXVMlPvTncwTFp8ay1E81Tr+gzhcaai+JG0CGVI82mE="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar-5.jpg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-5.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "238020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0zbsV+ltSMr8jxmTuoq/kvyE0r8exBQABYtlhNkhMYU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0zbsV+ltSMr8jxmTuoq/kvyE0r8exBQABYtlhNkhMYU="
+        }
+      ]
+    },
+    {
+      "Route": "img/avatars/avatar-5.l21vepyvru.jpg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-5.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "238020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0zbsV+ltSMr8jxmTuoq/kvyE0r8exBQABYtlhNkhMYU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "l21vepyvru"
+        },
+        {
+          "Name": "label",
+          "Value": "img/avatars/avatar-5.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0zbsV+ltSMr8jxmTuoq/kvyE0r8exBQABYtlhNkhMYU="
+        }
+      ]
+    },
+    {
+      "Route": "img/flags/de.hxwpy4k437.png",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\de.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "107"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"C1sGvA+9S9fW7GbF0vjDPPsx4HiM0Ush7V2Nj/n21xA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hxwpy4k437"
+        },
+        {
+          "Name": "label",
+          "Value": "img/flags/de.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-C1sGvA+9S9fW7GbF0vjDPPsx4HiM0Ush7V2Nj/n21xA="
+        }
+      ]
+    },
+    {
+      "Route": "img/flags/de.png",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\de.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "107"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"C1sGvA+9S9fW7GbF0vjDPPsx4HiM0Ush7V2Nj/n21xA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-C1sGvA+9S9fW7GbF0vjDPPsx4HiM0Ush7V2Nj/n21xA="
+        }
+      ]
+    },
+    {
+      "Route": "img/flags/es.png",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\es.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1882"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qlW9t/WKL1LWSpF4AqSLAybokbBSHEI5yy/wEc6ZGOg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-qlW9t/WKL1LWSpF4AqSLAybokbBSHEI5yy/wEc6ZGOg="
+        }
+      ]
+    },
+    {
+      "Route": "img/flags/es.ylwdgh5asl.png",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\es.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1882"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qlW9t/WKL1LWSpF4AqSLAybokbBSHEI5yy/wEc6ZGOg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ylwdgh5asl"
+        },
+        {
+          "Name": "label",
+          "Value": "img/flags/es.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-qlW9t/WKL1LWSpF4AqSLAybokbBSHEI5yy/wEc6ZGOg="
+        }
+      ]
+    },
+    {
+      "Route": "img/flags/ru.aeshop1idy.png",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\ru.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "159"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/qkNw+xcsdf7WuJTjvANnlA//I8dRY3IfeMmV/9RLfc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "aeshop1idy"
+        },
+        {
+          "Name": "label",
+          "Value": "img/flags/ru.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/qkNw+xcsdf7WuJTjvANnlA//I8dRY3IfeMmV/9RLfc="
+        }
+      ]
+    },
+    {
+      "Route": "img/flags/ru.png",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\ru.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "159"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/qkNw+xcsdf7WuJTjvANnlA//I8dRY3IfeMmV/9RLfc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/qkNw+xcsdf7WuJTjvANnlA//I8dRY3IfeMmV/9RLfc="
+        }
+      ]
+    },
+    {
+      "Route": "img/flags/us.fd25u0daxh.png",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\us.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "775"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vTY0ZMfVRfXg/LWGeLZOwBN5vMOVBQfH/RnOl2ZWs8g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fd25u0daxh"
+        },
+        {
+          "Name": "label",
+          "Value": "img/flags/us.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-vTY0ZMfVRfXg/LWGeLZOwBN5vMOVBQfH/RnOl2ZWs8g="
+        }
+      ]
+    },
+    {
+      "Route": "img/flags/us.png",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\us.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "775"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vTY0ZMfVRfXg/LWGeLZOwBN5vMOVBQfH/RnOl2ZWs8g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-vTY0ZMfVRfXg/LWGeLZOwBN5vMOVBQfH/RnOl2ZWs8g="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-1.r483qt0rb5.svg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-1.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2025"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"FQYPaxgn953bSAZnoZq0eLo1qrvId5UWFTLDhNNVHHM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "r483qt0rb5"
+        },
+        {
+          "Name": "label",
+          "Value": "img/icons/brand-1.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-FQYPaxgn953bSAZnoZq0eLo1qrvId5UWFTLDhNNVHHM="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-1.svg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-1.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2025"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"FQYPaxgn953bSAZnoZq0eLo1qrvId5UWFTLDhNNVHHM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-FQYPaxgn953bSAZnoZq0eLo1qrvId5UWFTLDhNNVHHM="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-2.svg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-2.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1965"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fiaJyIrO/moRf+SJi9yeEuzCW+6ekbpTjCsUZh7RRVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fiaJyIrO/moRf+SJi9yeEuzCW+6ekbpTjCsUZh7RRVs="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-2.yrd36m2zic.svg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-2.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1965"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fiaJyIrO/moRf+SJi9yeEuzCW+6ekbpTjCsUZh7RRVs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yrd36m2zic"
+        },
+        {
+          "Name": "label",
+          "Value": "img/icons/brand-2.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fiaJyIrO/moRf+SJi9yeEuzCW+6ekbpTjCsUZh7RRVs="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-3.jez11ttq40.svg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-3.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5705"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hRGVBbp4uSjvLT5kG/zAjkM7v1BMCQPDTIKuYn76nM8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jez11ttq40"
+        },
+        {
+          "Name": "label",
+          "Value": "img/icons/brand-3.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hRGVBbp4uSjvLT5kG/zAjkM7v1BMCQPDTIKuYn76nM8="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-3.svg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-3.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5705"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hRGVBbp4uSjvLT5kG/zAjkM7v1BMCQPDTIKuYn76nM8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hRGVBbp4uSjvLT5kG/zAjkM7v1BMCQPDTIKuYn76nM8="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-4.k8u33br2il.svg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-4.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1972"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LCUirR94jpLu1x9oD3I3H5jQ9vb0bD7+VldS5YVVKP0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "k8u33br2il"
+        },
+        {
+          "Name": "label",
+          "Value": "img/icons/brand-4.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-LCUirR94jpLu1x9oD3I3H5jQ9vb0bD7+VldS5YVVKP0="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-4.svg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-4.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1972"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LCUirR94jpLu1x9oD3I3H5jQ9vb0bD7+VldS5YVVKP0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-LCUirR94jpLu1x9oD3I3H5jQ9vb0bD7+VldS5YVVKP0="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-5.svg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-5.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2036"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tAK8fXuL4u0MWt4UTd3iNTToCBoadm4k+Z92+giEn5I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tAK8fXuL4u0MWt4UTd3iNTToCBoadm4k+Z92+giEn5I="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/brand-5.wdkuclgdl1.svg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-5.svg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2036"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/svg+xml"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tAK8fXuL4u0MWt4UTd3iNTToCBoadm4k+Z92+giEn5I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "wdkuclgdl1"
+        },
+        {
+          "Name": "label",
+          "Value": "img/icons/brand-5.svg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tAK8fXuL4u0MWt4UTd3iNTToCBoadm4k+Z92+giEn5I="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/icon-48x48.51ma9bq6ag.png",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\icon-48x48.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1662"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CWNKQ8pSa9dcUQrSx4F2g4+YpBK+xcOFPrmfBEcZT7M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "51ma9bq6ag"
+        },
+        {
+          "Name": "label",
+          "Value": "img/icons/icon-48x48.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CWNKQ8pSa9dcUQrSx4F2g4+YpBK+xcOFPrmfBEcZT7M="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/icon-48x48.png",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\icon-48x48.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1662"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CWNKQ8pSa9dcUQrSx4F2g4+YpBK+xcOFPrmfBEcZT7M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CWNKQ8pSa9dcUQrSx4F2g4+YpBK+xcOFPrmfBEcZT7M="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/log.png",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\log.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "191711"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pyIHvvMsDdtkl39ev0mOCVxiyLrQHZVTlgkoWm21cd8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-pyIHvvMsDdtkl39ev0mOCVxiyLrQHZVTlgkoWm21cd8="
+        }
+      ]
+    },
+    {
+      "Route": "img/icons/log.r3ayb8b0m5.png",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\log.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "191711"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pyIHvvMsDdtkl39ev0mOCVxiyLrQHZVTlgkoWm21cd8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "r3ayb8b0m5"
+        },
+        {
+          "Name": "label",
+          "Value": "img/icons/log.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-pyIHvvMsDdtkl39ev0mOCVxiyLrQHZVTlgkoWm21cd8="
+        }
+      ]
+    },
+    {
+      "Route": "img/photos/unsplash-1.jpg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171146"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GOw+k+fNHHp5i/xm4tibzDb6lXxTqU94poUk40bTsDQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-GOw+k+fNHHp5i/xm4tibzDb6lXxTqU94poUk40bTsDQ="
+        }
+      ]
+    },
+    {
+      "Route": "img/photos/unsplash-1.o8m66kya9t.jpg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171146"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GOw+k+fNHHp5i/xm4tibzDb6lXxTqU94poUk40bTsDQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "o8m66kya9t"
+        },
+        {
+          "Name": "label",
+          "Value": "img/photos/unsplash-1.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-GOw+k+fNHHp5i/xm4tibzDb6lXxTqU94poUk40bTsDQ="
+        }
+      ]
+    },
+    {
+      "Route": "img/photos/unsplash-2.2c2x1uocn0.jpg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81412"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7hy05TTDR/v/rMywbMBebmyDE42cLqbmyykMFrj5IHw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2c2x1uocn0"
+        },
+        {
+          "Name": "label",
+          "Value": "img/photos/unsplash-2.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7hy05TTDR/v/rMywbMBebmyDE42cLqbmyykMFrj5IHw="
+        }
+      ]
+    },
+    {
+      "Route": "img/photos/unsplash-2.jpg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "81412"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7hy05TTDR/v/rMywbMBebmyDE42cLqbmyykMFrj5IHw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7hy05TTDR/v/rMywbMBebmyDE42cLqbmyykMFrj5IHw="
+        }
+      ]
+    },
+    {
+      "Route": "img/photos/unsplash-3.9xbjrmp85z.jpg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "335328"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HWaXaWMoH/QeCMUeHoCLxxYl7Qqez8f9KWaDNFkgQf8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9xbjrmp85z"
+        },
+        {
+          "Name": "label",
+          "Value": "img/photos/unsplash-3.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HWaXaWMoH/QeCMUeHoCLxxYl7Qqez8f9KWaDNFkgQf8="
+        }
+      ]
+    },
+    {
+      "Route": "img/photos/unsplash-3.jpg",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "335328"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HWaXaWMoH/QeCMUeHoCLxxYl7Qqez8f9KWaDNFkgQf8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HWaXaWMoH/QeCMUeHoCLxxYl7Qqez8f9KWaDNFkgQf8="
+        }
+      ]
+    },
+    {
+      "Route": "js/app.js",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\app.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1809758"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"NGVk+V+sXLNHIkSLzMtzbr/paTkaAdgfqW7SgBxrmwA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-NGVk+V+sXLNHIkSLzMtzbr/paTkaAdgfqW7SgBxrmwA="
+        }
+      ]
+    },
+    {
+      "Route": "js/app.six66wflsm.js",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\app.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1809758"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"NGVk+V+sXLNHIkSLzMtzbr/paTkaAdgfqW7SgBxrmwA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "six66wflsm"
+        },
+        {
+          "Name": "label",
+          "Value": "js/app.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-NGVk+V+sXLNHIkSLzMtzbr/paTkaAdgfqW7SgBxrmwA="
+        }
+      ]
+    },
+    {
+      "Route": "js/datatables.js",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\datatables.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "273260"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"t7l2Xwxh0ioy+EHtB5ZLrxKuqGuE0+6HgtCFRnXn2T4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-t7l2Xwxh0ioy+EHtB5ZLrxKuqGuE0+6HgtCFRnXn2T4="
+        }
+      ]
+    },
+    {
+      "Route": "js/datatables.ng21zdmxtf.js",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\datatables.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "273260"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"t7l2Xwxh0ioy+EHtB5ZLrxKuqGuE0+6HgtCFRnXn2T4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ng21zdmxtf"
+        },
+        {
+          "Name": "label",
+          "Value": "js/datatables.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-t7l2Xwxh0ioy+EHtB5ZLrxKuqGuE0+6HgtCFRnXn2T4="
+        }
+      ]
+    },
+    {
+      "Route": "js/fullcalendar.js",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\fullcalendar.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "271471"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"n5+OKWcv5vkvMcpd3+gX1Pkm+KVVMtwgabO9Y17B+sM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-n5+OKWcv5vkvMcpd3+gX1Pkm+KVVMtwgabO9Y17B+sM="
+        }
+      ]
+    },
+    {
+      "Route": "js/fullcalendar.v476i9e1sg.js",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\fullcalendar.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "271471"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"n5+OKWcv5vkvMcpd3+gX1Pkm+KVVMtwgabO9Y17B+sM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v476i9e1sg"
+        },
+        {
+          "Name": "label",
+          "Value": "js/fullcalendar.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-n5+OKWcv5vkvMcpd3+gX1Pkm+KVVMtwgabO9Y17B+sM="
+        }
+      ]
+    },
+    {
+      "Route": "js/settings.14m5ts6s09.js",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\settings.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "21531"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MYxSUMq5ic8pFpoXywdSNYmyyTEIaoGWXkF0fWMOskU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "14m5ts6s09"
+        },
+        {
+          "Name": "label",
+          "Value": "js/settings.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MYxSUMq5ic8pFpoXywdSNYmyyTEIaoGWXkF0fWMOskU="
+        }
+      ]
+    },
+    {
+      "Route": "js/settings.js",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\settings.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "21531"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MYxSUMq5ic8pFpoXywdSNYmyyTEIaoGWXkF0fWMOskU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jan 2025 06:54:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MYxSUMq5ic8pFpoXywdSNYmyyTEIaoGWXkF0fWMOskU="
+        }
+      ]
+    },
+    {
+      "Route": "MRPharma.8ca5l3adad.bundle.scp.css",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\MRPharma.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1126"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 07:24:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8ca5l3adad"
+        },
+        {
+          "Name": "label",
+          "Value": "MRPharma.bundle.scp.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk="
+        }
+      ]
+    },
+    {
+      "Route": "MRPharma.8ca5l3adad.styles.css",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\bundle\\MRPharma.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1126"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 07:24:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8ca5l3adad"
+        },
+        {
+          "Name": "label",
+          "Value": "MRPharma.styles.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk="
+        }
+      ]
+    },
+    {
+      "Route": "MRPharma.bundle.scp.css",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\MRPharma.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1126"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 07:24:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk="
+        }
+      ]
+    },
+    {
+      "Route": "MRPharma.styles.css",
+      "AssetFile": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\bundle\\MRPharma.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1126"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 07:24:53 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mMRr0RWWE4t35mI3FuLuzclM8k3yNy8wJDT/u7mBxIk="
+        }
+      ]
     }
   ]
 }

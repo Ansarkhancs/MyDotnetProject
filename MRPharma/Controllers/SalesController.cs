@@ -5,6 +5,9 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using MRPharma.Models;
 using iTextSharp.text;
+using Humanizer;
+using Microsoft.EntityFrameworkCore.Metadata.Internal;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace MRPharma.Controllers
 {
@@ -44,6 +47,7 @@ namespace MRPharma.Controllers
                 {
                     foreach (var sale in allsales)
                     {
+                        //This line retrieves the name of the customer (or vendor) associated with a specific CustomerId from a sale object. 
                         var vendorName = _customerService.GetCustomerById(sale.CustomerId)?.Name;   //_customerService represent ICustomer Interface.
                         var model = new SalesMainModel()
                         {
@@ -68,10 +72,17 @@ namespace MRPharma.Controllers
 
         public ActionResult Create()
         {
-            SalesMainModel model = new SalesMainModel();                         
+            SalesMainModel model = new SalesMainModel(); // create new object for SalesMainModel class.                    
             model.SalesDetails.Add(new SalesDetail() { Id = Guid.NewGuid() });
+            
+
+            // It gets all the products from the database, creates a dropdown list (SelectList) of those products
+            // with their name and ID, and sends it to the view using ViewBag.
 
             var products = _productService.GetAllProduct();
+
+            // ViewBag is a dynamic object used to pass data from the controller to the view.
+            //SelectListItem is a class used in ASP.NET MVC to represent an item in a dropdown list (or a list box).
             ViewBag.Product = products.Select(product => new SelectListItem
             {
                 Value = product.Id.ToString(),
@@ -308,62 +319,64 @@ namespace MRPharma.Controllers
                 customerName = "Customer Not Found";
             }
             
-
-
-
-            byte[] pdfBytes = GeneratePdfInvoice(sales);
+            byte[] pdfBytes = GeneratePdfInvoice(sales);                //Declares a byte array to store the generated PDF.
 
 
             return File(pdfBytes, "application/pdf", "Invoice.pdf");
         }
 
 
-        private byte[] GeneratePdfInvoice(SalesMainModel sales)
+        private byte[] GeneratePdfInvoice(SalesMainModel sales)          //The method returns a byte array, which will contain the PDF file in binary format.
         {
-            using (MemoryStream ms = new MemoryStream())
+            using (MemoryStream ms = new MemoryStream())                 //A MemoryStream is created to store the PDF in memory. This avoids writing the file to disk
             {
-                Document document = new Document();
-                PdfWriter writer = PdfWriter.GetInstance(document, ms);
-                writer.PageEvent = new PdfFooter();
-                document.Open();
-                PdfPTable headerTable = new PdfPTable(2);
-                headerTable.WidthPercentage = 100;
+                Document document = new Document();                      // Creates a new empty PDF document.
+                PdfWriter writer = PdfWriter.GetInstance(document, ms);  //Links the document to the memory stream — this writer will output the PDF data to ms.
+                writer.PageEvent = new PdfFooter();                      //Hooks a footer (defined below) to appear on each page.
+                document.Open();                                         //Starts writing content to the document.
 
-                
+                PdfPTable headerTable = new PdfPTable(2);    //A table with columns for layout, 2-column table (for logo + sale number).
+                headerTable.WidthPercentage = 100;           //Table spans the full width of the page.
 
-                PdfPCell imageCell = new PdfPCell();
-                string imagePath = Path.Combine(_webHostEnvironment.WebRootPath, "img", "icons", "icon-48x48.png");
-                Image logo = Image.GetInstance(imagePath);
-                logo.ScaleToFit(100f, 100f); 
-                imageCell.AddElement(logo);
-                imageCell.Border = PdfPCell.NO_BORDER;
-                imageCell.HorizontalAlignment = Element.ALIGN_RIGHT; 
-                imageCell.PaddingBottom = 15f;
-                headerTable.AddCell(imageCell);
+                PdfPCell imageCell = new PdfPCell();         //PdfPCell imageCell = new PdfPCell();: Creates a table cell.
+                string imagePath = Path.Combine(_webHostEnvironment.WebRootPath, "img", "icons", "icon-48x48.png"); //Path.Combine(...): Combines parts of the path to get the full image path.
+                Image logo = Image.GetInstance(imagePath);   //Image.GetInstance(...): Loads the image into the PDF.
+                logo.ScaleToFit(100f, 100f);                 //ScaleToFit(...): Resizes the image to max 100x100.
+                imageCell.AddElement(logo);                  //AddElement(logo): Adds image to the cell.
+                imageCell.Border = PdfPCell.NO_BORDER;       //NO_BORDER: No border around the cell.
+                imageCell.HorizontalAlignment = Element.ALIGN_RIGHT;  //ALIGN_RIGHT: Aligns image to the right inside the cell.
+                imageCell.PaddingBottom = 15f;                        //PaddingBottom: Adds spacing below the image.
+                headerTable.AddCell(imageCell);                       //AddCell(...): Adds the image cell to the header table.
 
-                
+                //About the below code........
 
+                //Create an empty cell.
+                //Create styled text (sale number).
+                //Put the text into the cell.
+                //Style the cell (no border, right align, padding).
+                //Put the cell into a table.
+                //Add the table to the PDF.
 
-                PdfPCell saleNoCell = new PdfPCell();
-                Phrase saleNoPhrase = new Phrase("Sale No: #" + sales.SaleNO, FontFactory.GetFont(FontFactory.HELVETICA_BOLD, 12, BaseColor.BLACK));
-                saleNoCell.AddElement(saleNoPhrase);
-                saleNoCell.Border = PdfPCell.NO_BORDER;
-                saleNoCell.HorizontalAlignment = Element.ALIGN_RIGHT;
-                saleNoCell.PaddingLeft = 150f;
-                headerTable.AddCell(saleNoCell);
-                document.Add(headerTable);
-
-
-
-
-                Paragraph customerNameParagraph = new Paragraph();
-                customerNameParagraph.Alignment = Element.ALIGN_LEFT;
-                customerNameParagraph.Add(new Phrase("Customer Name: ", FontFactory.GetFont(FontFactory.HELVETICA_BOLD, 12, BaseColor.BLACK)));
-                customerNameParagraph.Add(new Phrase(GetCustomerName(sales.CustomerId), FontFactory.GetFont(FontFactory.HELVETICA, 12, BaseColor.BLACK)));
-                document.Add(customerNameParagraph);
+                PdfPCell saleNoCell = new PdfPCell();              //PdfPCell: This creates a cell to place inside a table (PdfPTable),  new PdfPCell(): We’re creating an empty cell for now — we will add content to it next.
+                Phrase saleNoPhrase = new Phrase("Sale No: #" + sales.SaleNO, FontFactory.GetFont(FontFactory.HELVETICA_BOLD, 12, BaseColor.BLACK));   //Phrase: Creates a line of text, "Sale No: #" + sales.SaleNO: Joins the label with the actual sale number, like: "Sale No: #12345", FontFactory.GetFont(...): Defines how the text will look.
+                saleNoCell.AddElement(saleNoPhrase);       //Takes the text we created (saleNoPhrase) and puts it into the empty cell (saleNoCell).
+                saleNoCell.Border = PdfPCell.NO_BORDER;    // NO_BORDER: No border around the cell.
+                saleNoCell.HorizontalAlignment = Element.ALIGN_RIGHT; //Aligns the text inside the cell to the right side.
+                saleNoCell.PaddingLeft = 150f;   //Adds 150 points of empty space from the left side of the cell.This pushes the content even more to the right.
+                headerTable.AddCell(saleNoCell);  //Takes this customized cell (with sale number inside) and adds it to a table (headerTable).
+                document.Add(headerTable);        //Takes the whole table (headerTable), which now includes this sale number cell, and adds it to the PDF document.
 
 
-                
+
+
+                Paragraph customerNameParagraph = new Paragraph();  //Creates a paragraph container — a space where you can add lines of text.  Think of it like a blank line in Word where you’ll write something like: “Customer Name: John Doe”.
+                customerNameParagraph.Alignment = Element.ALIGN_LEFT;  //Tells the paragraph to align all text to the left side.
+                customerNameParagraph.Add(new Phrase("Customer Name: ", FontFactory.GetFont(FontFactory.HELVETICA_BOLD, 12, BaseColor.BLACK)));  //Adds a label inside the paragraph: "Customer Name: ",  It's like writing a bold label before the customer's actual name.
+                customerNameParagraph.Add(new Phrase(GetCustomerName(sales.CustomerId), FontFactory.GetFont(FontFactory.HELVETICA, 12, BaseColor.BLACK)));  //Adds the actual customer name right after the label,  Calls a function to get the name based on the customer ID.
+                document.Add(customerNameParagraph);     //Adds this paragraph (with the label + name) to the PDF document.
+
+
+
 
                 Paragraph phoneNoParagraph = new Paragraph();
                 phoneNoParagraph.Alignment = Element.ALIGN_LEFT;
@@ -396,15 +409,15 @@ namespace MRPharma.Controllers
 
 
 
-                PdfPTable table = new PdfPTable(5);
-                table.WidthPercentage = 100f;
-                float[] columnWidths = { 20f, 30f, 15f, 15f, 15f };
-                table.SetWidths(columnWidths);
-                Font boldFont = FontFactory.GetFont(FontFactory.HELVETICA_BOLD, 12, BaseColor.WHITE);
+                PdfPTable table = new PdfPTable(5);  //Creates a table with 5 columns
+                table.WidthPercentage = 100f;        //Makes the table take up 100% of the page width
+                float[] columnWidths = { 20f, 30f, 15f, 15f, 15f };  //Creates an array that defines the width of each column in the table.
+                table.SetWidths(columnWidths);  //Applies the custom widths you defined above to the table.
+                Font boldFont = FontFactory.GetFont(FontFactory.HELVETICA_BOLD, 12, BaseColor.WHITE); //Creates a bold, white-colored font of size 12.This font will be used for the table headers.
 
-                PdfPCell cell1 = new PdfPCell(new Phrase("Product", boldFont));
-                cell1.BackgroundColor = BaseColor.DARK_GRAY;
-                table.AddCell(cell1);
+                PdfPCell cell1 = new PdfPCell(new Phrase("Product", boldFont));  //Creates a new table cell (cell1) and puts the text "Product" inside it.
+                cell1.BackgroundColor = BaseColor.DARK_GRAY;   //Sets the background color of the "Product" cell to dark gray.
+                table.AddCell(cell1);                          //Adds the "Product" cell into the table as the first header cell.
 
                 PdfPCell cell2 = new PdfPCell(new Phrase("Description", boldFont));
                 cell2.BackgroundColor = BaseColor.DARK_GRAY;
@@ -434,9 +447,9 @@ namespace MRPharma.Controllers
                 }
                 document.Add(table);
 
-
-                Chunk spaceBetweenTables = new Chunk("\n");
-                document.Add(spaceBetweenTables);
+                //This inserts a blank line in the PDF — giving some breathing room between different parts, like between two tables or sections.
+                Chunk spaceBetweenTables = new Chunk("\n");  //Creates a small piece of text called a Chunk, which is the smallest element in iTextSharp for adding text, The "\n" part is a newline character — it means “go to the next line.” , Basically, this creates an empty line or blank space to separate two sections in the PDF.
+                document.Add(spaceBetweenTables);         //Adds that newline chunk to the PDF document.
 
 
 
@@ -444,7 +457,7 @@ namespace MRPharma.Controllers
                 PdfPTable totalSalePriceTable = new PdfPTable(2);
                 totalSalePriceTable.WidthPercentage = 100;
                 totalSalePriceTable.HorizontalAlignment = Element.ALIGN_RIGHT; 
-                totalSalePriceTable.SetWidths(new float[] { 40f, 7f });
+                totalSalePriceTable.SetWidths(new float[] { 40f, 7f });  // The new float[] { 40f, 7f } is an array that sets the widths of the two columns in the table, The first column will take 40% of the table’s total width , The second column will take 7% of the table’s total width.
 
 
                 PdfPCell totalSalePriceLabelCell = new PdfPCell(new Phrase("Sub Total:", FontFactory.GetFont(FontFactory.HELVETICA_BOLD, 12, BaseColor.BLACK)));
@@ -529,27 +542,33 @@ namespace MRPharma.Controllers
         }
 
 
-        private class PdfFooter : PdfPageEventHelper
+        //This below class PdfFooter defines a footer that will appear on each page of the PDF. It adds a centered
+        //message at the bottom of the page, which includes "All Rights Reserved by @ 2024 MRPharma".
+        //The footer is positioned slightly above the very bottom of the page using a table to help with alignment.
+
+        private class PdfFooter : PdfPageEventHelper //PdfPageEventHelper, which is a special helper class in iTextSharp that allows you to add custom events to a PDF. In this case, it's for adding a footer to each page.
         {
-            public override void OnEndPage(PdfWriter writer, Document document)
+            public override void OnEndPage(PdfWriter writer, Document document) //This is an override of the OnEndPage method from the PdfPageEventHelper class, OnEndPage is a method that gets called when each page finishes (i.e., when the content of a page is complete and the PDF page is about to be finalized).writer: The PdfWriter object that is responsible for writing content to the PDF file.document: The Document object which holds the content of the PDF.This method is used to add the footer to each page when it finishes rendering.
             {
-                base.OnEndPage(writer, document);
-               
+                base.OnEndPage(writer, document);  //This calls the OnEndPage method of the base class (PdfPageEventHelper), which ensures any default actions are performed before adding custom content (in this case, the footer).
+
                 Font footerFont = FontFactory.GetFont(FontFactory.HELVETICA, 10, BaseColor.BLACK);
 
-                Paragraph footer = new Paragraph();
+                Paragraph footer = new Paragraph(); // You are essentially setting up a space where you'll add text (the footer message).
 
-                footer.Add(new Chunk("All Rights Reserved by @ ", footerFont));
+                footer.Add(new Chunk("All Rights Reserved by @ ", footerFont)); //This line adds text ("All Rights Reserved by @ ") to the footer paragraph.
 
-                Font boldFont = FontFactory.GetFont(FontFactory.HELVETICA_BOLD, 10, BaseColor.BLACK);
+                Font boldFont = FontFactory.GetFont(FontFactory.HELVETICA_BOLD, 10, BaseColor.BLACK);  //The boldFont is created using Helvetica Bold with the same size and color.
 
-                footer.Add(new Chunk("2024 MRPharma", boldFont));
+                footer.Add(new Chunk("2024 MRPharma", boldFont));  //The text "2024 MRPharma" is then added to the footer paragraph using the bold font.
 
-                footer.Alignment = Element.ALIGN_CENTER;
+                footer.Alignment = Element.ALIGN_CENTER;  //This sets the alignment of the footer paragraph to be centered.
 
-                PdfPTable footerTable = new PdfPTable(1);
+                PdfPTable footerTable = new PdfPTable(1);  //create new table
 
-                footerTable.TotalWidth = document.PageSize.Width;
+                footerTable.TotalWidth = document.PageSize.Width;  //This sets the total width of the footerTable to match the full width of the page.
+
+                //A new cell is created to hold the footer paragraph inside the table (footerTable).
 
                 PdfPCell cell = new PdfPCell(footer);
 
@@ -558,9 +577,10 @@ namespace MRPharma.Controllers
 
                 footerTable.AddCell(cell);
 
-                float footerPosition = document.Bottom - 8;
+                float footerPosition = document.Bottom - 8;  //document.Bottom gives the bottom position of the page, and subtracting 8 gives a small offset from the bottom.
 
-                footerTable.WriteSelectedRows(0, -1, 0, footerPosition, writer.DirectContent);
+                //This places the footer on the page at the calculated position near the bottom of the page.
+                footerTable.WriteSelectedRows(0, -1, 0, footerPosition, writer.DirectContent); //This writes the footerTable to the PDF at the specified position, 0, -1 means it writes all rows in the table, 0 is the x-coordinate (horizontal position) where the table will start (in this case, it starts at the leftmost side), footerPosition is the y-coordinate (vertical position) where the footer will be placed.writer.DirectContent tells iTextSharp to write directly to the content stream of the PDF (which is where the actual content goes).
             }
         }
 

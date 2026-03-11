@@ -65,7 +65,7 @@ namespace MRPharma.Controllers
 				Price = s.Price,
 			}).ToList();
 
-			
+
 			var totalPrice = salesModels.Sum(s => s.Price);  
 
 			

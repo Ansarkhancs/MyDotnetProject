@@ -1,132 +1,136 @@
 {
   "Files": [
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\MRPharma.bundle.scp.css",
-      "PackagePath": "staticwebassets\\MRPharma.bundle.scp.css"
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\MRPharma.bundle.scp.css",
+      "PackagePath": "staticwebassets\\MRPharma.8ca5l3adad.bundle.scp.css"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\css\\light.css",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\css\\light.css",
       "PackagePath": "staticwebassets\\css\\light.css"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\favicon.ico",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\favicon.ico",
       "PackagePath": "staticwebassets\\favicon.ico"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.ttf",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.ttf",
       "PackagePath": "staticwebassets\\fonts\\fa-brands-400.ttf"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.woff2",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-brands-400.woff2",
       "PackagePath": "staticwebassets\\fonts\\fa-brands-400.woff2"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.ttf",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.ttf",
       "PackagePath": "staticwebassets\\fonts\\fa-regular-400.ttf"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.woff2",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-regular-400.woff2",
       "PackagePath": "staticwebassets\\fonts\\fa-regular-400.woff2"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.ttf",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.ttf",
       "PackagePath": "staticwebassets\\fonts\\fa-solid-900.ttf"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.woff2",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\fonts\\fa-solid-900.woff2",
       "PackagePath": "staticwebassets\\fonts\\fa-solid-900.woff2"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-2.jpg",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-2.jpg",
       "PackagePath": "staticwebassets\\img\\avatars\\avatar-2.jpg"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-3.jpg",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-3.jpg",
       "PackagePath": "staticwebassets\\img\\avatars\\avatar-3.jpg"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-4.jpg",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-4.jpg",
       "PackagePath": "staticwebassets\\img\\avatars\\avatar-4.jpg"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-5.jpg",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar-5.jpg",
       "PackagePath": "staticwebassets\\img\\avatars\\avatar-5.jpg"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar.jpg",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\avatars\\avatar.jpg",
       "PackagePath": "staticwebassets\\img\\avatars\\avatar.jpg"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\de.png",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\de.png",
       "PackagePath": "staticwebassets\\img\\flags\\de.png"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\es.png",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\es.png",
       "PackagePath": "staticwebassets\\img\\flags\\es.png"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\ru.png",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\ru.png",
       "PackagePath": "staticwebassets\\img\\flags\\ru.png"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\us.png",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\flags\\us.png",
       "PackagePath": "staticwebassets\\img\\flags\\us.png"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-1.svg",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-1.svg",
       "PackagePath": "staticwebassets\\img\\icons\\brand-1.svg"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-2.svg",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-2.svg",
       "PackagePath": "staticwebassets\\img\\icons\\brand-2.svg"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-3.svg",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-3.svg",
       "PackagePath": "staticwebassets\\img\\icons\\brand-3.svg"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-4.svg",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-4.svg",
       "PackagePath": "staticwebassets\\img\\icons\\brand-4.svg"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-5.svg",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\brand-5.svg",
       "PackagePath": "staticwebassets\\img\\icons\\brand-5.svg"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\icon-48x48.png",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\icon-48x48.png",
       "PackagePath": "staticwebassets\\img\\icons\\icon-48x48.png"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\log.png",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\icons\\log.png",
       "PackagePath": "staticwebassets\\img\\icons\\log.png"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-1.jpg",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-1.jpg",
       "PackagePath": "staticwebassets\\img\\photos\\unsplash-1.jpg"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-2.jpg",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-2.jpg",
       "PackagePath": "staticwebassets\\img\\photos\\unsplash-2.jpg"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-3.jpg",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\img\\photos\\unsplash-3.jpg",
       "PackagePath": "staticwebassets\\img\\photos\\unsplash-3.jpg"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\app.js",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\app.js",
       "PackagePath": "staticwebassets\\js\\app.js"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\datatables.js",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\datatables.js",
       "PackagePath": "staticwebassets\\js\\datatables.js"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\fullcalendar.js",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\fullcalendar.js",
       "PackagePath": "staticwebassets\\js\\fullcalendar.js"
     },
     {
-      "Id": "C:\\Users\\ansar\\OneDrive\\Desktop\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\settings.js",
+      "Id": "C:\\ansar backup\\system links\\pos\\Sb_Pos\\MRPharma\\wwwroot\\js\\settings.js",
       "PackagePath": "staticwebassets\\js\\settings.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.MRPharma.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
     },
     {
       "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.MRPharma.Microsoft.AspNetCore.StaticWebAssets.props",

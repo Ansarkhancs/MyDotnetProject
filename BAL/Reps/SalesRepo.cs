@@ -90,6 +90,7 @@ namespace BAL.Reps
         {
             string ponumber = "";
 
+            // Below line Get the last salenumber from the database.
             var LastPONumber = _context.SalesMains.Max(cd => cd.SaleNO);
 
             if (string.IsNullOrEmpty(LastPONumber))
@@ -99,9 +100,14 @@ namespace BAL.Reps
             else
             {
                 int lastNumber;
-                if (int.TryParse(LastPONumber.Replace("SO", ""), out lastNumber))
+
+                //This tries to convert the remaining string (e.g. "00043") to an integer:
+                //If it's a valid number → stores it in lastNumber and returns true
+                //If it's not a valid number → returns false, and lastNumber stays 0
+
+                if (int.TryParse(LastPONumber.Replace("SO", ""), out lastNumber)) 
                 {
-                    ponumber = "SO" + (lastNumber + 1).ToString().PadLeft(5, '0');
+                    ponumber = "SO" + (lastNumber + 1).ToString().PadLeft(5, '0'); //Pads the string from the left with zeros until it has 5 digits.
                 }
                 else
                 {

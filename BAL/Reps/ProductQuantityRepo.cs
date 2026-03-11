@@ -56,6 +56,10 @@ namespace BAL.Reps
         }
         public async Task<int> GetAvailableQuantity(Guid productId)
         {
+
+            // "Look in the ProductQuantity table for the first record where the ProductId equals the given productId.
+            // If found, store it in inventory; if not found, store null."
+
             var inventory = await _context.ProductQuantity.FirstOrDefaultAsync(pi => pi.ProductId == productId);
             return inventory?.Quantity ?? 0;
         }
